@@ -233,7 +233,7 @@ If you use Sylva in your research, please cite:
   title={Sylva: A Formal Mathematics Framework},
   version={1.0.0},
   year={2025},
-  url={https://github.com/sylva-framework/sylva}
+  url={https://github.com/yimeng2026/TOE-SYLVA}
 }
 ```
 
