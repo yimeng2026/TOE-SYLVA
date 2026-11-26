@@ -4,6 +4,12 @@
 
 **当前审计入口**：[全仓库共识与自洽性矩阵](framework/REPO_CONSENSUS_COHERENCE_2026.md) · [权威来源清单](framework/CANONICAL_SOURCES.json) · [全量机读清单](audit/inventory.json)
 
+## 生态导航
+
+- [PFE](https://github.com/yimeng2026/PFE)：TOE-SYLVA 的工程应用、精密拟合与数值验证主线。
+- [门户仓 yimeng2026/yimeng2026](https://github.com/yimeng2026/yimeng2026)：账户总入口，含九仓索引、在线入口与当前阶段。
+- [evidence-schema](https://github.com/yimeng2026/evidence-schema)：全生态证据标准的单一事实源，只放规范与校验器。
+
 ## 1. 研究目标与边界
 
 SYLVA 研究的问题包括：
@@ -127,7 +133,7 @@ python scripts/verify_honest_repo.py
 
 结果必须按形式检查、数值实现、理论兼容、外部经验和前瞻复核分别解读。检查失败应保留并定位，不得通过放宽断言或静默换用合成数据消除。
 
-本轮 305 个在册 Python 脚本全部实际执行，修复后合并结果为 **304/305 通过**；唯一当前失败是计数几何脚本缺少 SymPy。全库 `lake build` 未通过，旧 `SylvaFormalization.*` 前缀与顶层模块命名混用仍是依赖计算阻断点之一。最终 Markdown 扫描的 129 个原始缺失候选已分为归档/备份、数学或示例误匹配及历史报告，不把这些候选数直接称为当前真实坏链数。
+本轮 305 个在册 Python 脚本全部实际执行，修复后合并结果为 **304/305 通过**；唯一当前失败是计数几何脚本缺少 SymPy。全仓 `.py` 实测 418 个（2026-11-27；在册清单见 `audit/inventory.json`，上一轮盘点登记 417 个，差 1 个以实测为准）。全库 `lake build` 未通过，旧 `SylvaFormalization.*` 前缀与顶层模块命名混用仍是依赖计算阻断点之一。最终 Markdown 扫描的 129 个原始缺失候选已分为归档/备份、数学或示例误匹配及历史报告，不把这些候选数直接称为当前真实坏链数。
 
 ## 7. 当前未决问题
 
