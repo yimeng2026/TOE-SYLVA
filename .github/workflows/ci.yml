@@ -13,7 +13,7 @@ jobs:
     name: Honesty Audit
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Run verify_honest_repo.py
         run: |
           cd scripts
@@ -25,7 +25,7 @@ jobs:
     name: Core Sorry Audit
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check zero sorry in core SYLVA modules
         run: |
           COUNT=$(grep -rn '^\s*sorry\b' sylva_formalization/SylvaFormalization/SYLVA_*.lean 2>/dev/null | grep -v "_v5_4" | grep -v "^.*--" | wc -l)
@@ -43,8 +43,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Install dependencies
@@ -60,7 +60,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Build only the four locally audited targets
         uses: leanprover/lean-action@v1
         with:
@@ -75,7 +75,7 @@ jobs:
     name: Connection Law Database
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Count and audit connection laws
         run: |
           FILE="sylva_formalization/SylvaFormalization/SYLVA_ConnectionLaws.lean"
@@ -96,7 +96,7 @@ jobs:
     name: Known Gaps Check
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Verify framework/doc consistency
         run: |
           GAPS_FILE="framework/GAPS.md"
@@ -111,14 +111,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Generate proof rate dashboard
         run: python scripts/proof_rate_dashboard.py
       - name: Upload dashboard
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: proof-rate-dashboard
           path: framework/proof_rate_dashboard.md
@@ -127,8 +127,8 @@ jobs:
     name: Paper-Lineage Orphan Check
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Check paper-module lineage
