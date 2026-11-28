@@ -332,7 +332,7 @@ def validate_enaqc_transport():
     Delta = 100.0  # meV (bridge energy offset)
     
     # Dephasing rate range
-    gamma_range = np.logspace(-3, 2, 100)  # meV
+    gamma_range = np.logspace(-3, 4, 200)  # meV
     
     # Analytical steady-state efficiency for 3-site chain with dephasing
     # Simplified model: efficiency ~ J^2 * gamma / (gamma^2 + Delta^2 + 4*J^2)^2
@@ -560,4 +560,5 @@ def main():
     return report
 
 if __name__ == "__main__":
-    main()
+    report = main()
+    sys.exit(0 if report["all_passed"] else 1)
