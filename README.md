@@ -84,6 +84,8 @@ sylva_formalization/       Lean/Agda 源码与构建配置
 
 ## 5. 证据分级
 
+证据记录格式见 yimeng2026/evidence-schema（https://github.com/yimeng2026/evidence-schema）。
+
 请同时阅读[实证验证制度](framework/104_cnf_empirical_validation_protocol.md)和[证明治理](framework/proof_status.md)。
 
 | 类型 | 允许的结论 | 不允许的升格 |
