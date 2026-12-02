@@ -766,11 +766,11 @@ flowchart TB
 
 ### B.2 CNF动力学
 
-层间信息流遵循以下公理：
+层间信息流遵循以下约定（v1.1 修订，与 `62_mathematical_hierarchy_emergence.md` §2.1–2.3 对齐；旧"∀∃ 存在性公理"因与 62:43「不要求所有有序对都有映射」互斥、且属无构造的 F6 公理发明，现降级为**部分映射约定**）：
 
-1. **投影公理**: $\forall i > j, \exists \pi_{ij}: L_i \to L_j$
-2. **涌现公理**: $\forall i < j, \exists \mathcal{E}_{ij}: \mathcal{P}(L_i) \to L_j$
-3. **一致性**: $\pi_{jk} \circ \pi_{ij} = \pi_{ik}$
+1. **投影（部分）**: 对**已显式给定** Hom 集、恒等与复合的有序对 $(i,j)$，$i>j$，记投影 $\pi_{ij}: L_i \to L_j$；**不假设所有有序对都有映射**。
+2. **涌现（候选、非存在）**: $\mathcal{E}_{ij}$ 仅在某具体 $(s,t)$ 上给出映射规则 + 误差模型后，方记为候选涌现；**不宣称 $\forall i<j\,\exists\mathcal E_{ij}$**。可逆/伴随/Galois 须逐个构造验证（见 62 §3.2 不可逆反例 `cnf_countermodels.py C1`）。
+3. **一致性（条件）**: 当 $\pi_{ij},\pi_{jk}$ 均已构造时，才要求 $\pi_{jk}\circ\pi_{ij}=\pi_{ik}$。
 
 ---
 
