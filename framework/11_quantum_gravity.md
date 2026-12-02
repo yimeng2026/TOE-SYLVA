@@ -140,6 +140,14 @@ $$\ln C = \text{const} - \frac{m^2}{2} g_{\mu\nu} \Delta x^\mu \Delta x^\nu + O(
 
 $$-\frac{1}{2}\frac{\partial^2 \ln C}{\partial \Delta x^\mu \partial \Delta x^\nu} = \frac{m^2}{2} g_{\mu\nu}$$
 
+> **⚠️ Circular‑Pending / 背景假设清单（2026-12-03 复核，合成不完备 SID）**
+> 本节「度规由网络涌现」**当前判定 = Suspended**，非 Machine‑checked，原因：
+> 1. **循环**：第 133/135 行的 $C\propto\exp(-\tfrac{m^2}{2}s^2)$ 中 $s^2=g_{\mu\nu}\Delta x\Delta x$ 已含 $g_{\mu\nu}$；第 141 行"推出"的 $g_{\mu\nu}$ 其实是从含 $g$ 的定义里取回 $g$——被推导对象已出现在前提中。
+> 2. **本体错位**：第 122 行对 $C$ 求 $\partial^2/\partial x^\mu\partial x'^\nu$ 预设可微流形，而本节正要"涌现"该流形。
+> 3. **背景偷渡**：下文 Benincasa–Dowker 定理的前提是点集泊松洒入**已给定**的连续 $(\mathcal{M},g)$；用它论证"背景无关"是把结论当假设。
+> 4. **签名过度声称**：§2.2「因果网络必然给出洛伦兹签名」过强——因果偏序（Malament/HKM）至多定**共形类**，体积元/尺度不被因果序唯一固定。
+> 修复条件：给出不含 $g$ 的纯组合 $C$ 定义、并在其中重做上述步骤，方可升为 Metric；否则保留 Indicator（几何诠释类比）并附损失声明。
+
 #### 2.1.2 从离散到连续的数学构造
 
 **Gromov-Hausdorff极限**：
