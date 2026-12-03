@@ -287,7 +287,7 @@ $$U_{PMNS} = \begin{pmatrix} c_{12}c_{13} & s_{12}c_{13} & s_{13}e^{-i\delta} \\
 | $\sin^2\theta_{12}$ | 0.304 | 0.294-0.314 |
 | $\sin^2\theta_{23}$ | 0.573 | 0.545-0.596 |
 | $\sin^2\theta_{13}$ | 0.0222 | 0.0214-0.0231 |
-| $\delta_{CP}$ | $197°$ | $150°-240°$ |
+| $\delta_{CP}$ | $197^{\circ}$ | $150^{\circ}-240^{\circ}$ |
 
 #### 1.4.2 CNF解释：网络几何相位
 
@@ -319,9 +319,9 @@ $$\theta_{13} = \delta_{reactor} \quad \text{(反应堆层级)}$$
 
 **数值匹配**：
 
-- $\theta_{12} \approx 33.4°$：接近 $\pi/4$ 但有偏差（$\epsilon_{solar} \approx 11.6°$）
-- $\theta_{23} \approx 49.3°$：接近最大混合（$\epsilon_{atm} \approx -0.7°$）
-- $\theta_{13} \approx 8.5°$：小但非零（$\delta_{reactor} \approx 8.5°$）
+- $\theta_{12} \approx 33.4^{\circ}$：接近 $\pi/4$ 但有偏差（$\epsilon_{solar} \approx 11.6^{\circ}$）
+- $\theta_{23} \approx 49.3^{\circ}$：接近最大混合（$\epsilon_{atm} \approx -0.7^{\circ}$）
+- $\theta_{13} \approx 8.5^{\circ}$：小但非零（$\delta_{reactor} \approx 8.5^{\circ}$）
 
 **物理解释**：
 
@@ -862,7 +862,7 @@ $$m_\nu \sim 10^{-10} \text{ eV} \quad \text{(cosmological)}$$
 CNF做出以下可检验预测：
 
 1. **中微子质量层级**：$m_1 \ll m_2 \ll m_3$（正常层级）
-2. **CP相位**：$\delta_{CP} \approx -90°$（最大CP破坏）
+2. **CP相位**：$\delta_{CP} \approx -90^{\circ}$（最大CP破坏）
 3. **张量比**：$0.001 < r < 0.01$
 4. **谱指数跑动**：$\alpha_s \approx -0.005$
 5. **非高斯性**：$|f_{NL}| \sim 1-10$
