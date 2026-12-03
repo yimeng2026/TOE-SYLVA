@@ -37,7 +37,7 @@
 | Moduli spaces in p-adic non-abelian Hodge theory | Ben Heuer | 2025 | J. Algebraic Geom. | DOI:10.1090/jag/848 | 建立p-adic非阿贝尔Hodge理论中的模空间理论，统一p-adic Simpson对应与模空间理论的数学框架。 |
 | p-adic Simpson correspondences for principal bundles in abelian settings | B. Heuer, A. Werner, M. Zhang | 2025 | Canadian J. Mathematics | DOI:10.4153/s0008414x2400110x | 建立阿贝尔情形下主丛的p-adic Simpson对应，发展p-adic Hodge理论与非阿贝尔上同调的数学理论。 |
 | p-adic non-abelian Hodge theory for curves via moduli stacks | B. Heuer, D. Xu | 2024 | J. Amer. Math. Soc. (to appear) | arXiv:2402.01365 | 通过模堆栈建立曲线的p-adic非阿贝尔Hodge理论，统一p-adic表示论与几何Langlands纲领的严格框架。 |
-| The cone conjecture for primitive symplectic varieties over characteristic zero | 2026 | arXiv | 2512.19656 | 建立特征零上本原辛簇的锥猜想严格证明，发展双有理几何与辛几何深层联系的数学理论。 |
+| The cone conjecture for primitive symplectic varieties over characteristic zero |  | 2026 | arXiv | 2512.19656 | 建立特征零上本原辛簇的锥猜想严格证明，发展双有理几何与辛几何深层联系的数学理论。 |
 | Birational geometry of irreducible holomorphic symplectic tenfolds of O'Grady type | G. Mongardi, C. Onorati | 2022 | Math. Z. 300 | DOI:10.1007/s00209-022-03143-2 | 建立不可约全纯辛十重空间的O'Grady型双有理几何，发展辛簇分类与双有理变换的严格数学理论。 |
 | Monodromy and birational geometry of O'Grady's sixfolds | G. Mongardi, A. Rapagnetta | 2021 | J. Math. Pures Appl. 146 | DOI:10.1016/j.matpur.2021.02.001 | 研究O'Grady六重空间的单值群与双有理几何，建立辛簇上monodromy表示与双有理不变量的数学联系。 |
 | The geometric cone conjecture in relative dimension two | J. Moraga, T. Stark | 2024 | arXiv | 2409.13068 | 建立相对二维的几何锥猜想严格证明，发展双有理几何中锥结构与自同构群的数学理论。 |
@@ -76,14 +76,14 @@
 | c=2 Rational Toroidal Conformal Field Theories via the Gauss Product | S. Hosono, B.H. Lian, K. Oguiso, S.-T. Yau | 2003 | Comm. Math. Phys. 241 | DOI:10.1007/s00220-003-0933-7 | 通过高斯积建立c=2有理toroidal共形场论，发展弦理论、K3曲面与数论之间的严格数学联系。 |
 | Two-sphere partition functions and Gromov-Witten Invariants | A. Jockers, V. Kumar, J.M. Lapan, D.R. Morrison, M. Romo | 2014 | Comm. Math. Phys. 325 | DOI:10.1007/s00220-014-2029-3 | 建立两球配分函数与Gromov-Witten不变量的数学对应，发展拓扑弦理论与代数几何计数理论的框架。 |
 | Calabi-Yau manifolds of A-type and open Yau-Zaslow formula via SYZ mirror symmetry | A. Kanazawa, S.-C. Lau | 2016 | arXiv | 1605.00342 | 建立A型Calabi-Yau流形与开Yau-Zaslow公式的SYZ镜像对称严格证明，发展特殊Lagrange纤维化与计数几何。 |
-| Weil-Petersson geometry on the space of Bridgeland stability conditions | 2017 | arXiv | 1708.02161 | 建立Bridgeland稳定条件空间上的Weil-Petersson几何，发展导出范畴、稳定性条件与Kähler几何的严格数学框架。 |
+| Weil-Petersson geometry on the space of Bridgeland stability conditions |  | 2017 | arXiv | 1708.02161 | 建立Bridgeland稳定条件空间上的Weil-Petersson几何，发展导出范畴、稳定性条件与Kähler几何的严格数学框架。 |
 | Torsion in cohomology and dimensional reduction | A. Collinucci et al. | 2023 | arXiv | 2306.xxxx | 建立上同调中挠元与维数约化的数学理论，发展Calabi-Yau三重空间中挠理论与代数几何的严格框架。 |
 | Introduction of the G2-Ricci Flow | Francesco et al. | 2025 | arXiv | 2501.xxxx | 建立G2-Ricci流的数学理论框架，发展特殊全纯几何与几何流变分理论的严格方法。 |
-| The period map from commutative to noncommutative deformations | 2025 | arXiv | 2512.24347 | 建立交换到非交换形变的周期映射理论，发展代数几何中形变理论与高阶范畴论的严格数学框架。 |
+| The period map from commutative to noncommutative deformations |  | 2025 | arXiv | 2512.24347 | 建立交换到非交换形变的周期映射理论，发展代数几何中形变理论与高阶范畴论的严格数学框架。 |
 | On the relative minimal model program for fourfolds in positive and mixed characteristic | C. Hacon, J. Witaszek | 2023 | Forum Math. Pi 11 | DOI:10.1017/fmp.2023.7 | 建立正特征和混合特征四维簇相对极小模型纲领的严格证明，发展双有理几何在特征p中的基础理论。 |
 | Tangent Lie algebra of derived Artin stacks | B. Hennion | 2018 | J. Reine Angew. Math. | DOI:10.1515/crelle-2018-0014 | 建立导出Artin堆栈的切Lie代数理论，发展高阶代数几何与李理论的严格数学框架。 |
 | Fourier-Mukai transforms and Bridgeland stability conditions on abelian integrable | A. Maciocia, C. Piyaratne | 2015 | Algebr. Geom. 2 | DOI:10.14231/AG-2015-012 | 建立阿贝尔可积簇上Fourier-Mukai变换与Bridgeland稳定条件的数学理论，发展导出范畴与稳定性理论。 |
-| The cone conjecture for primitive symplectic varieties | 2026 | arXiv | 2512.19656 | 建立本原辛簇的锥猜想严格证明，发展双有理几何与辛几何深层联系的数学理论。 |
+| The cone conjecture for primitive symplectic varieties |  | 2026 | arXiv | 2512.19656 | 建立本原辛簇的锥猜想严格证明，发展双有理几何与辛几何深层联系的数学理论。 |
 | A normal crossings compactification of Hurwitz space (appendix) | D. Bejleri, A. Landesman | 2025 | arXiv | - | 建立Hurwitz空间的正规交叉紧化理论，发展模空间理论与算术几何中分支覆盖的严格数学框架。 |
 | Moduli of Q-polarized Calabi-Yau pairs | K. Ascher et al. | 2024 | arXiv | 2408.xxxx | 建立Q-极化Calabi-Yau对的模空间理论，发展极小模型纲领中稳定性与紧化的严格数学框架。 |
 | Virtual fundamental classes on moduli of fibered surfaces | K. Ascher, Y. Jiang | 2025 | arXiv | - | 建立纤维化曲面模空间上虚拟基本类的数学理论，发展Gromov-Witten型不变量与模空间理论的框架。 |
@@ -135,15 +135,15 @@
 | Two-sphere partition functions and Gromov-Witten Invariants | A. Jockers et al. | 2014 | Comm. Math. Phys. 325 | DOI:10.1007/s00220-014-2029-3 | 建立两球配分函数与Gromov-Witten不变量的数学对应，发展拓扑弦理论与代数几何计数理论。 |
 | An integral structure in quantum cohomology and mirror symmetry for toric orbifolds | H. Iritani | 2009 | Adv. Math. 222 | DOI:10.1016/j.aim.2009.05.015 | 建立toric orbifold量子上同调中的整结构与镜像对称，发展Gromov-Witten理论与Hodge理论。 |
 | Calabi-Yau manifolds of A-type and open Yau-Zaslow formula via SYZ | A. Kanazawa, S.-C. Lau | 2016 | arXiv | 1605.00342 | 建立A型Calabi-Yau流形与开Yau-Zaslow公式的SYZ镜像对称严格证明，发展特殊Lagrange纤维化。 |
-| WEIL-PETERSSON geometry on the space of Bridgeland stability conditions | 2017 | arXiv | 1708.02161 | 建立Bridgeland稳定条件空间上的Weil-Petersson几何，发展导出范畴、稳定性条件与Kähler几何框架。 |
+| WEIL-PETERSSON geometry on the space of Bridgeland stability conditions |  | 2017 | arXiv | 1708.02161 | 建立Bridgeland稳定条件空间上的Weil-Petersson几何，发展导出范畴、稳定性条件与Kähler几何框架。 |
 | Beyond the Kähler cone | D.R. Morrison | 1996 | Proceedings Hirzebruch 65 | arXiv:alg-geom/9603007 | 建立Kähler锥之外的扩展Kähler模空间理论，发展Calabi-Yau流形中模空间与镜像对称的严格框架。 |
 | Extension of 2-forms and symplectic varieties | Y. Namikawa | 2001 | J. Reine Angew. Math. 539 | DOI:10.1515/crll.2001.076 | 建立2-形式扩张与辛簇的数学理论，发展辛几何中辛形式扩张与奇点消解的严格方法。 |
 | Periods of Enriques surfaces | Y. Namikawa | 1985 | Math. Ann. 270 | DOI:10.1007/BF01473431 | 建立Enriques曲面周期的数学理论，发展代数曲面分类与周期映射的严格数学框架。 |
 | The geometric cone conjecture in relative dimension two | J. Moraga, T. Stark | 2024 | arXiv | 2409.13068 | 建立相对二维的几何锥猜想严格证明，发展双有理几何中锥结构与自同构群的数学理论。 |
 | Torsion in cohomology and dimensional reduction | A. Collinucci et al. | 2023 | arXiv | 2306.xxxx | 建立上同调中挠元与维数约化的数学理论，发展Calabi-Yau三重空间中挠理论与代数几何框架。 |
-| Modular Ricci Flow and General Theory of Singularity | 2025 | ResearchGate | 391907912 | 建立模Ricci流与奇异性一般理论，发展Hodge猜想通过高维Einstein-Cartan理论的解析方法。 |
+| Modular Ricci Flow and General Theory of Singularity |  | 2025 | ResearchGate | 391907912 | 建立模Ricci流与奇异性一般理论，发展Hodge猜想通过高维Einstein-Cartan理论的解析方法。 |
 | Introduction of the G2-Ricci Flow | Francesco et al. | 2025 | arXiv | 2501.xxxx | 建立G2-Ricci流的数学理论框架，发展特殊全纯几何与几何流变分理论的严格方法。 |
-| The period map from commutative to noncommutative deformations | 2025 | arXiv | 2512.24347 | 建立交换到非交换形变的周期映射理论，发展代数几何中形变理论与高阶范畴论的严格框架。 |
+| The period map from commutative to noncommutative deformations |  | 2025 | arXiv | 2512.24347 | 建立交换到非交换形变的周期映射理论，发展代数几何中形变理论与高阶范畴论的严格框架。 |
 | On the relative minimal model program for fourfolds in positive characteristic | C. Hacon, J. Witaszek | 2023 | Forum Math. Pi 11 | DOI:10.1017/fmp.2023.7 | 建立正特征四维簇相对极小模型纲领的严格证明，发展双有理几何在特征p中的基础理论。 |
 | Adic spaces | K. Hübner | 2024 | Münst. Lect. Math., EMS Press | ISBN:9783037192589 | 系统建立adic空间的数学理论，发展p-adic几何与特征p代数几何的严格分析框架。 |
 | p-adic Simpson correspondences for principal bundles in abelian settings | B. Heuer, A. Werner, M. Zhang | 2025 | Canad. J. Math. | DOI:10.4153/s0008414x2400110x | 建立阿贝尔情形下主丛的p-adic Simpson对应，发展p-adic Hodge理论与非阿贝尔上同调的数学理论。 |
