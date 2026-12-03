@@ -16,7 +16,7 @@
 [^aartsen-2013]: M. G. Aartsen et al. (IceCube Collaboration). Evidence for high-energy extraterrestrial neutrinos at the IceCube detector. Science 342, 1242856 (2013). https://doi.org/10.1126/science.1242856
 [^abbasi-2023-galactic]: R. Abbasi et al. (IceCube Collaboration). Observation of high-energy neutrinos from the Galactic plane. Science 380, 1338 (2023). https://doi.org/10.1126/science.ade9818
 [^abbasi-2022-ngc1068]: R. Abbasi et al. (IceCube Collaboration). Evidence for neutrino emission from the nearby active galaxy NGC 1068. Science 378, 538 (2022). https://doi.org/10.1126/science.abg3395
-[^aiello-2025]: S. Aiello et al. (KM3NeT Collaboration). Observation of an ultra-high-energy cosmic neutrino with KM3NeT. Nature 638, 376 (2025). https://doi.org/10.1038/s41586-024-08451-w
+[^aiello-2025]: S. Aiello et al. (KM3NeT Collaboration). Observation of an ultra-high-energy cosmic neutrino with KM3NeT. Nature 638, 376 (2025). https://doi.org/10.1038/s41586-024-08543-1
 [^agostini-2020]: M. Agostini et al. (Borexino Collaboration). Experimental evidence of neutrinos produced in the CNO fusion cycle in the Sun. Nature 587, 577 (2020). https://doi.org/10.1038/s41586-020-2934-0
 [^appel-2022]: S. Appel et al. (Borexino Collaboration). Comprehensive measurement of pp-chain solar neutrinos. Nature 612, 685 (2022). https://doi.org/10.1038/s41586-022-05425-7
 

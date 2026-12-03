@@ -25,8 +25,8 @@
 [^murase-2017]: K. Murase. Active galactic nuclei as high-energy neutrino sources. In *Neutrino Astronomy: Current Status, Future Prospects*, World Scientific (2018). https://doi.org/10.1142/9789814759410_0002
 [^meszaros-2017]: P. Mészáros. Astrophysical sources of high-energy neutrinos in the IceCube era. Annu. Rev. Nucl. Part. Sci. 67, 45 (2017). https://doi.org/10.1146/annurev-nucl-101916-123304
 [^icecube-2018-txs2]: M. G. Aartsen et al. (IceCube Collaboration). Neutrino emission from the direction of the blazar TXS 0506+056 prior to the IceCube-170922A alert. Science 361, 147 (2018). https://doi.org/10.1126/science.aat2890
-[^ajello-2023]: M. Ajello, K. Murase and A. McDaniel. Disentangling the hadronic components in NGC 1068. Astrophys. J. 955, 56 (2023). https://doi.org/10.3847/1538-4357/ace8f3
-[^alekseev-1988]: E. N. Alekseev et al. (Baksan Collaboration). Detection of the neutrino signal from SN 1987A using the Baksan underground scintillation telescope. Phys. Lett. B 205, 209 (1988). https://doi.org/10.1016/0370-2693(88)91683-0
+[^ajello-2023]: M. Ajello, K. Murase and A. McDaniel. Disentangling the hadronic components in NGC 1068. Astrophys. J. 955, 56 (2023). https://doi.org/10.3847/2041-8213/acf296
+[^alekseev-1988]: E. N. Alekseev et al. (Baksan Collaboration). Detection of the neutrino signal from SN 1987A using the Baksan underground scintillation telescope. Phys. Lett. B 205, 209 (1988). https://doi.org/10.1016/0370-2693(88)91651-6
 [^ludhova-2022]: L. Ludhova. Neutrinos from supernovae. Ann. Phys. (Berlin) 535, 2200568 (2023). https://doi.org/10.1002/andp.202200568
 [^abbott-2017-gw170817]: B. P. Abbott et al. (LIGO, Virgo, Fermi-GBM, INTEGRAL). Gravitational waves and gamma-rays from a binary neutron star merger: GW170817 and GRB 170817A. Astrophys. J. Lett. 848, L13 (2017). https://doi.org/10.3847/2041-8213/aa920c
 [^icecube-2017-gw]: M. G. Aartsen et al. (IceCube Collaboration). Search for neutrinos from gravitational waves with IceCube. Astrophys. J. 850, 35 (2017). https://doi.org/10.3847/1538-4357/aa970d

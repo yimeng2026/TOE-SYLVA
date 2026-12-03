@@ -38,7 +38,7 @@ Super-Kamiokande实验利用50千吨纯水切伦科夫探测器，主要对⁸B�
 [^abbasi-2021-hese]: R. Abbasi et al. (IceCube Collaboration). The IceCube high-energy starting event sample: description and flux characterization with 7.5 years of data. Phys. Rev. D 104, 022002 (2021). https://doi.org/10.1103/PhysRevD.104.022002
 [^icecube-2018-txs]: M. G. Aartsen et al. (IceCube, Fermi-LAT, MAGIC, etc.). Multimessenger observations of a flaring blazar coincident with high-energy neutrino IceCube-170922A. Science 361, eaat1378 (2018). https://doi.org/10.1126/science.aat1378
 [^avrorin-2025]: A. Avrorin et al. (Baikal-GVD Collaboration). Overview of the Baikal-GVD neutrino telescope: 2024 status. EPJ Web Conf. 319, 04002 (2025). https://doi.org/10.1051/epjconf/202531904002
-[^adriani-2025]: O. Adriani et al. (KM3NeT Collaboration). Ultrahigh-energy event KM3-230213A within the global neutrino landscape. Phys. Rev. X 15, 031016 (2025). https://doi.org/10.1103/PhysRevX.15.031016
+[^adriani-2025]: O. Adriani et al. (KM3NeT Collaboration). Ultrahigh-energy event KM3-230213A within the global neutrino landscape. Phys. Rev. X 15, 031016 (2025). https://doi.org/10.1103/yypk-zmb8
 [^li-2025]: S. W. Li et al. Clash of the Titans: ultra-high energy KM3NeT event versus IceCube data. arXiv:2502.04508 (2025). https://arxiv.org/abs/2502.04508
 [^halzen-2002]: F. Halzen and D. Hooper. High-energy neutrino astronomy: the cosmic ray connection. Rept. Prog. Phys. 65, 1025 (2002). https://doi.org/10.1088/0034-4885/65/7/201
 [^borexino-2008]: C. Arpesella et al. (Borexino Collaboration). First real time detection of ⁷Be solar neutrinos by Borexino. Phys. Lett. B 658, 101 (2008). https://doi.org/10.1016/j.physletb.2007.09.054
