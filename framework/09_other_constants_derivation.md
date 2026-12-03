@@ -104,7 +104,7 @@ $$\boxed{G_F = \frac{\sqrt{2} \cdot g_{inter}^2 \cdot \langle C_{inter} \rangle^
 
 4. **与标准表达式对比**：
    标准理论中：$\mathcal{M} \sim \frac{G_F}{\sqrt{2}}$
-   
+  
    因此：
    $$G_F = \frac{\sqrt{2} g_{inter}^2 \langle C_{inter} \rangle^2}{\Delta_L \cdot M_{inter}^2}$$
 
@@ -496,7 +496,7 @@ $$\boxed{v^2 = \frac{\langle C_{inter} \rangle}{\ell_P^2} \cdot \hbar c}$$
 **数量级验证**：
 - $\langle C_{inter} \rangle \sim 10^{-34}$（无量纲连通性）
 - $\ell_P \approx 10^{-35}$ m
-- 
+-
 
 $$v^2 \sim \frac{10^{-34}}{(10^{-35})^2} \cdot 10^{-35} \cdot 3 \times 10^8 \text{ (SI units)}$$
 
@@ -651,21 +651,27 @@ $$\boxed{T_\nu = T_\gamma \cdot \left(\frac{g_{*}^{(final)}}{g_{*}^{(initial)}}\
 ## 附录：关键公式汇总
 
 ### 费米耦合常数
+
 $$G_F = \frac{\sqrt{2} \cdot g_{inter}^2 \cdot \langle C_{inter} \rangle^2}{8 \pi \cdot M_{Planck}^2 \cdot \Delta_L}$$
 
 ### W玻色子质量
+
 $$M_W^2 = \frac{g_{inter}^2 \cdot v^2}{4} = \frac{g_{inter}^2 \cdot \langle C_{inter} \rangle \cdot \ell_P^{-2}}{4}$$
 
 ### 弱力程
+
 $$r_{weak} \sim \frac{\ell_P^2}{\sqrt{g_{inter} \langle C_{inter} \rangle}}$$
 
 ### 宇宙学常数
+
 $$\Lambda = \frac{8\pi}{3} \cdot \frac{\rho_{defect}}{\ell_P^2} = \frac{8\pi}{3} \cdot \frac{\delta_{topo}}{\ell_P^2} \cdot \frac{1}{R_{horizon}^4}$$
 
 ### 希格斯VEV
+
 $$v^2 = \frac{\langle C_{inter} \rangle}{\ell_P^2} \cdot \hbar c$$
 
 ### 强耦合常数
+
 $$\alpha_s = \frac{\Omega_{d_{eff}}}{4\pi} \cdot \frac{\langle C_{color} \rangle}{\langle C_{total} \rangle} \cdot \frac{1}{1 + \beta_0 \ln(Q^2/\Lambda_{QCD}^2)}$$
 
 ---
