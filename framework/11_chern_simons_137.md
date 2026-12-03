@@ -85,7 +85,7 @@ $$\Phi(\mathcal{C}) = (M_\mathcal{C}, G_\mathcal{C}, k_\mathcal{C})$$
 
 1. **流形构造**：因果网络的" thickenning "产生一个3维流形
    $$M_\mathcal{C} = \mathcal{C} \times [0,1] / \sim$$
-   
+  
 2. **规范群选择**：
    $$G_\mathcal{C} = \text{Aut}(\mathcal{C})$$
    因果网络的自同构群决定规范对称性
@@ -366,18 +366,23 @@ $$\alpha^{-1} : G_{Newton}^{-1} : ... = 137 : 10^{38} : ...$$
 ## 附录 A：关键公式汇总
 
 ### A.1 陈-西蒙斯作用量
+
 $$S_{CS} = \frac{k}{4\pi} \int_M \text{Tr}\left(A \wedge dA + \frac{2}{3}A \wedge A \wedge A\right)$$
 
 ### A.2 陈数
+
 $$c_1 = \frac{1}{2\pi} \int_\Sigma F$$
 
 ### A.3 层化陈-西蒙斯数
+
 $$n_{CS}^{strat} = \sum_{\alpha} n_\alpha \cdot w_\alpha$$
 
 ### A.4 精细结构常数
+
 $$\alpha = \frac{e^2}{4\pi\varepsilon_0 \hbar c} \approx \frac{1}{137.035999...}$$
 
 ### A.5 拓扑公式
+
 $$\alpha^{-1} = n_{CS}^{strat} = 137 + \delta_{QED}$$
 
 ---
