@@ -104,7 +104,7 @@ This section provides a step-by-step protocol for verifying any AI-assisted math
    - The statement as presented in the paper.
 2. Compare them side by side. Are they equivalent?
    - **Common F3 pattern:** The paper states a "simplified" version that is actually a different (usually weaker or false) statement.
-   - **Example:** MNOP is \(Z'_{\mathrm{DT}} = Z'_{\mathrm{GW}}\) under \(q = -e^{i\lambda}\). A paper claiming it is \(N_{\mathrm{DT}} = (-1)^{d-1} d^{2g-1} N_{\mathrm{GW}}\) has committed F3.
+   - **Example:** MNOP is $Z'_{\mathrm{DT}} = Z'_{\mathrm{GW}}$ under $q = -e^{i\lambda}$. A paper claiming it is $N_{\mathrm{DT}} = (-1)^{d-1} d^{2g-1} N_{\mathrm{GW}}$ has committed F3.
 3. Expected time: ~5 minutes per theorem. For a paper discussing 10 major results, budget 1 hour.
 
 ### E.4 Phase 4: Global-Argument Audit (targets F4)
