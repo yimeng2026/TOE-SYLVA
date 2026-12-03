@@ -1618,10 +1618,10 @@ $$\langle e^{\int \phi_0 \mathcal{O}} \rangle_{CFT} = Z_{bulk}[\phi|_{\partial} 
 
 | 公式 | 含义 | 参考 |
 |------|------|------|
-| $g_{\mu\nu} = -\frac{1}{2}\partial_\mu\partial'_\nu \ln C|_{x'=x}$ | 涌现度规 | 式(2.2) |
+| $g_{\mu\nu} = -\frac{1}{2}\partial_\mu\partial'_\nu \ln C\vert _{x'=x}$ | 涌现度规 | 式(2.2) |
 | $S_{BH} = A/4G_N\hbar$ | 黑洞熵 | 式(4.1) |
 | $S_A = \text{Area}(\gamma_A)/4G_N$ | RT公式 | 式(5.1) |
-| $\hat{A}|j\rangle = 8\pi G_N\hbar\gamma\sqrt{j(j+1)}|j\rangle$ | 面积谱 | 式(3.1) |
+| $\hat{A}\vert j\rangle = 8\pi G_N\hbar\gamma\sqrt{j(j+1)}\vert j\rangle$ | 面积谱 | 式(3.1) |
 | $G_{\mu\nu} = 8\pi G_N T_{\mu\nu}$ | 爱因斯坦方程 | 式(2.1) |
 
 ---

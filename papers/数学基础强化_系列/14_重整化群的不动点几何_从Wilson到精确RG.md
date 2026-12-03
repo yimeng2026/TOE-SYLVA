@@ -185,7 +185,7 @@ $n=1,\varepsilon=1$（三维 Ising 类）：$\nu=\frac12+\frac{3}{36}=\frac{7}{1
 |---|---|
 | "相关算符数 = 需要微调的参数数" | (c) $\mathrm{codim}\,\Sigma_{\rm crit}=n_+$ |
 | "普适类内指数相同" | (c) $\mathcal B(g^*)$ 共享 $\{y_a\}$ |
-| "无关方向决定修正项（corrections to scaling）" | (a)(b)：负 $y_a$ 方向给出 $f$ 的 $b^{-|y_a|}$ 修正级数 |
+| "无关方向决定修正项（corrections to scaling）" | (a)(b)：负 $y_a$ 方向给出 $f$ 的 $b^{-\vert y_a\vert }$ 修正级数 |
 
 ### 3.3 假设缺口的如实登记（三层）
 
@@ -288,7 +288,7 @@ c-定理给出"流是（关于 Zamolodchikov 度规的）梯度型耗散流"的�
 | 09 号判据概念 | 本文对应物 | 接口内容 |
 |---|---|---|
 | 曲率奇异性 = 相变 | 不动点 $g^*$ 的临界曲面 $\Sigma_{\rm crit}$ | 奇异性位于 $W^s(g^*)$，其余维 $=n_+$（定理 3.1(c)） |
-| 度规分量发散 $g_{tt}\sim|t|^{-\alpha}$ | 相关方向本征值 $y_t$ | $\alpha=2-d/y_t$（Josephson + Fisher 恒等式，38 号定理 2.7 口径）【已证（代数组装）】 |
+| 度规分量发散 $g_{tt}\sim\vert t\vert ^{-\alpha}$ | 相关方向本征值 $y_t$ | $\alpha=2-d/y_t$（Josephson + Fisher 恒等式，38 号定理 2.7 口径）【已证（代数组装）】 |
 | 标度关系（Rushbrooke/Widom） | 命题 2.2(d) | 标度关系 = 自由能齐次性的代数恒等 |
 | 判据的机器化登记（09 号 §8） | §8 Lean 骨架 | 同一债务链（Q 分级） |
 

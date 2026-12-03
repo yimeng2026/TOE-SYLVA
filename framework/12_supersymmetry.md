@@ -314,8 +314,8 @@ $$\Phi(x, \theta) = \phi(x) + \theta^\alpha \psi_\alpha(x) + \theta^2 F(x)$$
 | 超场分量 | 网络对应 | 物理意义 |
 |---------|---------|---------|
 | $\phi(x)$ | $\langle \text{Layer}_{2n} \rangle$ | 玻色基态 |
-| $\psi_\alpha(x)$ | $\langle \text{Layer}_{2n} | \hat{T} | \text{Layer}_{2n+1} \rangle$ | 层间跃迁振幅 |
-| $F(x)$ | $\langle \text{Layer}_{2n} | \hat{T}^2 | \text{Layer}_{2n} \rangle$ | 辅助场（运动方程约束）|
+| $\psi_\alpha(x)$ | $\langle \text{Layer}_{2n} \vert  \hat{T} \vert  \text{Layer}_{2n+1} \rangle$ | 层间跃迁振幅 |
+| $F(x)$ | $\langle \text{Layer}_{2n} \vert  \hat{T}^2 \vert  \text{Layer}_{2n} \rangle$ | 辅助场（运动方程约束）|
 
 ---
 

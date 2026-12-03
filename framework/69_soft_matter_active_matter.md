@@ -1014,7 +1014,7 @@ $$W = k_B T \ln\frac{p_{final}}{p_{initial}} = k_B T \ln 2$$
 | 液晶 | Landau-de Gennes: $f = \frac{1}{2}a(T-T^*)Q^2 - \frac{1}{3}bQ^3 + \frac{1}{4}cQ^4$ |
 | 聚合物 | Flory指数: $\langle R^2 \rangle \sim N^{2\nu}b^2, \nu = 3/(d+2)$ |
 | 胶体 | DLVO: $U = -\frac{A_H a}{12h} + 4\pi\varepsilon a^2\psi_0^2 \frac{e^{-\kappa h}}{r}$ |
-| 活性物质 | Toner-Tu: $\partial_t \mathbf{v} + \lambda_1(\mathbf{v}\cdot\nabla)\mathbf{v} = -\nabla P + \alpha\mathbf{v} - \beta|\mathbf{v}|^2\mathbf{v} + \mu\nabla^2\mathbf{v}$ |
+| 活性物质 | Toner-Tu: $\partial_t \mathbf{v} + \lambda_1(\mathbf{v}\cdot\nabla)\mathbf{v} = -\nabla P + \alpha\mathbf{v} - \beta\vert \mathbf{v}\vert ^2\mathbf{v} + \mu\nabla^2\mathbf{v}$ |
 | 涨落定理 | Jarzynski: $\langle e^{-\beta W} \rangle = e^{-\beta\Delta F}$ |
 | 粘弹性 | Maxwell: $\sigma + \tau_M \dot{\sigma} = \eta\dot{\varepsilon}$ |
 

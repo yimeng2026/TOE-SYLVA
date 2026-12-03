@@ -343,11 +343,11 @@ $$\chi = \frac{\beta}{1 - T_c/T} = \frac{1}{k_B(T-T_c)} \sim |t|^{-1}$$
 
 | 指数 | 定义 | 条件 |
 |------|------|------|
-| $\alpha$ | $C \sim |t|^{-\alpha}$ | $h = 0$, $t \to 0$ |
+| $\alpha$ | $C \sim \vert t\vert ^{-\alpha}$ | $h = 0$, $t \to 0$ |
 | $\beta$ | $m \sim (-t)^\beta$ | $h = 0^+$, $t \to 0^-$ |
-| $\gamma$ | $\chi \sim |t|^{-\gamma}$ | $h = 0$, $t \to 0$ |
-| $\delta$ | $h \sim |m|^\delta \text{sgn}(m)$ | $t = 0$, $h \to 0$ |
-| $\nu$ | $\xi \sim |t|^{-\nu}$ | $h = 0$, $t \to 0$ |
+| $\gamma$ | $\chi \sim \vert t\vert ^{-\gamma}$ | $h = 0$, $t \to 0$ |
+| $\delta$ | $h \sim \vert m\vert ^\delta \text{sgn}(m)$ | $t = 0$, $h \to 0$ |
+| $\nu$ | $\xi \sim \vert t\vert ^{-\nu}$ | $h = 0$, $t \to 0$ |
 | $\eta$ | $G(r) \sim r^{-(d-2+\eta)}$ | $t = 0$, $r \to \infty$ |
 
 其中 $t = (T-T_c)/T_c$ 是约化温度，$\xi$ 是关联长度，$G(r)$ 是关联函数。

@@ -175,7 +175,7 @@ $$K_\infty(\xi) = \frac{\sin(\pi\xi)}{\pi\xi}$$
 
 | 区域 | 标度行为 | 普适性核 | 适用系综 |
 |------|----------|----------|----------|
-| 体区(Bulk) | $|\lambda| < 2\sigma$ | $\frac{\sin(\pi\xi)}{\pi\xi}$ | GUE |
+| 体区(Bulk) | $\vert \lambda\vert  < 2\sigma$ | $\frac{\sin(\pi\xi)}{\pi\xi}$ | GUE |
 | 软边缘(Soft Edge) | $\lambda \approx \pm 2\sigma$ | Airy核 | GUE |
 | 硬边缘(Hard Edge) | $\lambda \approx 0$ (正定约束) | Bessel核 | Wishart/LUE |
 

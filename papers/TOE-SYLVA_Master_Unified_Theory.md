@@ -4408,11 +4408,11 @@ L4 (形式层): Hirota双线性恒等式 ↔ Plücker关系
 |---------|--------|------|
 | KdV方程 | $u_t + 6uu_x + u_{xxx} = 0$ | 32.1 |
 | Lax方程 | $\partial_t L = [A, L]$ | 32.2 |
-| NLSE | $iu_\xi + u_{\tau\tau}/2 + |u|^2 u = 0$ | 32.6 |
+| NLSE | $iu_\xi + u_{\tau\tau}/2 + \vert u\vert ^2 u = 0$ | 32.6 |
 | Hirota双线性 | $(D_x^4 + D_x D_t)\tau \cdot \tau = 0$ | 32.4 |
 | Tau函数行列式 | $\tau = \det(I + C)$ | 32.12 |
 | N孤子解 | $u = 2\partial_x^2 \ln\det(I + C)$ | 32.3 |
-| GPE | $i\hbar\partial_t \Psi = (-\hbar^2\nabla^2/2m + V + g|\Psi|^2)\Psi$ | 32.8 |
+| GPE | $i\hbar\partial_t \Psi = (-\hbar^2\nabla^2/2m + V + g\vert \Psi\vert ^2)\Psi$ | 32.8 |
 | RTT关系 | $R_{12}T_1 T_2 = T_2 T_1 R_{12}$ | 32.14 |
 
 ---
@@ -4600,7 +4600,7 @@ L4 (形式层): Hirota双线性恒等式 ↔ Plücker关系
 | KZ | Knizhnik-Zamolodchikov | KZ方程 | 保形场论中的平行输运方程 |
 | $\beta_2$ | GVD parameter | 群速度色散参数 | NLSE中的二阶色散系数 |
 | $\gamma$ | Nonlinear coefficient | 非线性系数 | Kerr效应强度参数 |
-| $L_D$ | Dispersion length | 色散长度 | $T_0^2/|\beta_2|$ |
+| $L_D$ | Dispersion length | 色散长度 | $T_0^2/\vert \beta_2\vert $ |
 | $\xi$ | Healing length | 愈合长度 | BEC孤子的特征尺度 |
 | DKS | Dissipative Kerr Soliton | 耗散克尔孤子 | 微腔中的稳定孤子态 |
 | SOC | Spin-Orbit Coupling | 自旋-轨道耦合 | BEC中的人工规范场 |

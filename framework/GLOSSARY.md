@@ -1334,7 +1334,7 @@
 | $\mathcal{Z}$ | 配分函数 | 统计力学、场论 |
 | $T_{\mu\nu}$ | 能量动量张量 | 场论、广义相对论 |
 | $j^\mu$ | 守恒流 | 场论 |
-| $|0\rangle$ | 真空态 | 量子场论 |
+| $\vert 0\rangle$ | 真空态 | 量子场论 |
 | $a^\dagger, a$ | 产生/湮灭算符 | 二次量子化 |
 | $: \cdots :$ | 正规序 | 场论 |
 | $T\{\cdots\}$ | 时序乘积 | 微扰理论 |
@@ -1380,7 +1380,7 @@
 | $\alpha_n^\mu, \tilde{\alpha}_n^\mu$ | 振动模式 | 弦量子化 |
 | $L_n, \tilde{L}_n$ | Virasoro生成元 | 约束条件 |
 | $c, \tilde{c}$ | 中心荷 | 共形反常 |
-| $|\text{NS}\rangle, |\text{R}\rangle$ | Neveu-Schwarz/Ramond | 超弦sector |
+| $\vert \text{NS}\rangle, \vert \text{R}\rangle$ | Neveu-Schwarz/Ramond | 超弦sector |
 | $T_p$ | D$p$-brane张力 | $(2\pi)^{-p}(\alpha')^{-(p+1)/2}$ |
 | $G_3, F_5$ | R-R场强 | Ramond-Ramond场 |
 | $H_3$ | NS-NS场强 | Neveu-Schwarz场 |

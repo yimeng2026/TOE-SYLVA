@@ -127,7 +127,7 @@ p-adic AdS/CFT 在 Bruhat-Tits 树上的实现与 SYLVA 因果网络具有惊人
 | 阳（刚性、可测） | 阴（柔性、隐含） |
 |-----------------|----------------|
 | 实位置 $\infty$（连续、可微） | p-adic 位置 $p$（离散、完全不连通） |
-| Archimedes 度量（$|x+y| \le |x|+|y|$） | 超度量（$|x+y|_p \le \max(|x|_p,|y|_p)$） |
+| Archimedes 度量（$\vert x+y\vert  \le \vert x\vert +\vert y\vert $） | 超度量（$\vert x+y\vert _p \le \max(\vert x\vert _p,\vert y\vert _p)$） |
 | 微分几何（连续曲率） | 组合几何（Bruhat-Tits 树） |
 | 因果网络连续极限（SYLVA M7） | 因果网络离散底层（SYLVA M1-M3） |
 
