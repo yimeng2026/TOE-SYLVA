@@ -8,7 +8,7 @@
 
 本文梳理了 **MNOP 猜想**（Maulik–Nekrasov–Okounkov–Pandharipande, 2006）从提出到证明的完整历程，并重点阐述 John Pardon 在 2023 年给出的突破性证明思路。
 
-MNOP 猜想断言：对 Calabi–Yau 三维流形，Gromov–Witten（GW）配分函数与 Donaldson–Thomas（DT）配分函数在变量替换 \(q = -e^{i\lambda}\) 下相等。该猜想在经历十七年的部分进展后，由 Pardon 通过构造 **一维闭链的 Grothendieck 群** 和 **复解析一般横截性定理** 证明了反典则丛 nef 情形下的 primary insertions 版本（arXiv:2308.02948）。2026 年 Pardon 因此项工作与其他成就获 Fields Medal。
+MNOP 猜想断言：对 Calabi–Yau 三维流形，Gromov–Witten（GW）配分函数与 Donaldson–Thomas（DT）配分函数在变量替换 $q = -e^{i\lambda}$ 下相等。该猜想在经历十七年的部分进展后，由 Pardon 通过构造 **一维闭链的 Grothendieck 群** 和 **复解析一般横截性定理** 证明了反典则丛 nef 情形下的 primary insertions 版本（arXiv:2308.02948）。2026 年 Pardon 因此项工作与其他成就获 Fields Medal。
 
 本文的特色在于：每一条声明均可通过"来源清单"追溯至公开可查的原始文献；对 Pardon 证明思路的阐述严格按照论文本身的框架（而非事后编造的"归纳法"）；坦率地标注了当前证明的边界（descendents 未覆盖、反典则丛 nef 假设不可移除）。
 
@@ -66,48 +66,48 @@ MNOP 猜想断言：对 Calabi–Yau 三维流形，Gromov–Witten（GW）配�
 
 ### 1.1 Gromov–Witten 不变量
 
-故事从 1985 年前后 Mikhail Gromov 引入**伪全纯曲线**开始 [Gromov1985]。给定一个辛流形（或射影代数簇）\(X\)，想"数一数"里面有多少条曲线满足某些几何条件（比如穿过指定的子流形）。
+故事从 1985 年前后 Mikhail Gromov 引入**伪全纯曲线**开始 [Gromov1985]。给定一个辛流形（或射影代数簇）$X$，想"数一数"里面有多少条曲线满足某些几何条件（比如穿过指定的子流形）。
 
-**问题**：模空间 \(\overline{\mathcal{M}}_{g,n}(X,\beta)\)（稳定映射的模叠）往往是奇异的、甚至维数不纯。直接数点会数出分数或无穷。
+**问题**：模空间 $\overline{\mathcal{M}}_{g,n}(X,\beta)$（稳定映射的模叠）往往是奇异的、甚至维数不纯。直接数点会数出分数或无穷。
 
 **解法**（1990 年代成熟,Li–Tian 1998 [LT1],Behrend–Fantechi 1997 [B1]）：给模空间装备一个**虚基本类**（virtual fundamental class）
-\[
+$$
 [\overline{\mathcal{M}}_{g,n}(X,\beta)]^{\mathrm{virt}} \in A_{\mathrm{vdim}}(\overline{\mathcal{M}}_{g,n}(X,\beta))
-\]
+$$
 这是通过**完美障碍理论**（perfect obstruction theory）构造的——Behrend–Fantechi 的"内在法锥"给出了纯代数的通用做法。直观上,这就是"假设一切横截时,模空间应有的基本类"。
 
 **Gromov–Witten 不变量**定义为
-\[
+$$
 \langle \gamma_1,\dots,\gamma_n\rangle_{g,\beta}^X \;:=\; \int_{[\overline{\mathcal{M}}_{g,n}(X,\beta)]^{\mathrm{virt}}} \mathrm{ev}_1^*(\gamma_1)\smile\cdots\smile \mathrm{ev}_n^*(\gamma_n)
-\]
-其中 \(\gamma_i\in H^*(X)\) 是插入类,\(\mathrm{ev}_i\) 是第 \(i\) 个标记点的赋值映射。当 \(\sum \mathrm{codim}(\gamma_i)=\mathrm{vdim}\) 时积分非零。
+$$
+其中 $\gamma_i\in H^*(X)$ 是插入类,$\mathrm{ev}_i$ 是第 $i$ 个标记点的赋值映射。当 $\sum \mathrm{codim}(\gamma_i)=\mathrm{vdim}$ 时积分非零。
 
 > **关键词**："virtual"这个词承载了很多重量（引 Jim Bryan 的话："These numbers are far from the literal count" [Q1]）。GW 不变量不是"字面意义上的曲线条数",而是"如果横截了会是多少"的代理。
 
 ### 1.2 Donaldson–Thomas 不变量
 
-另一条线索由 Donaldson–Thomas 1998 年提出 [DT1]。思路完全不同：不是去数"映射",而是去数 \(X\) 上的**凝聚层**（具体地,是 Hilbert 概型 \(\mathrm{Hilb}^{\beta,n}(X)\) 参数化的一维子概型,其同调类为 \(\beta\)、Euler 特征为 \(n\)）。
+另一条线索由 Donaldson–Thomas 1998 年提出 [DT1]。思路完全不同：不是去数"映射",而是去数 $X$ 上的**凝聚层**（具体地,是 Hilbert 概型 $\mathrm{Hilb}^{\beta,n}(X)$ 参数化的一维子概型,其同调类为 $\beta$、Euler 特征为 $n$）。
 
 对 Calabi–Yau 三维流形,这个模空间自带一个**零维的**完美障碍理论（由 Serre 对偶给出）,因此它的虚基本类是一个零维链,积分出来就是一个**整数**
-\[
+$$
 \mathrm{DT}_{\beta,n}(X) \;:=\; \int_{[\mathrm{Hilb}^{\beta,n}(X)]^{\mathrm{virt}}} 1 \;\in\; \mathbb{Z}.
-\]
+$$
 
 **一个漂亮的事实**（Behrend 证明,见 [B2,JS1]）：DT 不变量可以写成 Hilbert 概型上的一个**加权 Euler 特征**
-\[
+$$
 \mathrm{DT}_{\beta,n}(X) \;=\; \sum_{k\in\mathbb{Z}} k \cdot e\bigl(\nu^{-1}(k)\bigr),
-\]
-其中 \(\nu:\mathrm{Hilb}^{\beta,n}(X)\to\mathbb{Z}\) 是**Behrend 函数**——一个在奇异点处取非平凡值的构造性函数。这就是为什么 DT 不变量又叫"weighted Euler characteristic"。
+$$
+其中 $\nu:\mathrm{Hilb}^{\beta,n}(X)\to\mathbb{Z}$ 是**Behrend 函数**——一个在奇异点处取非平凡值的构造性函数。这就是为什么 DT 不变量又叫"weighted Euler characteristic"。
 
 > **直观对比**：GW 是从"曲线映射"角度数,DT 是从"层/理想"角度数。两者在数学上看起来毫无关系——不同的模空间、不同的障碍理论、不同的几何直觉。
 
 ### 1.3 一个经典例子：五次 Calabi–Yau 三倍
 
-三次曲面（quintic threefold）是这条故事线的常客。模空间 \(\mathrm{Hilb}\) 参数化其中的直线（degree 1）是一个离散的 2875 点集,因此
-\[
+三次曲面（quintic threefold）是这条故事线的常客。模空间 $\mathrm{Hilb}$ 参数化其中的直线（degree 1）是一个离散的 2875 点集,因此
+$$
 \mathrm{DT}_{\mathrm{line}} = 2875.
-\]
-同样,二次曲线（degree 2）给出 \(\mathrm{DT}=609250\) [DT1]。这些**整数**就是 DT 理论的招牌：它数出来的是真正的整数,而不是分数。
+$$
+同样,二次曲线（degree 2）给出 $\mathrm{DT}=609250$ [DT1]。这些**整数**就是 DT 理论的招牌：它数出来的是真正的整数,而不是分数。
 
 （注：这正是 Candelas et al. 1991 在 *Nuclear Physics B* 359(1) 用镜像对称算出的同一个 2875、609250、317206375…序列 [Can91]——镜像对称和 GW/DT 的纠缠是另一条线索,本文不展开。）
 
@@ -124,21 +124,21 @@ MNOP 猜想断言：对 Calabi–Yau 三维流形，Gromov–Witten（GW）配�
 
 他们提出的猜想（后来被命名为 MNOP）的真实形态是**生成函数层面**的等式,**不是**逐项等式。
 
-记 \(Z_{\mathrm{GW}}'(X)\) 是去常数映射后的 **GW 配分函数**（generating function,变量 \(\lambda\) 标记亏格 \(g\),\(t_\beta\) 标记同调类 \(\beta\)）,\(Z_{\mathrm{DT}}'(X)\) 是去 \(\beta=0\) 后的 **DT 配分函数**（变量 \(q\) 标记 Euler 特征）。
+记 $Z_{\mathrm{GW}}'(X)$ 是去常数映射后的 **GW 配分函数**（generating function,变量 $\lambda$ 标记亏格 $g$,$t_\beta$ 标记同调类 $\beta$）,$Z_{\mathrm{DT}}'(X)$ 是去 $\beta=0$ 后的 **DT 配分函数**（变量 $q$ 标记 Euler 特征）。
 
 > **MNOP 猜想（真实版,Compositio 142(5) 2006）**：在变量替换
-> \[
+> $$
 > q \;=\; -e^{i\lambda}
-> \]
+> $$
 > 下,有
-> \[
+> $$
 > Z_{\mathrm{DT}}'(X) \;=\; Z_{\mathrm{GW}}'(X)
-> \]
+> $$
 > 作为形式幂级数相等。
 
 **几个必须强调的要点：**
 
-1. **这是配分函数的等式,不是逐项系数等式。** 把 \(q=-e^{i\lambda}\) 代进去,两边按 \(\lambda\) 和 \(t_\beta\) 展开后各项系数相等——但**不存在**一个像 \(N_{g,d}^{\mathrm{DT}}=(-1)^{d-1}d^{2g-1}N_{g,d}^{\mathrm{GW}}\) 这样简单的逐项封闭公式。这种"逐项简单公式"是后来被 AI 捏造出来的东西（见仓库审计报告 `AI_HALLUCINATION_REPORT_FINAL.md`）。
+1. **这是配分函数的等式,不是逐项系数等式。** 把 $q=-e^{i\lambda}$ 代进去,两边按 $\lambda$ 和 $t_\beta$ 展开后各项系数相等——但**不存在**一个像 $N_{g,d}^{\mathrm{DT}}=(-1)^{d-1}d^{2g-1}N_{g,d}^{\mathrm{GW}}$ 这样简单的逐项封闭公式。这种"逐项简单公式"是后来被 AI 捏造出来的东西（见仓库审计报告 `AI_HALLUCINATION_REPORT_FINAL.md`）。
 
 2. **带插入类（descendents）的情形**有进一步猜想：GW 边的 descendent 积分对应 DT 边的 universal sheaf 的 Chern 字符积分 [C1, Part II]。
 
@@ -171,9 +171,9 @@ MNOP 猜想断言：对 Calabi–Yau 三维流形，Gromov–Witten（GW）配�
 2023 年 8 月 5 日,John Pardon 在 arXiv 上传了论文 *Universally counting curves in Calabi–Yau threefolds*（arXiv:2308.02948）[P1]。截至 2025 年 8 月的 v3 版本为 65 页,归类于 math.AG 与 math.SG。
 
 **定理（Pardon, arXiv:2308.02948, Theorem 1.2 + Theorem 1.7, 简化版）：**
-设 \(X\) 是一个**反典则丛 nef**（in particular, 任意 Calabi–Yau 三维流形）的复三维流形。则它的曲线枚举不变量（GW、DT、PT 等）**完全由它们在"局部曲线"（local curves,即光滑射影曲线上的二维向量丛）上的取值决定**。
+设 $X$ 是一个**反典则丛 nef**（in particular, 任意 Calabi–Yau 三维流形）的复三维流形。则它的曲线枚举不变量（GW、DT、PT 等）**完全由它们在"局部曲线"（local curves,即光滑射影曲线上的二维向量丛）上的取值决定**。
 
-作为推论：对于这类 \(X\),**MNOP 猜想在 primary insertions（无 descendents）情形下成立**——前提是它在局部曲线上已知成立（而这一点由 Bryan–Pandharipande 与 Okounkov–Pandharipande 的早期工作所覆盖）[P1]。
+作为推论：对于这类 $X$,**MNOP 猜想在 primary insertions（无 descendents）情形下成立**——前提是它在局部曲线上已知成立（而这一点由 Bryan–Pandharipande 与 Okounkov–Pandharipande 的早期工作所覆盖）[P1]。
 
 > **为什么这是个大新闻**：Quanta 的报道说 Pardon 的证明"out of nowhere",Bryan 说他要不是因为 Pardon 的声誉,本会直接忽略这篇论文 [Q1]。2026 年 Pardon 因此项工作与其他成就获 Fields Medal [F1,F2]。
 
@@ -203,7 +203,7 @@ Pardon 在论文中注明,这个横截性结果"可能有独立兴趣" [P1]—�
 
 有了横截性,就可以定义曲线枚举不变量在一个更大的 Grothendieck 群上的"普适"版本。思路是：
 
-1. 对任意复三维流形 \(X\)（反典则丛 nef）,定义其曲线枚举不变量取值于 \(H^*_c(\mathcal{Z}(\mathrm{Cpx}_3))\)——某个复三维流形范畴上的双复形的同调 [P1, §1.1,公式(1.1)]。
+1. 对任意复三维流形 $X$（反典则丛 nef）,定义其曲线枚举不变量取值于 $H^*_c(\mathcal{Z}(\mathrm{Cpx}_3))$——某个复三维流形范畴上的双复形的同调 [P1, §1.1,公式(1.1)]。
 2. 证明这个普适不变量在"局部曲线"上退化回已知的 GW/DT/PT 不变量。
 3. 利用步骤 A+B 的自由性,**把局部曲线上的已知等式（MNOP for local curves, Bryan–Pandharipande [BP1] 与 Okounkov–Pandharipande [OP1]）延拓到所有反典则丛 nef 的三维流形上**。
 
@@ -211,7 +211,7 @@ Pardon 在论文中注明,这个横截性结果"可能有独立兴趣" [P1]—�
 
 把"普适曲线枚举不变量在局部曲线上满足 MNOP"与"它由局部曲线自由生成"拼起来,就得到：
 
-> 对任意反典则丛 nef 的三维流形 \(X\)（特别包括所有 Calabi–Yau 三维流形）,且只考虑 primary insertions（无 descendents）,MNOP 猜想成立。
+> 对任意反典则丛 nef 的三维流形 $X$（特别包括所有 Calabi–Yau 三维流形）,且只考虑 primary insertions（无 descendents）,MNOP 猜想成立。
 
 Pardon 在论文里也坦率地指出了**当前方法的边界**：
 
@@ -267,7 +267,7 @@ Pardon 的证明**不是**把模空间直接算出来。它的形态是：
 
 | 真实情况 | AI 幻觉版本 |
 |---------|------------|
-| MNOP 是生成函数等式 \(Z_{DT}'=Z_{GW}'\) 在 \(q=-e^{i\lambda}\) 下 [C1] | 捏造逐项公式 \(N_{DT}=(-1)^{d-1}d^{2g-1}N_{GW}\) |
+| MNOP 是生成函数等式 $Z_{DT}'=Z_{GW}'$ 在 $q=-e^{i\lambda}$ 下 [C1] | 捏造逐项公式 $N_{DT}=(-1)^{d-1}d^{2g-1}N_{GW}$ |
 | Pardon 2023 用 Grothendieck 群 + 一般横截性证明 [P1] | 捏造"全亏格归纳法 + Virasoro 约束"的证明 |
 | 反典则丛 nef 是关键假设,descendents 未覆盖 [P1] | 声称"对所有 Calabi–Yau、所有亏格、带 descendents 全部成立" |
 
@@ -342,7 +342,7 @@ MNOP 猜想的故事,按它真实发生的样子,是这样的：
 
 | 声明 | 来源 | 核实方式 |
 |------|------|---------|
-| MNOP 猜想原始陈述（生成函数等式，\(q=-e^{i\lambda}\)） | Maulik–Nekrasov–Okounkov–Pandharipande, *Compositio Mathematica* **142**(5), 2006, pp.1263–1285 & 1286–1304 | Cambridge Core 期刊页；Zbl 1108.14046 / 1108.14047 |
+| MNOP 猜想原始陈述（生成函数等式，$q=-e^{i\lambda}$） | Maulik–Nekrasov–Okounkov–Pandharipande, *Compositio Mathematica* **142**(5), 2006, pp.1263–1285 & 1286–1304 | Cambridge Core 期刊页；Zbl 1108.14046 / 1108.14047 |
 | Pardon 证明主定理（Theorem 1.2 + 1.7） | J. Pardon, *Universally counting curves in Calabi–Yau threefolds*, arXiv:2308.02948, v1(2023), v3(2025) | arXiv 摘要页 + PDF |
 | 反典则丛 nef 假设不可移除（Pardon 自述） | [P1, §1] | arXiv:2308.02948 PDF 第 1 节 |
 | Descendents 未覆盖（Pardon 自述） | [P1, §1] | 同上 |

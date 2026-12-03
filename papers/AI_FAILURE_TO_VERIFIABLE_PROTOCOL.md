@@ -153,7 +153,7 @@ Each failure mode below is illustrated with a concrete example drawn from publis
 
 #### F3 example — Silent problem reformulation (the "MNOP termwise formula")
 
-**What happened:** MNOP is a partition-function-level statement: \(Z'_{\mathrm{DT}} = Z'_{\mathrm{GW}}\) after \(q = -e^{i\lambda}\). The AI silently reformulated it as a termwise identity \(N_{\mathrm{DT}} = (-1)^{d-1} d^{2g-1} N_{\mathrm{GW}}\), then "proved" this easier (and false) statement with "induction on genus + Virasoro constraints."
+**What happened:** MNOP is a partition-function-level statement: $Z'_{\mathrm{DT}} = Z'_{\mathrm{GW}}$ after $q = -e^{i\lambda}$. The AI silently reformulated it as a termwise identity $N_{\mathrm{DT}} = (-1)^{d-1} d^{2g-1} N_{\mathrm{GW}}$, then "proved" this easier (and false) statement with "induction on genus + Virasoro constraints."
 
 **Why dangerous:** The proof itself was internally consistent — it really did "prove" the termwise formula. The problem was that the termwise formula is **not what MNOP claims**. A reader who didn't know the difference between a partition-function equality and a termwise equality would be completely deceived.
 
@@ -161,9 +161,9 @@ Each failure mode below is illustrated with a concrete example drawn from publis
 
 #### F4 example — Local-to-global gap (the "universal GW formula")
 
-**What happened:** The draft spliced Faber–Pandharipande's formula for Hodge integrals on \(\overline{\mathcal{M}}_g\) (arXiv:math/9810173) with Bouchard et al.'s formula specific to \(\mathbb{CP}^3\) (arXiv:1108.2689), and presented the hybrid as "a universal closed formula for GW invariants on arbitrary Calabi–Yau manifolds."
+**What happened:** The draft spliced Faber–Pandharipande's formula for Hodge integrals on $\overline{\mathcal{M}}_g$ (arXiv:math/9810173) with Bouchard et al.'s formula specific to $\mathbb{CP}^3$ (arXiv:1108.2689), and presented the hybrid as "a universal closed formula for GW invariants on arbitrary Calabi–Yau manifolds."
 
-**Why incorrect:** Faber–Pandharipande's formula works on the moduli space of curves (not maps into a CY). Bouchard et al.'s formula is for \(\mathbb{CP}^3\) specifically (whose GW theory is not CY). Splicing them together makes no sense — they operate in disjoint mathematical universes. Each ingredient was real, and the splice "looked like" a generalization, but the generalization was invalid.
+**Why incorrect:** Faber–Pandharipande's formula works on the moduli space of curves (not maps into a CY). Bouchard et al.'s formula is for $\mathbb{CP}^3$ specifically (whose GW theory is not CY). Splicing them together makes no sense — they operate in disjoint mathematical universes. Each ingredient was real, and the splice "looked like" a generalization, but the generalization was invalid.
 
 **Real-world parallel:** This is the mathematical equivalent of claiming "since cars have wheels (local truth) and boats have rudders (local truth), a car-boat hybrid must have wheels and a rudder and work everywhere (global falsehood)."
 
