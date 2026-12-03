@@ -29,16 +29,19 @@ $$T^\lambda_{\ \mu\nu} = \Gamma^\lambda_{\mu\nu} - \Gamma^\lambda_{\nu\mu}$$
 $$\mathcal{L} = \mathcal{L}_{EH} + \mathcal{L}_{torsion} + \mathcal{L}_{int} + \mathcal{L}_{matter}$$
 
 #### (a) 爱因斯坦-希尔伯特项
+
 $$\mathcal{L}_{EH} = \frac{1}{16\pi G} \sqrt{-g} \, R$$
 
 其中 $R = g^{\mu\nu}R_{\mu\nu}$ 是里奇标量。
 
 #### (b) 挠率动力学项
+
 $$\mathcal{L}_{torsion} = \frac{\kappa}{2} \sqrt{-g} \, T_{\mu\nu\lambda}T^{\mu\nu\lambda}$$
 
 这里 $\kappa$ 是挠场的耦合常数（待确定）。
 
 #### (c) 曲率-挠率相互作用项（核心）
+
 $$\mathcal{L}_{int} = \frac{g_{RT}}{\ell_P^2} \sqrt{-g} \, \epsilon^{\mu\nu\rho\sigma} R_{\mu\nu\alpha\beta} T_{\rho\sigma}^{\ \ \ \alpha} T^{\alpha\beta}$$
 
 其中 $g_{RT}$ 是无量纲的曲率-挠率耦合常数。
