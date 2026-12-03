@@ -341,7 +341,7 @@ gen3 = {'throughput': 10, 'distance': 10000, 'fidelity': 0.99}
 ---
 
 > **Written and computed**: 2026-07-04
-> 
+>
 > **Paper XIV in the series** "From Topological Materials to Topological Quantum Internet: A Numerical Odyssey".
 
 ---

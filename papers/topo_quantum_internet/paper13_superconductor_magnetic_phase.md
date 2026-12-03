@@ -346,7 +346,7 @@ Z2 = am_sc_phase(lambda_s, J_a, T_ratio=0.5)
 ---
 
 > **Written and computed**: 2026-07-04
-> 
+>
 > **Paper XIII in the series** "From Topological Materials to Topological Quantum Internet: A Numerical Odyssey".
 
 ---

@@ -278,7 +278,7 @@ Z2 = np.array([[am_sc_phase(l, j) for l in L] for j in J])
 ---
 
 > **Written and computed**: 2026-07-04
-> 
+>
 > **Paper XII in the series** "From Topological Materials to Topological Quantum Internet: A Numerical Odyssey".
 
 ---

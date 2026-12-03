@@ -153,7 +153,7 @@ def coupling_strength : PairingMechanism → ℝ
   | PairingMechanism.BCS (BosonMode.Phonon _ g) => g
   | PairingMechanism.Excitonic (BosonMode.Exciton _ g) => g
   | PairingMechanism.Plasmonic (BosonMode.Plasmon _ g) => g
-  | PairingMechanism.Hybrid channels => 
+  | PairingMechanism.Hybrid channels =>
       channels.foldl (λ acc (ch, w) => acc + w * coupling_strength ch) 0
 
 end PairingMechanisms
@@ -189,8 +189,8 @@ def hybrid_critical_temp (channels : List (PairingMechanism × ℝ)) (params : M
   sorry  -- 复杂的多体计算，需考虑通道间干涉
 
 /-- 主临界温度计算函数 -/
-def pairing_to_critical_temperature 
-    (pairing : PairingMechanism) 
+def pairing_to_critical_temperature
+    (pairing : PairingMechanism)
     (params : MicroscopicParameters) : Temperature :=
   match pairing with
   | PairingMechanism.BCS (BosonMode.Phonon ω_D g) =>
@@ -287,27 +287,27 @@ end TheoryAssumptions
 section CoreTheorems
 
 /-- 连续性引理: 配对机制到临界温度的映射是连续的 -/
-lemma pairing_temperature_mapping_continuous 
+lemma pairing_temperature_mapping_continuous
     (pairing : PairingMechanism) :
-  Continuous (λ (params : MicroscopicParameters) => 
+  Continuous (λ (params : MicroscopicParameters) =>
     pairing_to_critical_temperature pairing params) := by
   
   cases pairing with
-  | BCS phonon => 
+  | BCS phonon =>
       -- BCS公式的连续性
       simp [pairing_to_critical_temperature, bcs_critical_temp]
       admit  -- 连续性证明细节
-      
+  
   | Excitonic exciton =>
       -- 激子配对公式的连续性
       simp [pairing_to_critical_temperature, excitonic_critical_temp]
       admit  -- 连续性证明细节
-      
+  
   | Plasmonic plasmon =>
       -- 等离子体激元配对公式的连续性
       simp [pairing_to_critical_temperature, plasmon_critical_temp]
       admit  -- 连续性证明细节
-      
+  
   | Hybrid hybrid =>
       -- 混合配对: 各分量连续的线性组合
       simp [pairing_to_critical_temperature, hybrid_critical_temp]
@@ -324,7 +324,7 @@ lemma existence_of_high_tc_point :
   sorry  -- 数值估计或解析证明
 
 /-- 主导配对机制确定函数 -/
-noncomputable def determine_dominant_pairing 
+noncomputable def determine_dominant_pairing
     (mat : Material) : PairingMechanism :=
   admit  -- TODO: 根据材料参数确定最强配对通道
   sorry
@@ -353,7 +353,7 @@ lemma sc_fixed_point_verification (mat : Material) :
 /-- 零电阻证明 -/
 lemma zero_resistance_proof (mat : Material) :
   renormalization_group_flow mat = RGFixedPoint.Superconducting →
-  zero_resistance_below mat (pairing_to_critical_temperature 
+  zero_resistance_below mat (pairing_to_critical_temperature
     (determine_dominant_pairing mat) mat.params) := by
   admit  -- 从RG固定点导出零电阻
   sorry
@@ -361,7 +361,7 @@ lemma zero_resistance_proof (mat : Material) :
 /-- 完全抗磁性证明 -/
 lemma perfect_diamagnetism_proof (mat : Material) :
   renormalization_group_flow mat = RGFixedPoint.Superconducting →
-  perfect_diamagnetism_below mat (pairing_to_critical_temperature 
+  perfect_diamagnetism_below mat (pairing_to_critical_temperature
     (determine_dominant_pairing mat) mat.params) := by
   admit  -- 从RG固定点导出Meissner效应
   sorry
@@ -396,7 +396,7 @@ theorem room_temperature_superconductivity_necessity :
   -- 步骤5: 证明零电阻和完全抗磁性
   have h_zero_R : zero_resistance_below mat Tc :=
     zero_resistance_proof mat h_rg
-    
+  
   have h_diamag : perfect_diamagnetism_below mat Tc :=
     perfect_diamagnetism_proof mat h_rg
   
