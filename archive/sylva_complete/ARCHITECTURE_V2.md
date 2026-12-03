@@ -999,7 +999,7 @@ graph TB
 
 **依赖关系说明**:
 
-1. **关键路径依赖**: 
+1. **关键路径依赖**:
    - ZetaVerifier的IVT修复 → RiemannHypothesis的变分自举
    - CookLevin归纳证明 → CP004等价性
 

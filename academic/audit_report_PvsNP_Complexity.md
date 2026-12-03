@@ -180,7 +180,7 @@ The stubs are the result of **encoding corruption** during a prior operation (li
 6. **Reconcile directory structure**: The project has two parallel hierarchies:
    - `sylva_complete/` (flat + `SylvaFormalization/` subdir)
    - `sylva_formalization/SylvaFormalization/` (nested, mostly stubs)
-   
+  
    **Recommendation**: Flatten to `sylva_complete/` as the single source of truth. The `sylva_formalization/` directory was a failed migration target.
 
 7. **Update `COOKLEVIN_PROGRESS.md`** (file #4). It's 2 months old. If new progress has been made, the report should reflect current sorry counts.

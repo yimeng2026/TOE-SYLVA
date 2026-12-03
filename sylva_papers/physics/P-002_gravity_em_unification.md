@@ -112,7 +112,7 @@ $$m_e = m_P \cdot \sqrt{\frac{\alpha \ln 2}{2\pi K_{loop}^{(e)}}} \approx 9.11 \
 
 ### 4.2 精细结构常数的推导
 
-**定理 4.2** ($\alpha$ 的完整涌现公式). 
+**定理 4.2** ($\alpha$ 的完整涌现公式).
 
 $$\alpha = \frac{\Omega_d^2}{(d-2)^2 \cdot 4\pi} \cdot \left(\frac{\ell_P}{\ell_{causal}}\right)^{2(d-2)} \cdot \frac{\langle C_s \rangle^2}{N_{nodes}}$$
 

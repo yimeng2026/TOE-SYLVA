@@ -193,7 +193,7 @@ The framework is built on standard ZFC set theory with the following Sylva-speci
 
 1. **Mathlib Dependency**: Requires full Mathlib compilation (~30-60 minutes first build)
 2. **Memory Requirements**: Compilation requires at least 8GB RAM
-3. **Platform Support**: 
+3. **Platform Support**:
    - ✅ Linux (tested on Ubuntu 22.04+)
    - ✅ macOS (tested on macOS 13+)
    - ⚠️ Windows (WSL2 recommended)

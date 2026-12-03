@@ -55,7 +55,7 @@ D = 2 + 2L
 Γ_1-loop = (1/ε)(209/80) ∫ d⁴x √(-g) R² + ...
 ```
 
-**发散结构包含**: 
+**发散结构包含**:
 - R² (Ricci scalar squared)
 - R_μν R^μν (Ricci tensor squared)
 - R_μνρσ R^μνρσ (Riemann tensor squared)
@@ -178,7 +178,7 @@ Wilson 重整化群方程在引力耦合空间的流：
 dg_i/dl = β_i(g_1, g_2, ..., g_n, ...)
 ```
 
-**固定点分析**: 
+**固定点分析**:
 - 高斯固定点 (g_i = 0) 是自由理论，不稳定
 - **非高斯固定点**（Asymptotic Safety 假设）存在性未证
 - 无限维参数空间中的流无法被截断到有限维

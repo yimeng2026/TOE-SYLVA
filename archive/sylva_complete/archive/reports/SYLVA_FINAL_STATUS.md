@@ -44,7 +44,7 @@
 ## 后续建议
 
 1. **BSD模块**: 修复类型错误和非命题返回类型
-2. **ZetaVerifier模块**: 
+2. **ZetaVerifier模块**:
    - 添加缺少的 `noncomputable` 标记
    - 替换或删除引用不存在Mathlib引理的证明
    - 修复语法错误（如 `in` 关键字误用）

@@ -180,7 +180,7 @@ RadiationTracker.lean         5         P3        3-5天
 - **预估时间**: 15-20分钟
 
 **3. ZetaVerifier.error_bound_verified_region** (Line 180-182)
-- **问题**: 
+- **问题**:
   - `Real.pi_gt_31415` 不存在，应使用 `Real.pi_gt_314`
   - `div_lt_div_iff` 未找到
   - 复杂 `nlinarith` 与对数函数组合失败
@@ -310,7 +310,7 @@ $ lake build SylvaFormalization
 error: build failed
 ```
 
-**失败原因**: 
+**失败原因**:
 - ZetaVerifier 仍有未解决的类型不匹配问题
 - 建议使用 `ZetaVerifier_amputated.lean` 作为替代
 

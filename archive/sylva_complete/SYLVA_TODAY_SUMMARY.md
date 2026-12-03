@@ -2,7 +2,7 @@
 
 **文档编号**: SYLVA-TODAY-SUMMARY-001  
 **日期**: 2026年4月14日  
-**涵盖文档**: 
+**涵盖文档**:
 - SYLVA_MANIFESTO.md
 - SYLVA_CP004_PHILOSOPHY.md
 - SYLVA_HERMENEUTICS.md

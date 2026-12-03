@@ -105,7 +105,7 @@ $$\sum_{i=1}^{15} C_i = 1 \quad \text{当且仅当} \quad \Phi \text{ 是满射}
 
 ### 3.3 张量积结构
 
-**定理 3.3** (GF(3)⊗Λ⁵的维度). 
+**定理 3.3** (GF(3)⊗Λ⁵的维度).
 
 $$\dim(\text{GF}(3) \otimes \Lambda^5) = 3 \times 32 = 96$$
 
@@ -153,7 +153,7 @@ $$n_{CS} = \frac{\dim(\Lambda^5_{even}) \cdot \dim(GF(3)) + 1}{\dim(GF(3))} = \f
 
 ### 5.1 引力耦合C₂
 
-**定理 5.1** (引力耦合的涌现). 
+**定理 5.1** (引力耦合的涌现).
 
 $$C_2 = \frac{G_N}{\hbar c} = \frac{1}{m_P^2} = \frac{\alpha}{137} \cdot \frac{\ell_P^2}{\lambda_C^2} \approx 10^{-38}$$
 
@@ -161,7 +161,7 @@ $$C_2 = \frac{G_N}{\hbar c} = \frac{1}{m_P^2} = \frac{\alpha}{137} \cdot \frac{\
 
 **AUDIT WARNING (2026-06-10)**: Numerical error detected. Formula claims sin²θ_W = (1/3)*(1/137) ≈ 0.231, but (1/3)*(1/137) = 1/411 ≈ 0.00243, off by ~100x. This "theorem" should be downgraded to conjecture or removed.
 
-**定理 5.2** (弱混合角的涌现 — 数值错误, 待修正). 
+**定理 5.2** (弱混合角的涌现 — 数值错误, 待修正).
 
 $$\sin^2\theta_W = \frac{\dim(U(1))}{\dim(SU(2))} \cdot \alpha = \frac{1}{3} \cdot \frac{1}{137} \approx 0.231$$
 
@@ -169,7 +169,7 @@ $$\sin^2\theta_W = \frac{\dim(U(1))}{\dim(SU(2))} \cdot \alpha = \frac{1}{3} \cd
 
 ### 5.3 强耦合常数C₄
 
-**定理 5.3** (强耦合的涌现). 
+**定理 5.3** (强耦合的涌现).
 
 $$\alpha_s = \frac{\dim(SU(3))}{\dim(GF(3))} \cdot \alpha = \frac{8}{3} \cdot \frac{1}{137} \approx 0.118$$
 
@@ -192,7 +192,7 @@ $$\alpha_s = \frac{\dim(SU(3))}{\dim(GF(3))} \cdot \alpha = \frac{8}{3} \cdot \f
 
 ### 6.2 中微子质量
 
-**定理 6.1** (中微子质量的涌现). 
+**定理 6.1** (中微子质量的涌现).
 
 $$m_\nu = \frac{m_e}{137^2} \approx 0.05 \text{ eV}$$
 

@@ -108,10 +108,10 @@ $$\alpha(d) = \frac{\Omega_d^2}{(d-2)^2 \cdot 4\pi} \cdot \frac{\hbar c}{\ell_P^
 - 边界条件: 周期边界（环面 $T^{d-1}$）
 - 度分布: 幂律 $P(k) \propto k^{-\gamma}$，$\gamma = 2.2$
 
-**有效电荷定义**: 
+**有效电荷定义**:
 $$e_{eff} = \sqrt{\frac{\langle k \rangle}{N}} \cdot d^{-1/2}$$
 
-**精细结构常数**: 
+**精细结构常数**:
 $$\alpha = \frac{e_{eff}^2}{4\pi}$$
 
 ### 3.2 核心结果

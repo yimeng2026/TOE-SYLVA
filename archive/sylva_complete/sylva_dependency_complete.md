@@ -388,7 +388,7 @@ flowchart TB
 - `Basic_current.lean` (92 LOC) - Truncated version
 - `Basic_original.lean` (789 LOC) - Extended version
 
-**Recommendation:** 
+**Recommendation:**
 - Merge `Basic_current` into `Basic`
 - Archive `Basic_original` to `archive/Basic_original.lean`
 - Update all imports to use single `Basic`
@@ -405,7 +405,7 @@ flowchart TB
 #### 3. **Fix Complexity/CookLevin Relationship** ⚠️ MEDIUM PRIORITY
 **Issue:** CookLevin defines its own Circuit structures instead of using Complexity
 
-**Recommendation:** 
+**Recommendation:**
 - Have CookLevin import Complexity
 - Move shared definitions (ClassP, ClassNP) to Complexity
 - Remove duplication
@@ -445,7 +445,7 @@ Some modules import specific Mathlib submodules instead of just `Mathlib`:
 - `CP004_B2.lean` imports 6 specific Mathlib modules
 - `TestSInf.lean` imports 5 specific Mathlib modules
 
-**Recommendation:** 
+**Recommendation:**
 - Standardize on `import Mathlib` for simplicity
 - Only use specific imports if there are compile-time benefits
 
@@ -481,7 +481,7 @@ Some modules import specific Mathlib submodules instead of just `Mathlib`:
 
 **Risk:** Multiple Basic versions may diverge
 
-**Mitigation:** 
+**Mitigation:**
 - Archive non-production versions
 - Use git for history, not file duplication
 
