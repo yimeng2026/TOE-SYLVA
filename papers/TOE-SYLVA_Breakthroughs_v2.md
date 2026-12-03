@@ -132,7 +132,7 @@ $$\sum_{m=0}^\infty \frac{(-5/2)^m}{m!} H_{d-1}^{(m)} \approx \exp\left(-\frac{5
 
 **第三步**：利用恒等式 $H_{d-1} = \psi(d) + \gamma$（$\psi$ 为 digamma 函数），将指数项与 Gamma 函数关联。
 
-**第四步**：Stirling 公式给出 $\Gamma(d+1) \sim \sqrt{2\pi d}\(d/e)^d$，与 $(5d)!/(d!)^5$ 的渐近行为精确匹配。
+**第四步**：Stirling 公式给出 $\Gamma(d+1) \sim \sqrt{2\pi d}(d/e)^d$，与 $(5d)!/(d!)^5$ 的渐近行为精确匹配。
 
 ### 2.4 数值验证
 
