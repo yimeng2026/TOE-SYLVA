@@ -110,7 +110,7 @@ sylva-fluid demonstrates that **quantum information theory can revolutionize cla
 [1] Feynman, R. P. (1963). *Lectures on Physics* Vol. II.
 [2] Sagaut, P. (2006). *Large Eddy Simulation for Incompressible Flows*. Springer.
 [3] Pope, S. B. (2000). *Turbulent Flows*. Cambridge.
-[4] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[4] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [5] Bhattacharyya, J. et al. (2008). *JHEP* 04, 031.
 
 ---

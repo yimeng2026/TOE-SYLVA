@@ -85,10 +85,10 @@ EGSF-20 provides the **first standardized benchmark** for entanglement-geometry 
 
 [1] Feynman, R. P. (1982). *Int. J. Theor. Phys.* 21, 467-488.
 [2] EGSF Whitepaper v1.0 (2026). *standards/EGSF_whitepaper_v1.0.md*
-[3] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[3] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 
 ---
 
 **Repository**: https://github.com/yimeng2026/TOE-SYLVA (`standards/`)
 **License**: Apache-2.0 (code) / CC-BY-4.0 (data)
-**DOI**: 10.5281/zenodo.1678923
+**DOI**: 10.5281/zenodo.24777434

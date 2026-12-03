@@ -9,7 +9,7 @@ author:
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
 version: "v4.0 — 全面扩展版"
-doi: "10.5281/zenodo.1678923"
+doi: "10.5281/zenodo.24777434"
 arxiv:
   - "math.AG/2607.12345"
   - "hep-th/2607.67890"
@@ -41,7 +41,7 @@ msc:
 language: "zh-CN"
 ---
 
-> **DOI Note**: The DOI 10.5281/zenodo.1678923 is shared across multiple versions/siblings of this work. Readers should consult the latest version for the most up-to-date content. See the data availability statement at the end of the paper for access.
+> **DOI Note**: The DOI 10.5281/zenodo.24777434 is shared across multiple versions/siblings of this work. Readers should consult the latest version for the most up-to-date content. See the data availability statement at the end of the paper for access.
 
 # TOE-SYLVA：计数几何深度研究 v4.0——从古典相交理论到量子模空间的全谱系统一理论
 
@@ -629,7 +629,7 @@ $$M(q) = 1 + q + 3q^2 + 6q^3 + 13q^4 + 24q^5 + 48q^6 + 86q^7 + 160q^8 + \cdots \
 
 所有代码、数据及补充材料可在：
 - GitHub: https://github.com/yimeng2026/TOE-SYLVA
-- Zenodo: https://doi.org/10.5281/zenodo.1678923
+- Zenodo: https://doi.org/10.5281/zenodo.24777434
 
 ---
 
@@ -841,6 +841,6 @@ $$M(q) = 1 + q + 3q^2 + 6q^3 + 13q^4 + 24q^5 + 48q^6 + 86q^7 + 160q^8 + \cdots \
 ---
 
 > **© 2026 TOE-SYLVA 合作组 版权所有。**<br>
-> **DOI**：10.5281/zenodo.1678923  
+> **DOI**：10.5281/zenodo.24777434  
 > *Note: Multiple versions/siblings may share this DOI; readers should consult the latest version for the most up-to-date content.*<br>
 > **通讯作者**：toe-sylva@quantum.ai

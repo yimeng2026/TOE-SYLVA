@@ -79,11 +79,11 @@ This would represent the first viable path to **room-temperature fault-tolerant 
 [1] Kitaev, A. Y. (2001). *Phys. Usp.* 44, 131-136.
 [2] Mourik, V. et al. (2012). *Science* 336, 1003-1007.
 [3] Sachdev, S. & Ye, J. (1993). *Phys. Rev. Lett.* 70, 3339-3342.
-[4] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[4] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [5] Microsoft Station Q (2025). *Nature* 626, 45-50.
 
 ---
 
 **Supplementary Material**: 15 pages including full genetic algorithm pseudocode, hardware calibration data, and nanowire fabrication specifications.
-**Data Availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Data Availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 **Patent**: Application 2026103XXXXXX.X (substantive examination underway)

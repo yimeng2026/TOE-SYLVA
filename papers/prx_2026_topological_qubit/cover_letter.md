@@ -23,7 +23,7 @@ The algorithm requires no prior knowledge of the Kitaev chain Hamiltonian—it d
 
 **Competing interests**: Patent applications filed (2026103XXXXXX.X).
 
-**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 
 We confirm originality and no concurrent submission.
 

@@ -341,7 +341,7 @@ SYLVA v6.x 的目标是把项目从一个 **"内容丰富但结构混乱"** 的�
 
 ### v7.20 — DOI 分拆路线图 (commit b8bfb69b29)
 - [x] 新建 `papers/DOI_SPLITTING_PLAN.md`：5 文件共享 DOI 的分阶段拆分方案
-- [x] 父 DOI `10.5281/zenodo.1678923` 保留给 Master_Academic，其余论文独立 DOI
+- [x] 父 DOI `10.5281/zenodo.24777434` 保留给 Master_Academic，其余论文独立 DOI
 - **1 file, +48**
 
 ### v7.21 — ROADMAP v7.17-v7.20 登记 (commit abf42ad069, 2 files, +60/-3)

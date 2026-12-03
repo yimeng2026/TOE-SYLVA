@@ -22,7 +22,7 @@ DNEI enables AD diagnosis **3-5 years earlier** than current standards (MoCA, am
 - Prof. William Jagust (Berkeley) — amyloid imaging expert
 
 **Competing interests**: Patent applications filed (2026103XXXXXX.X).
-**Data availability**: Anonymized data at DOI: 10.5281/zenodo.1678923.
+**Data availability**: Anonymized data at DOI: 10.5281/zenodo.24777434.
 
 We confirm this work is original, not under consideration elsewhere.
 

@@ -10,7 +10,7 @@ author:
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
 version: "v2.0 — 计数几何增强版"
-doi: "10.5281/zenodo.1678923"
+doi: "10.5281/zenodo.24777434"
 arxiv:
   - "gr-qc/submit/61849"
   - "quant-ph/submit/61850"
@@ -511,7 +511,7 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 
 所有数据、代码和补充材料可在以下地址获取：
 - **GitHub 仓库**：https://github.com/yimeng2026/TOE-SYLVA
-- **Zenodo 永久存档**：https://doi.org/10.5281/zenodo.1678923
+- **Zenodo 永久存档**：https://doi.org/10.5281/zenodo.24777434
 - **arXiv 预印本**：gr-qc/submit/61849, quant-ph/submit/61850
 
 ---
@@ -680,5 +680,5 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 ---
 
 > **© 2026 TOE-SYLVA 合作组 版权所有。**<br>
-> **DOI**：10.5281/zenodo.1678923<br>
+> **DOI**：10.5281/zenodo.24777434<br>
 > **通讯作者**：toe-sylva@quantum.ai

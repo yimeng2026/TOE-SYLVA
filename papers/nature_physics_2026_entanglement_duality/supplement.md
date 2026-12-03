@@ -171,4 +171,4 @@ All code available at: https://github.com/yimeng2026/TOE-SYLVA
 [1] Page, D. N. (1993). *Phys. Rev. Lett.* 71, 1291.
 [2] Almheiri, A. et al. (2021). *JHEP* 05, 013.
 [3] Penington, G. (2020). *JHEP* 09, 002.
-[4] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[4] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.

@@ -20,7 +20,7 @@ This is the first falsifiable quantum-gravity prediction testable with current f
 - Dr. Feryal Özel (ASU) — black hole imaging
 - Dr. Aron Wall (Cambridge) — quantum islands
 
-**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 
 Sincerely,
 TOE-SYLVA Astrophysics Group

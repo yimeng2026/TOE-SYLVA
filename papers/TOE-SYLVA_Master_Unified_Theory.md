@@ -10,7 +10,7 @@
 >  
 > **Total Lines**: ~8314 | **Sources**: 17 merged documents (approximate; counts are based on the merge script output and have not been independently re-verified)  
 > **Repository**: https://github.com/yimeng2026/TOE-SYLVA  
-> **DOI**: https://doi.org/10.5281/zenodo.1678923  
+> **DOI**: https://doi.org/10.5281/zenodo.24777434  
 
 ---
 
@@ -8986,4 +8986,4 @@ This single equation says: **black hole entropy = curve counting = quantum entan
 ---
 
 *© 2026 TOE-SYLVA Collaboration. All rights reserved.*  
-*DOI: 10.5281/zenodo.1678923*  
+*DOI: 10.5281/zenodo.24777434*  

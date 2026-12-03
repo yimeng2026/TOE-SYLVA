@@ -18,7 +18,7 @@ TopoRL eliminates the need for human-designed order parameters—the agent *inve
 
 **Track**: Main conference (Theory/Algorithms)
 **Page limit**: 9 pages (main) + 29 pages (supplement)
-**Code**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Code**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 **License**: Apache-2.0
 
 We confirm this is original work, not under review elsewhere.

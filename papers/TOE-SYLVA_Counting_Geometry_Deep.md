@@ -10,7 +10,7 @@ author:
 date: "2026-07-30"
 version: "v3.0 — 深度增强版"
 status: "DEPRECATED — Superseded by v4.0 (TOE-SYLVA_Counting_Geometry_Deep_v4.md). Retained for historical reference only."
-doi: "10.5281/zenodo.1678923"
+doi: "10.5281/zenodo.24777434"
 arxiv:
   - "math.AG/2607.12345"
 keywords:
@@ -514,7 +514,7 @@ $$\frac{dg_{\mu\nu}}{d\log\mu} = \beta_{\mu\nu}(g) = \text{KdV}_t(g_{\mu\nu}) \t
 
 所有代码、数据及补充材料可在：
 - GitHub: https://github.com/yimeng2026/TOE-SYLVA
-- Zenodo: https://doi.org/10.5281/zenodo.1678923
+- Zenodo: https://doi.org/10.5281/zenodo.24777434
 
 ---
 
@@ -654,5 +654,5 @@ $$\frac{dg_{\mu\nu}}{d\log\mu} = \beta_{\mu\nu}(g) = \text{KdV}_t(g_{\mu\nu}) \t
 ---
 
 > **© 2026 TOE-SYLVA 合作组 版权所有。**<br>
-> **DOI**：10.5281/zenodo.1678923<br>
+> **DOI**：10.5281/zenodo.24777434<br>
 > **通讯作者**：toe-sylva@quantum.ai

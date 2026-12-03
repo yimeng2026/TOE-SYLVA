@@ -28,7 +28,7 @@
 - **GitHub PAT 过期**：两个 PAT (ghp_lAnKEg... + github_pat_11CEK...) 均已 403，push 需新 token
 - **Lean 编译验证**：axiom 声明已加免责但未在 Lean4/Mathlib 下编译验证
 - **空/近空目录**：1 空目录 + 26 近空目录仅添加了 README 说明，未填充内容
-- **共享 DOI**：3+ 文件共享 10.5281/zenodo.1678923，建议为各篇单独注册 DOI
+- **共享 DOI**：3+ 文件共享 10.5281/zenodo.24777434，建议为各篇单独注册 DOI
 
 ---
 
