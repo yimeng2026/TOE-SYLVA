@@ -370,7 +370,7 @@ $$(\mathcal R g)(x):=-\alpha\,g\!\left(g\!\left(\frac{x}{-\alpha}\right)\right),
 
 | 14 号定理 3.1 层位 | 连续 RG（Wilson–Fisher） | 离散 RG（Feigenbaum） |
 |---|---|---|
-| (a) 线性层：本征值符号分类 | $y_a$ 谱，$\nu=1/y_t$ | $D\mathcal R|_{g^*}$ 谱；$\delta$ = 唯一相关本征值，级联参数窗宽 $\sim\delta^{-n}$ |
+| (a) 线性层：本征值符号分类 | $y_a$ 谱，$\nu=1/y_t$ | $D\mathcal R\vert _{g^*}$ 谱；$\delta$ = 唯一相关本征值，级联参数窗宽 $\sim\delta^{-n}$ |
 | (b) 局部流形层 | $W^s/W^u$ 切于本征子空间 | 稳定流形 = 余维 1 的"无限倍周期"超曲面（临界面上映射的吸引子皆为 Feigenbaum 吸引子） |
 | (c) 全局层：普适类 = 吸引域 | Ising 普适类 | 二次单峰映射普适类（临界点阶数 $z$ 标记子类，$z=2$ 为 $\delta=4.669\ldots$） |
 | (d) 对称约束层 | $\mathbb Z_2$、$O(n)$ 约束方向 | 偶性/临界点阶数约束函数空间截面 |

@@ -123,7 +123,7 @@ $$f_{\text{NL}}^{\text{CNF}} \approx \frac{g_{\text{CNF}}^2}{N_{\text{modes}}} \
 | LIV 时间延迟 | $E_{\text{CNF}} \sim 10^{16}$ GeV | $E_{\text{QG}} > 1.2 M_{\text{Pl}}$ | $\Delta t \sim 10^{-3}$ s (TeV GRB) | CTA / LHAASO |
 | GUP | $\ell_{\text{CNF}} \sim 10^{-17}$ m | $\ell_* < 10^{-12}$ m | $\delta(\Delta x) \sim 10^{-17}$ m @ 1 eV | MAGIS / AION |
 | 时空泡沫 | $\ell_{\text{CNF}} \sim 10^{-17}$ m | $\ell_{\text{CNF}} > 10^{-9}$ m ($\alpha=1$) | $\Delta\phi \sim 10^{-6}$ rad | VLBI $z>5$ 源 |
-| CMB 非高斯 | $N_{\text{modes}} \sim 10^{80}$ | $|f_{\text{NL}}| \lesssim 1$ | $f_{\text{NL}} \sim 10^{-2}$ | CMB-S4 / LiteBIRD |
+| CMB 非高斯 | $N_{\text{modes}} \sim 10^{80}$ | $\vert f_{\text{NL}}\vert  \lesssim 1$ | $f_{\text{NL}} \sim 10^{-2}$ | CMB-S4 / LiteBIRD |
 
 ---
 

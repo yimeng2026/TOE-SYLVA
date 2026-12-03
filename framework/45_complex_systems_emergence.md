@@ -231,7 +231,7 @@ $$\dot{u} = A_c u + f(u, v), \quad \dot{v} = A_s v + g(u, v)$$
 | Saddle-node | $\dot{x} = \mu - x^2$ | $f_x = 0, f_{xx} \neq 0$ |
 | Transcritical | $\dot{x} = \mu x - x^2$ | $f_x = f_\mu = 0$ |
 | Pitchfork | $\dot{x} = \mu x - x^3$ | $f_{xxx} \neq 0$, 对称性 |
-| Hopf | $\dot{z} = (\mu + i\omega)z - |z|^2 z$ | $\text{Re}(\lambda) = 0$ |
+| Hopf | $\dot{z} = (\mu + i\omega)z - \vert z\vert ^2 z$ | $\text{Re}(\lambda) = 0$ |
 
 ### 3.4 混沌的度量
 

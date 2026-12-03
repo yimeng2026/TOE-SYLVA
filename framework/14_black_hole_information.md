@@ -669,9 +669,9 @@ $$S_{\text{soft}} = \int_{\text{horizon}} d^2x \sqrt{h} \, j^0(x) \cdot A_0(x)$$
 
 | 领域 | 传统公式 | 因果网络形式 |
 |------|----------|--------------|
-| 纠缠熵 | $S = -\text{Tr}(\rho \ln \rho)$ | $S = \min_{\gamma} |\gamma| \cdot s_0$ |
+| 纠缠熵 | $S = -\text{Tr}(\rho \ln \rho)$ | $S = \min_{\gamma} \vert \gamma\vert  \cdot s_0$ |
 | RT公式 | $S = \text{Area}/4G_N$ | $S = \min_{\text{cut}} \text{entropy}$ |
-| QES公式 | $S_{\text{gen}} = \frac{A}{4G_N} + S_{\text{bulk}}$ | $S_{\text{gen}} = \min_D [\alpha|\partial D| + S(D)]$ |
+| QES公式 | $S_{\text{gen}} = \frac{A}{4G_N} + S_{\text{bulk}}$ | $S_{\text{gen}} = \min_D [\alpha\vert \partial D\vert  + S(D)]$ |
 | Page曲线 | $S(t) = \min(2t, 2(S_{BH}-t))$ | 网络演化模拟 |
 
 ### 6.2 从网络到连续几何的过渡

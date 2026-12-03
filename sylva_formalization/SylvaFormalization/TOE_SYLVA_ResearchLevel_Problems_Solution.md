@@ -306,7 +306,7 @@ abla \times (A - \nabla\phi) = \nabla \times A$ | ~20h |
 
 | 命题 | 内容 | 证明路径 | 估计工作量 |
 |------|------|---------|----------|
-| `HiggsPotential` | Higgs 势能的极小值 | 对 $V(\Phi) = -\mu^2|\Phi|^2 + \lambda|\Phi|^4$ 求极小 | ~20h |
+| `HiggsPotential` | Higgs 势能的极小值 | 对 $V(\Phi) = -\mu^2\vert \Phi\vert ^2 + \lambda\vert \Phi\vert ^4$ 求极小 | ~20h |
 | `HiggsMass` | Higgs 玻色子质量 | 在极小值附近展开 $V(\Phi)$ | ~30h |
 
 这两个命题本质上是初等微积分计算 [^54^]。Higgs 势能是
@@ -346,7 +346,7 @@ $$V(\Phi) = -\mu^2 \Phi^\dagger\Phi + \frac{\lambda}{2}(\Phi^\dagger\Phi)^2$$
 | `hamiltonian_energy_conservation_axiom` | 哈密顿能量守恒 | $\frac{dH}{dt} = \{H, H\} = 0$ | 低 |
 | `lagrangian_hamiltonian_equivalence_axiom` | 拉格朗日-哈密顿等价 | Legendre 变换 | 中 |
 | `schrodinger_heisenberg_equivalence_axiom` | 薛定谔-海森堡等价 | 幺正变换 | 中 |
-| `schrodinger_norm_preservation_axiom` | 薛定谔方程保范数 | $\frac{d}{dt}\langle\psi|\psi\rangle = 0$ | 低 |
+| `schrodinger_norm_preservation_axiom` | 薛定谔方程保范数 | $\frac{d}{dt}\langle\psi\vert \psi\rangle = 0$ | 低 |
 | `master_equation_probability_conservation_axiom` | 主方程概率守恒 | $\text{Tr}(\dot{\rho}) = 0$ | 低 |
 | `gibbs_entropy_constant_axiom` | 吉布斯熵守恒 | 刘维尔定理 | 中 |
 | `boltzmann_h_nonnegative_axiom` | Boltzmann H 函数非负 | $H = \int f \log f \geq 0$ | 中 |

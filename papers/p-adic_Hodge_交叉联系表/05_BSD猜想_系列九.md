@@ -412,7 +412,7 @@ $$\frac{L^{(r)}(E, 1)}{r!} = \frac{\Omega_E \cdot \text{Reg}_E \cdot \#\text{Ш}
 
 | 因子 | 名称 | 数学对象 | 计算方法 |
 |------|------|---------|---------|
-| $\Omega_E$ | 实周期 | $E(\mathbb{R})$ 上的不变微分积分 | 椭圆积分：$\Omega_E = \int_{E(\mathbb{R})} |\omega|$ |
+| $\Omega_E$ | 实周期 | $E(\mathbb{R})$ 上的不变微分积分 | 椭圆积分：$\Omega_E = \int_{E(\mathbb{R})} \vert \omega\vert $ |
 | $\text{Reg}_E$ | Regulator | 高度配对的行列式 | $\det(\langle P_i, P_j \rangle_{\text{NT}})$，$P_i$ 为Mordell-Weil基 |
 | $\#\text{Ш}$ | Tate-Shafarevich群阶 | 主齐性空间的主障碍群 | 通常未知，$p$-部分可通过Euler系计算 |
 | $c_p$ | Tamagawa数 | 局部点群的体积修正 | $c_p = [E(\mathbb{Q}_p) : E^0(\mathbb{Q}_p)]$ |

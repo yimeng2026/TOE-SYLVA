@@ -302,10 +302,10 @@ $$
 
 | 模块 | 验证内容 | 阈值 |
 |---|---|---|
-| M1 | C1.a：5 个 $\varepsilon$ 值下 WKB 谱实性 | $\max|\mathrm{Im}\,\varepsilon_n|<10^{-6}$ |
+| M1 | C1.a：5 个 $\varepsilon$ 值下 WKB 谱实性 | $\max\vert \mathrm{Im}\,\varepsilon_n\vert <10^{-6}$ |
 | M2 | C1.b：WKB 与矩阵对角化（高阶差分）相对误差 | $<10^{-3}$ |
 | M3 | C2.a/b：二能级模型未破缺—破缺—EP 谱 | 实—纯虚—零合并，相对误差 $<10^{-10}$ |
-| M4 | C2.c：EP 处本征向量自缩并 $\langle\psi_+|\psi_-\rangle=0$ | 绝对值 $<10^{-10}$ |
+| M4 | C2.c：EP 处本征向量自缩并 $\langle\psi_+\vert \psi_-\rangle=0$ | 绝对值 $<10^{-10}$ |
 | M5 | C2.d：EP 平方根敏感 vs 线性分裂对比 | 拟合幂律指数 $0.50\pm 0.02$ |
 
 生成图：`fig_pt_spectrum_bender_boettcher.png`（Bender-Boettcher 谱随 $\varepsilon$ 演化）、`fig_pt_ep_level_merger.png`（二能级模型 EP 处能级合并与本征态自缩并）。
