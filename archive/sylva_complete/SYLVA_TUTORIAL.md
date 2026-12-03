@@ -527,7 +527,7 @@ A: Sylva 使用变分引导（Variational Bootstrap）方法：
 
 **Q: 如何为 Sylva 贡献代码？**
 
-A: 
+A:
 1. Fork 仓库
 2. 创建新分支：`git checkout -b feature/my-feature`
 3. 添加你的定理和证明

@@ -28,7 +28,7 @@
 
 ### 1. CookLevin.lean (最严重)
 - **错误数**: 约100处
-- **主要问题**: 
+- **主要问题**:
   - `List.bind` 已弃用，需替换为 `List.flatMap`
   - 缺少 `DecidableEq`、`Inhabited` 等类型类实例
   - CNF类型的 `HAppend`、`Membership` 类型类实例缺失

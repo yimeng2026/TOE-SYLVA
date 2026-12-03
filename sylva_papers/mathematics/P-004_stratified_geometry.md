@@ -97,7 +97,7 @@ $$T\mathcal{S} := \bigsqcup_{k=0}^n T\mathcal{S}_k$$
 
 $$c_i(\mathcal{S}_k) \in H^{2i}(\mathcal{S}_k; \mathbb{Z})$$
 
-**层化总陈类**: 
+**层化总陈类**:
 $$c(\mathcal{S}) = \prod_{k=0}^n c(\mathcal{S}_k)^{\alpha_k}$$
 
 其中 $\alpha_k$ 是层权重，满足 $\sum_k \alpha_k = 1$。

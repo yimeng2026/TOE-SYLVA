@@ -146,7 +146,7 @@ have h : Nat.log 2 (Nat.log 2 B + 2) ≤ Nat.log 2 (Nat.log 2 B) + 1 := by
 
 1. **编译验证未进行**: `lake build` 因网络问题无法完成，所有证明基于静态分析和 Mathlib 4 语法知识编写，可能存在细微的 lemma 名称不匹配。
 2. **部分定理不可证**: 多个文件中的 `sorry` 对应的是数学开放问题（如 Hodge 猜想、BSD 猜想、P≠NP 蕴含正熵间隙等），这些无法在当前框架内填充。
-3. **部分定理陈述有误**: 
+3. **部分定理陈述有误**:
    - `StatisticalMechanics.lean` 中的临界指数标度关系对任意 `CriticalPoint` 不成立（无约束的实数字段）
    - `DynamicalSystem.lean` 中的 `detection_complexity_bound` 常数 `20` 过小（实际应为 `17*(log p + 1)` 量级）
    - `DynamicalSystem.lean` 中的 `factor_detection_main_theorem` 将 `p=2` 错误地纳入（2 不整除 `betaValue`）

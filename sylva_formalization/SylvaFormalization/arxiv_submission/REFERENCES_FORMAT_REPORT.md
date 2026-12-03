@@ -44,7 +44,7 @@ References with issues: **3** (8.8%)
 - **Status:** FORWARD REFERENCE -- arXiv identifier not yet assigned
 - **Evidence:** Search reveals the paper is referenced in Academia.edu reviews
   but no stable arXiv preprint ID exists as of 2026-06-18
-- **Recommendation:** 
+- **Recommendation:**
   1. Contact author (J. Chomiuk) for actual arXiv ID before final publication
   2. If unavailable, consider citing as "in preparation" or "private communication"
   3. Remove from bibliography if preprint never materializes

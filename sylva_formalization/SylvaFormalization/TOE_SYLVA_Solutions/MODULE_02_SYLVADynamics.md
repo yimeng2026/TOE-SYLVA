@@ -168,7 +168,7 @@ theorem H_theorem
 2. `H_theorem_drift_zero` — 散度定理在速度空间中的应用
 3. `H_theorem_collision_nonpos` — Boltzmann H-引理
 
-**建设方案**: 
+**建设方案**:
 - 碰撞积分可定义为一个高维积分算子
 - H-引理的证明需要 Gibbs 不等式和细致平衡条件
 - 估计工作量: ~100h

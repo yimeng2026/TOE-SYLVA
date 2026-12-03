@@ -8,7 +8,7 @@
 
 ## Executive Summary
 
-The Sylva Formalization Project has successfully established a comprehensive framework for attacking four Millennium Prize Problems (Riemann Hypothesis, P vs NP, Navier-Stokes Existence and Smoothness, Hodge Conjecture) plus the Birch-Swinnerton-Dyer conjecture through a unified algebraic structure GF(3)⊗Λ₅ and the OmniBase-Bootstrap meta-framework. 
+The Sylva Formalization Project has successfully established a comprehensive framework for attacking four Millennium Prize Problems (Riemann Hypothesis, P vs NP, Navier-Stokes Existence and Smoothness, Hodge Conjecture) plus the Birch-Swinnerton-Dyer conjecture through a unified algebraic structure GF(3)⊗Λ₅ and the OmniBase-Bootstrap meta-framework.
 
 Current status: **~81% framework completion**, with **39 sorry placeholders** remaining across 8 Lean modules (5,861 total lines). This document catalogs the technical obstacles preventing full formalization, categorized by mathematical domain and proof complexity.
 
@@ -51,7 +51,7 @@ Current status: **~81% framework completion**, with **39 sorry placeholders** re
    H_comp(L) = -Σ p(x) log p(x)
    ```
    where p(x) relates to minimum description length of x ∈ L
-   
+  
    - Challenge: Defining probability distribution p(x) over instances
    - Obstacle: Avoiding circularity (description length depends on encoding)
    - Technical Gap: Connecting Kolmogorov complexity with resource-bounded complexity
@@ -116,7 +116,7 @@ where ξ(s) is the Riemann Xi function and C_λ is a coarse-graining operator at
 3. **Convexity Analysis**
    - Target Theorem: B_λ(·, t) is strictly convex for λ ≥ λ_c = 5/2
    - Challenge: Computing Hessian of implicit functional
-   - Technical Obstacle: 
+   - Technical Obstacle:
      ```
      ∂²B_λ/∂σ² = 2|ξ'(s)|² + 2Re(ξ''(s) · conj(ξ(s)))
      ```
@@ -214,7 +214,7 @@ d/dt ∫_ℝ³ |u|² dx + ν ∫_ℝ³ |∇u|² dx ≤ 0
 
 ### 3.3 Existence vs. Smoothness
 
-**Fundamental Open Problem**: 
+**Fundamental Open Problem**:
 - Existence of Leray-Hopf weak solutions: ✓ (standard theory)
 - Uniqueness and smoothness: ✗ (Millennium Prize Problem)
 

@@ -195,7 +195,7 @@ Experimental_Soliton_Instance :-
 **验证**: 寻找标度变换下的不变量
 $$\Pi = \frac{E^2/8\pi}{nkT} \sim \frac{\text{辐射压}}{\text{热压}}$$
 
-**边界条件**: 
+**边界条件**:
 - 实验室: $\Pi \sim 10^2$
 - 自然球闪: $\Pi \sim 10^2$（假设）
 

@@ -40,14 +40,14 @@ The following 7 lemmas/theorems had proof errors that could not be resolved with
 - **Amputation**: Replaced proof body with `by sorry`
 
 ### 5. `circuitToCnf_gates`
-- **Error**: 
+- **Error**:
   - `omega` failures in type signature (`C.nodes.get ⟨i, by omega⟩`)
   - `assumption` failures in the forward direction
   - Rewrite failures due to pattern mismatches between `CNF.eval` and `Clause.eval` / `List.all` forms
 - **Amputation**: Replaced embedded `by omega` with `sorry` in the type signature, and replaced the proof body with `by sorry`
 
 ### 6. `circuitSat_NPC`
-- **Error**: 
+- **Error**:
   - Maximum recursion depth in `simp` (looping on `evalNode.eq_1`)
   - `simp` made no progress on several goals
   - Rewrite failures when trying to use `circuitToCnf_gates` (target expression mismatch)
@@ -55,7 +55,7 @@ The following 7 lemmas/theorems had proof errors that could not be resolved with
 - **Amputation**: Replaced entire proof body with `by sorry`
 
 ### 7. `tseitin_correct`
-- **Error**: 
+- **Error**:
   - Maximum recursion depth in `simp` (looping on `evalNode.eq_1`)
   - `simp` made no progress
   - Type mismatch after simplification (`evalNode C input (C.nodes.length - 1) = true` vs `evalNode C input n = true`)

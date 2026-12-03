@@ -35,7 +35,7 @@ theorem SAT_in_NP : SAT ∈ ClassNP
 
 ### 2. P≠NP ⟺ ΔH>0 等价性 (高难度) - ✅ 框架化完成
 
-**位置**: 
+**位置**:
 - `pneqnp_implies_positive_entropy_gap`
 - `entropy_gap_equivalence`
 

@@ -99,7 +99,7 @@ $$A_{56,8} := (V_{56} \otimes V_8) \oplus V_{56} \oplus V_8$$
 
 在数学中，"滤子"（filter）有严格定义——偏序集上满足特定条件的子集族。$\mathcal{F}_{\text{emergence}}$既不是拓扑意义的滤子，也不是代数意义的滤子。
 
-**建议更名**: 
+**建议更名**:
 - $\Pi_{\text{emergence}}$（投影算子）或
 - $\mathcal{R}_{\text{reduction}}$（约化函子）
 
