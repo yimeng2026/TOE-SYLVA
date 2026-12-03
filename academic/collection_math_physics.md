@@ -42,7 +42,7 @@
 | continuous proof of the invariance of Brownian motion under KPZ evolution | Gu | 2025 | arXiv | - | 给出KPZ演化下布朗运动不变性的连续证明，深化对随机介质中扩散普适类的理解。 |
 | directed landscape is a black noise | Himwich | 2025 | arXiv | - | 证明有向景观(directed landscape)是黑噪声，建立随机矩阵理论与随机偏微分方程的深层联系。 |
 | existence and uniqueness of covariant Busemann functions in planar last-passage percolation | Chris Janjigian | 2025 | arXiv | - | 研究平面最后通过渗流中协变Busemann函数的存在唯一性，揭示非平衡随机介质中的几何结构。 |
-| Does Reinforcement Learning | 2025 | arXiv | - | [摘要不可用] |
+| Does Reinforcement Learning |  | 2025 | arXiv | - | [摘要不可用] |
 | Introduction to quantum exclusion processes | Denis Bernard | 2025 | arXiv | 2507.01570 | 系统介绍量子排斥过程的数学理论框架，连接可积系统、随机矩阵与量子统计力学。 |
 | Large deviations of density fluctuations in the boundary driven Quantum Symmetric Simple Inclusion Process | Denis Bernard, et al. | 2025 | Phys. Rev. E 112, 034106 | arXiv:2503.18763 | 研究边界驱动量子对称简单包含过程中密度涨落的大偏差理论，建立非平衡量子统计力学的数学基础。 |
 | Solution to the quantum symmetric simple exclusion process: The continuous case | D. Bernard, T. Jin | 2021 | 数学物理通讯 384, 1141 | arXiv:1912.08458 | 严格求解连续极限下量子对称简单排斥过程，建立量子可积系统与随机过程之间的精确对应关系。 |
@@ -75,19 +75,19 @@
 | Measurement-induced criticality in random quantum circuits | C.-M. Jian, Y.-Z. You, R. Vasseur, A.W.W. Ludwig | 2020 | Phys. Rev. B | arXiv | 研究随机量子电路中的测量诱导临界性，建立量子混沌、纠缠相变与重整化群的统一理论框架。 |
 | Multiple phase transitions shape biodiversity of a migrating population | Barkan, Wang | 2023 | Phys. Rev. E | arXiv | 建立迁移种群生物多样性的多重相变数学理论，连接统计力学与生态学中的非平衡动力学。 |
 | On the convergence of phase space distributions to microcanonical equilibrium | Barkan | 2024 | Journal of Physics A | arXiv | 严格证明相空间分布到微正则平衡的收敛性，建立动力学等距与广义粗粒化统计力学的数学基础。 |
-| A variational framework for addressing two-dimensional non-integrable quantum field theories | 2026 | JHEP | arXiv | 建立处理二维非可积量子场论的变分框架，发展非微扰量子场论中的数学严格方法。 |
-| Formulation of Quantum Field Theories on Quantum Spaces | 2025 | arXiv | - | 建立量子空间上量子场论的数学表述，发展非交换几何与量子引力中的严格场论框架。 |
-| More on Yang-Mills 2-categories | 2025 | arXiv | - | 深入研究杨-米尔斯2-范畴的数学结构，建立规范理论与高阶范畴论的严格数学联系。 |
-| Gravity, Quantum Geometry and the Magic of Exponential of Entropy | 2024 | arXiv | - | 研究引力、量子几何与熵指数之间的深刻数学关系，建立黑洞热力学与量子引力的统一框架。 |
-| Twist quantum field theory | 2024 | arXiv | - | 建立扭曲量子场论的数学理论框架，发展拓扑场论与量子场论中扭曲结构的严格表述。 |
-| Hopf-algebraic deformations of products and Wick theorem in pAQFT | 2024 | arXiv | - | 研究扰动代数量子场论中的Hopf代数形变与Wick定理推广，建立严格的重整化数学基础。 |
-| Multipole radiative-reaction force from QED amplitude | 2024 | arXiv | - | 从QED振幅严格推导多极辐射反作用力，建立量子电动力学与经典辐射理论的精确数学联系。 |
-| Backreaction from quantum fields during inflation | 2024 | arXiv | - | 研究暴胀期间量子场的反作用效应，建立量子场论在早期宇宙学中的严格数学模型。 |
-| Quantum Chaos and Dynamics in Many-Body Systems | 2023 | arXiv | - | 研究量子多体系统中的混沌与动力学行为，建立量子混沌、热化与可积性的统一数学理论。 |
-| Integrable and chaotic dynamics in many-body quantum systems | 2024 | arXiv | - | 严格分析量子多体系统中的可积与混沌动力学，建立量子混沌与统计力学之间的精确数学联系。 |
-| An illustration of the stochastic quantization | 2023 | arXiv | - | 阐述随机量子化的数学原理，建立随机过程与量子场论之间的严格对应关系。 |
-| Stochastic exponential of Brownian motion as a time-dependent integrability | 2023 | arXiv | - | 研究布朗运动随机指数作为时间依赖可积性的数学结构，建立随机分析与量子场论的深层联系。 |
-| Stochastic operator equations and perturbation theory | 2023 | arXiv | - | 建立随机算子方程与微扰理论的严格数学框架，发展随机量子场论中的解析方法。 |
+| A variational framework for addressing two-dimensional non-integrable quantum field theories |  | 2026 | JHEP | arXiv | 建立处理二维非可积量子场论的变分框架，发展非微扰量子场论中的数学严格方法。 |
+| Formulation of Quantum Field Theories on Quantum Spaces |  | 2025 | arXiv | - | 建立量子空间上量子场论的数学表述，发展非交换几何与量子引力中的严格场论框架。 |
+| More on Yang-Mills 2-categories |  | 2025 | arXiv | - | 深入研究杨-米尔斯2-范畴的数学结构，建立规范理论与高阶范畴论的严格数学联系。 |
+| Gravity, Quantum Geometry and the Magic of Exponential of Entropy |  | 2024 | arXiv | - | 研究引力、量子几何与熵指数之间的深刻数学关系，建立黑洞热力学与量子引力的统一框架。 |
+| Twist quantum field theory |  | 2024 | arXiv | - | 建立扭曲量子场论的数学理论框架，发展拓扑场论与量子场论中扭曲结构的严格表述。 |
+| Hopf-algebraic deformations of products and Wick theorem in pAQFT |  | 2024 | arXiv | - | 研究扰动代数量子场论中的Hopf代数形变与Wick定理推广，建立严格的重整化数学基础。 |
+| Multipole radiative-reaction force from QED amplitude |  | 2024 | arXiv | - | 从QED振幅严格推导多极辐射反作用力，建立量子电动力学与经典辐射理论的精确数学联系。 |
+| Backreaction from quantum fields during inflation |  | 2024 | arXiv | - | 研究暴胀期间量子场的反作用效应，建立量子场论在早期宇宙学中的严格数学模型。 |
+| Quantum Chaos and Dynamics in Many-Body Systems |  | 2023 | arXiv | - | 研究量子多体系统中的混沌与动力学行为，建立量子混沌、热化与可积性的统一数学理论。 |
+| Integrable and chaotic dynamics in many-body quantum systems |  | 2024 | arXiv | - | 严格分析量子多体系统中的可积与混沌动力学，建立量子混沌与统计力学之间的精确数学联系。 |
+| An illustration of the stochastic quantization |  | 2023 | arXiv | - | 阐述随机量子化的数学原理，建立随机过程与量子场论之间的严格对应关系。 |
+| Stochastic exponential of Brownian motion as a time-dependent integrability |  | 2023 | arXiv | - | 研究布朗运动随机指数作为时间依赖可积性的数学结构，建立随机分析与量子场论的深层联系。 |
+| Stochastic operator equations and perturbation theory |  | 2023 | arXiv | - | 建立随机算子方程与微扰理论的严格数学框架，发展随机量子场论中的解析方法。 |
 | Renormalization aspects of the Yang-Mills theory with a cutoff | A.V. Ivanov, N.V. Kharuk | 2026 | arXiv | 2606.03494 | 研究带截断的杨-米尔斯理论的重整化方面，建立规范理论中紫外正规化的严格数学方法。 |
 | Mean Field Limits for Stochastic, Underdamped Reactive Langevin Dynamics Models | S.A. Isaacson, Q. Liu, K. Spiliopoulos | 2026 | arXiv | 2606.03079 | 严格推导随机欠阻尼反应朗之万动力学模型的平均场极限，建立非平衡统计力学的数学基础。 |
 | A nonlinear heat transfer equation in turbulent media | I.S. Krasil'shchik | 2026 | arXiv | 2606.03388 | 研究湍流介质中的非线性热传导方程，建立可积系统与非线性偏微分方程的严格数学理论。 |
