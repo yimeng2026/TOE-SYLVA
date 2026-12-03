@@ -327,7 +327,7 @@ $$\frac{dA_n}{dt} = \kappa(n-6)$$
 
 假设Plateau边界（三个泡相交处）的曲率很小，泡壁曲率均匀。对 $n$ 边形泡，内角和为 $(n-2)\pi$。
 
-每个顶点贡献 $120°$（Plateau定律：三壁相交夹角为 $120°$），因此顶点处曲率引起的角度亏损：
+每个顶点贡献 $120^{\circ}$（Plateau定律：三壁相交夹角为 $120^{\circ}$），因此顶点处曲率引起的角度亏损：
 
 $$\sum_{vertices} \text{曲率角} = n \cdot \frac{\pi}{3} - (n-2)\pi = (6-n)\frac{\pi}{3}$$
 
@@ -808,7 +808,7 @@ $$\sigma(t) = \gamma_0 \left[G'(\omega)\sin(\omega t) + G''(\omega)\cos(\omega t
 
 其中：
 - $G'(\omega)$：储能模量（弹性响应，与应变同相）
-- $G''(\omega)$：损耗模量（粘性响应，与应变相位差 $90°$）
+- $G''(\omega)$：损耗模量（粘性响应，与应变相位差 $90^{\circ}$）
 
 复模量：$G^*(\omega) = G'(\omega) + iG''(\omega)$
 

@@ -181,15 +181,15 @@ $$e^* = \frac{e}{q} = \frac{e}{\text{gcd}(C_{top}, k)}$$
 1. **Berry相位计算**：
    准粒子沿闭合路径 $C$ 运动获得的Berry相位为
    $$\gamma = \oint_C \mathbf{A}_{eff} \cdot d\mathbf{r}$$
-   
+  
 2. **有效规范场**：
    在因果网络中，有效规范场由拓扑连通性决定：
    $$\mathbf{A}_{eff}(v) = \frac{h}{e} \nabla C_{top}(v)$$
-   
+  
 3. **陈数关系**：
    由陈数定义，对于填充因子 $\nu = 1/q$：
    $$C = \frac{1}{2\pi} \oint_C \nabla C_{top} \cdot d\mathbf{l} = \frac{1}{q}$$
-   
+  
 4. **分数电荷**：
    比较标准的Aharonov-Bohm相位 $2\pi e^*/e$ 与Berry相位 $2\pi/q$，得到：
    $$e^* = \frac{e}{q}$$

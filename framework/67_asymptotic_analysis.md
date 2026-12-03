@@ -260,11 +260,11 @@ $$f_{sing}(t, h) = |t|^{2-\alpha} \Psi_{\pm}(h/|t|^{\Delta})$$
 $$\Delta = \beta + \gamma = \beta \delta$$
 其中 $\delta$ 是临界等温线的指数：$h \sim m^{\delta}$（在 $t = 0$）。
 
-**定理 4.3** (Fisher标度律). 
+**定理 4.3** (Fisher标度律).
 $$(2 - \eta)\nu = \gamma$$
 其中 $\eta$ 是关联函数的幂律指数：$G(r) \sim r^{-(d-2+\eta)}$。
 
-**定理 4.4** (Josephson标度律/hyperscaling). 
+**定理 4.4** (Josephson标度律/hyperscaling).
 $$\nu d = 2 - \alpha$$
 此标度律涉及空间维数 $d$，仅在 $d \leq d_c$（上临界维数）时成立。
 

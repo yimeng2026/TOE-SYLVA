@@ -129,7 +129,7 @@ $$e^* = \frac{e}{q}, \quad q = 3, 5, 7, \dots$$
 
 2. ** Laughlin 波函数**：
    $$\Psi(z_1, \dots, z_N) = \prod_{i<j} (z_i - z_j)^q \exp\left(-\sum_i |z_i|^2/4\right)$$
-   
+  
    电荷分数化来自电子波函数的**交换统计**（任意子），而非网络结构
 
 3. **网络视角的困境**：

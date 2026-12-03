@@ -104,7 +104,7 @@ $$\boxed{G_F = \frac{\sqrt{2} \cdot g_{inter}^2 \cdot \langle C_{inter} \rangle^
 
 4. **与标准表达式对比**：
    标准理论中：$\mathcal{M} \sim \frac{G_F}{\sqrt{2}}$
-   
+  
    因此：
    $$G_F = \frac{\sqrt{2} g_{inter}^2 \langle C_{inter} \rangle^2}{\Delta_L \cdot M_{inter}^2}$$
 
@@ -496,7 +496,7 @@ $$\boxed{v^2 = \frac{\langle C_{inter} \rangle}{\ell_P^2} \cdot \hbar c}$$
 **数量级验证**：
 - $\langle C_{inter} \rangle \sim 10^{-34}$（无量纲连通性）
 - $\ell_P \approx 10^{-35}$ m
-- 
+-
 
 $$v^2 \sim \frac{10^{-34}}{(10^{-35})^2} \cdot 10^{-35} \cdot 3 \times 10^8 \text{ (SI units)}$$
 

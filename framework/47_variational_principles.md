@@ -746,7 +746,7 @@ $$S_{\text{TOE}} = S_{\text{gravity}} + S_{\text{gauge}} + S_{\text{matter}} + S
 
 对于任何物理系统，存在作用量泛函 $S$，使得系统的运动方程等价于 $\delta S = 0$。
 
-**证明概要：** 
+**证明概要：**
 
 对于经典系统，由Hamilton原理保证。对于量子系统，路径积分表述中传播子由 $\int e^{iS/\hbar}\mathcal{D}[\phi]$ 给出。对于统计系统，配分函数可写成路径积分形式。因此变分原理具有普适性。$\square$
 

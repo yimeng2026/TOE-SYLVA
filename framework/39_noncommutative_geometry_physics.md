@@ -350,7 +350,7 @@ $$
 2. 条件 $||[\slashed{D}, f]|| \leq 1$ 等价于 $f$ 是1-Lipschitz函数
 
 3. 由Kantorovich-Rubinstein对偶性：
-   
+  
    $$
    d(\delta_x, \delta_y) = \sup\{|f(x) - f(y)| : ||df||_\infty \leq 1\} = d_g(x, y)
    $$

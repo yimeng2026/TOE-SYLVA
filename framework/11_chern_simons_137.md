@@ -85,7 +85,7 @@ $$\Phi(\mathcal{C}) = (M_\mathcal{C}, G_\mathcal{C}, k_\mathcal{C})$$
 
 1. **流形构造**：因果网络的" thickenning "产生一个3维流形
    $$M_\mathcal{C} = \mathcal{C} \times [0,1] / \sim$$
-   
+  
 2. **规范群选择**：
    $$G_\mathcal{C} = \text{Aut}(\mathcal{C})$$
    因果网络的自同构群决定规范对称性

@@ -160,7 +160,7 @@ $$\ddot{a} > 0, \quad \text{或等价地} \quad \frac{d}{dt}\left(\frac{1}{aH}\r
 2. **平坦性问题**: 曲率被指数抑制：$\Omega_k \propto e^{-2N}$
 3. **单极子问题**: 拓扑缺陷被稀释至可忽略水平
 
-*证明*: 
+*证明*:
 
 (1) 视界问题：共动视界在暴胀期间演化：
 $$\chi_H^{\text{(after)}} = e^{-N} \chi_H^{\text{(before)}}$$
@@ -961,7 +961,7 @@ $$\ddot{a} = -\frac{4\pi G}{3}a\left(\rho_{\text{matter}} + \rho_{\text{DM}}^{\t
 
 ### A.1 微分几何公式
 
-**定义 A.1.1** (Christoffel符号). 
+**定义 A.1.1** (Christoffel符号).
 
 $$\Gamma^\lambda_{\mu\nu} = \frac{1}{2}g^{\lambda\sigma}(\partial_\mu g_{\nu\sigma} + \partial_\nu g_{\mu\sigma} - \partial_\sigma g_{\mu\nu})$$
 

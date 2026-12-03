@@ -66,7 +66,7 @@ $$\boxed{m = m_P \cdot \sqrt{\frac{\alpha \ln 2}{2\pi K_{loop}}}}$$
 
 1. **时间连通性的标度行为**：在因果网络的"粗粒化"过程中，时间方向的累积效应产生一个与频率相关的有效质量项：
    $$C_t(\omega) = C_t^{(0)} \cdot \left(1 + \frac{\omega^2}{\omega_P^2}\right)^{-1}$$
-   
+  
 2. **惯性起源**：质量作为"改变因果连接难度"的度量，对应于时间方向连通性的惯性阻力：
    $$m \propto \frac{\partial^2 C_t}{\partial a^2}$$
    其中 $a$ 是固有加速度。
@@ -233,7 +233,7 @@ $$\boxed{G_F = \frac{\sqrt{2}}{8\pi} \cdot \frac{\langle C_{inter} \rangle^2}{\D
 
 定义因果网络的"连通性矩阵"：
 
-$$\mathcal{C} = \begin{pmatrix} 
+$$\mathcal{C} = \begin{pmatrix}
 C_t & C_{inter} & 0 \\
 C_{inter} & C_s & C_{inter}^{(2)} \\
 0 & C_{inter}^{(2)} & C_{cosmo}

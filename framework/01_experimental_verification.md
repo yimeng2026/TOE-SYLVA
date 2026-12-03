@@ -206,7 +206,7 @@ $$\sigma_{xy} = \nu \frac{e^2}{h}$$
 
 若 α 是涌现参数，在拓扑非平庸系统中可能出现：
 
-1. **拓扑修正**: 
+1. **拓扑修正**:
    $$\sigma_{xy} = \frac{e^2}{h}\left(\nu + \delta\nu_{topo}\right)$$
    其中 $δν_{topo} \sim α^2 \cdot f(T/Λ)$
 
