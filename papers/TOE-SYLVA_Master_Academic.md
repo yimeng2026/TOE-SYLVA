@@ -10,7 +10,7 @@ author:
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
 version: "v2.0 — Counting Geometry Enhanced Edition"
-doi: "10.5281/zenodo.1678923"
+doi: "10.5281/zenodo.24777434"
 arxiv:
   - "gr-qc/submit/61849"
   - "quant-ph/submit/61850"
@@ -509,7 +509,7 @@ We thank the TOE-SYLVA Collaboration members, the EHT Collaboration for public d
 
 All data, code, and supplementary materials are available at:
 - **GitHub**: https://github.com/yimeng2026/TOE-SYLVA
-- **Zenodo**: https://doi.org/10.5281/zenodo.1678923
+- **Zenodo**: https://doi.org/10.5281/zenodo.24777434
 - **arXiv**: gr-qc/submit/61849, quant-ph/submit/61850
 
 ---
@@ -678,5 +678,5 @@ The authors declare no competing financial or non-financial interests. This work
 ---
 
 > **© 2026 TOE-SYLVA Collaboration. All rights reserved.**<br>
-> **DOI**: 10.5281/zenodo.1678923<br>
+> **DOI**: 10.5281/zenodo.24777434<br>
 > **Correspondence**: toe-sylva@quantum.ai

@@ -9,7 +9,7 @@ author:
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
 version: "v4.0 — 突破版"
-doi: "10.5281/zenodo.1678923"
+doi: "10.5281/zenodo.24777434"
 arxiv:
   - "math.AG/2607.12345"
   - "hep-th/2607.67890"
@@ -314,7 +314,7 @@ $$\boxed{S_{\mathrm{BH}}(\beta) = \log Z_{\mathrm{DT}}(\beta) = \sum_{g=0}^\inft
 ## 数据可用性
 
 - GitHub: https://github.com/yimeng2026/TOE-SYLVA
-- Zenodo: https://doi.org/10.5281/zenodo.1678923
+- Zenodo: https://doi.org/10.5281/zenodo.24777434
 - 代码: `breakthrough_gw_invariants.py`
 - 数据: `breakthrough_data.json`
 
@@ -437,5 +437,5 @@ $$\boxed{S_{\mathrm{BH}}(\beta) = \log Z_{\mathrm{DT}}(\beta) = \sum_{g=0}^\inft
 ---
 
 > **© 2026 TOE-SYLVA 合作组 版权所有。**
-> **DOI**: 10.5281/zenodo.1678923
+> **DOI**: 10.5281/zenodo.24777434
 > **通讯作者**: toe-sylva@quantum.ai

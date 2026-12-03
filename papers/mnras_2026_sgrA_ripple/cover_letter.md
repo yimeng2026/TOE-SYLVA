@@ -20,7 +20,7 @@ This is a falsifiable quantum-gravity prediction testable within one observing s
 - Dr. Dimitrios Psaltis (Arizona) — black hole imaging
 - Dr. Aron Wall (Cambridge) — quantum islands
 
-**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 
 We confirm originality and no concurrent submission.
 

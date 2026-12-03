@@ -20,7 +20,7 @@ All MEDIUM (M2-M7) and LOW (L1-L2) issues from the deep audit were addressed. AD
 
 **File**: `papers/TOE-SYLVA_Counting_Geometry_Deep_v4.md`
 
-- DOI `10.5281/zenodo.1678923` appears in YAML header and footer
+- DOI `10.5281/zenodo.24777434` appears in YAML header and footer
 - Added **DOI Note** after YAML header (line 44): explains multiple versions/siblings share this DOI
 - Added **Note** at footer DOI (line 845): same caveat
 

@@ -28,7 +28,7 @@
 | `hep-ph/9802051` | （出现于论文，未在采样窗内定位行） | 查无；核对或删 |
 
 ## 3. 旗舰自留 DOI 未注册（高可见度）
-`10.5281/zenodo.1678923` 在全文被引 **118 次**，但 CrossRef 与 OpenAlex 均 404。`DOI_SPLITTING_PLAN.md` 已自记为待注册 parent/concept DOI。
+`10.5281/zenodo.24777434` 在全文被引 **118 次**，但 CrossRef 与 OpenAlex 均 404。`DOI_SPLITTING_PLAN.md` 已自记为待注册 parent/concept DOI。
 - 建议：在 Zenodo 正式发布并登记该 DOI（或改用已注册号），否则全仓 118 处引用对任何核查者都是死链。
 
 ## 复算

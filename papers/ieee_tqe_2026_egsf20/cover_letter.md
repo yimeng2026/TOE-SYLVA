@@ -20,7 +20,7 @@ Key contributions:
 - Prof. Ignacio Cirac (MPI) — tensor networks
 - Dr. Sergio Boixo (Google Quantum AI) — quantum supremacy
 
-**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 
 We confirm originality and no concurrent submission.
 

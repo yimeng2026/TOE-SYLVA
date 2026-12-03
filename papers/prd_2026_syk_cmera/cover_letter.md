@@ -20,7 +20,7 @@ This completes the theoretical closure of the TOE-SYLVA unification program and 
 - Prof. Juan Maldacena (IAS) — SYK holography
 - Prof. Guifre Vidal (Perimeter) — tensor networks
 
-**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 
 We confirm originality and no concurrent submission.
 

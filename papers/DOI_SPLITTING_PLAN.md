@@ -5,7 +5,7 @@
 
 ## 当前状态
 
-本仓库中多个文件共享 DOI `10.5281/zenodo.1678923`。此 DOI 最初分配给了 TOE-SYLVA 早期的单一合并文档。
+本仓库中多个文件共享 DOI `10.5281/zenodo.24777434`。此 DOI 最初分配给了 TOE-SYLVA 早期的单一合并文档。
 随着仓库演化为多文档学术项目，每篇论文应有独立的永久标识符。
 
 ## 共享此 DOI 的文件
@@ -31,7 +31,7 @@
 3. `COUNTING_GEOMETRY_SURVEY.md` → 新 DOI
 4. `TOE-SYLVA_Master_Academic_CN.md` → 新 DOI
 
-每个新记录通过 Zenodo 的 `relatedIdentifiers` 元数据指向父记录 `10.5281/zenodo.1678923`。
+每个新记录通过 Zenodo 的 `relatedIdentifiers` 元数据指向父记录 `10.5281/zenodo.24777434`。
 
 ### 阶段 3：更新文件内 DOI 声明
 获取新 DOI 后，将各文件 YAML frontmatter 中的 `doi:` 字段替换为各自的 DOI。
@@ -43,6 +43,6 @@
 
 ## ⚠️ 注意
 
-- Zenodo DOI 版本化：每次更新会产生新 DOI（`10.5281/zenodo.1678924`），而"概念 DOI"（`10.5281/zenodo.1678923`）永远指向最新版本
+- Zenodo DOI 版本化：每次更新会产生新 DOI（`10.5281/zenodo.1678924`），而"概念 DOI"（`10.5281/zenodo.24777434`）永远指向最新版本
 - 当前引用格式（如"见 papers/CONTENTS.md"）在 DOI 分拆后无需修改——CONTENTS.md 始终为权威索引
 - 此计划不改变任何论文正文内容，仅涉及 YAML 元数据字段更新

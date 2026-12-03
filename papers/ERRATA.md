@@ -74,7 +74,7 @@ TOE-SYLVA 与 UFPF（gitee.com/dpsnet/universal_fixed_point_framework）存在�
 | E10 | papers/README.md 只列 19 篇论文遗漏 80%+ | 完全重写为规范索引 (44+ 篇) | v7.2 |
 | E11 | DASHBOARD/STATISTICS/QUALITY_SUMMARY 冻结在 2026-04-19 | 解冻至 2026-08-02+ | v7.4 |
 | E12 | doc:26（全息原理）缺失 | 标注替代文件 58_quantum_gravity_holography + Master_Academic §2-3 代理覆盖 | v7.2 |
-| E13 | 5 文件共用 DOI 10.5281/zenodo.1678923 | 制定分拆路线图（DOI_SPLITTING_PLAN.md） | v7.20 |
+| E13 | 5 文件共用 DOI 10.5281/zenodo.24777434 | 制定分拆路线图（DOI_SPLITTING_PLAN.md） | v7.20 |
 | E14 | Lean prove 声明"100% 证明率"未计 axiom/postulate | 建立 THEOREM/THEOREM\*/CLAIM/CONJECTURE 四级分层 + 真实证明率定义 | v7.22-v7.24 |
 
 ---

@@ -101,7 +101,7 @@ DNEI exemplifies how **fundamental physics (entanglement-geometry duality) trans
 
 ## References
 
-[1] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[1] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [2] WHO (2023). *Global Action Plan on Dementia 2023-2030*.
 [3] Jack, C. R. et al. (2018). *Lancet Neurol.* 17, 775-789.
 [4] TOE-SYLVA Neuroscience Consortium (2026). *Nature Medicine* (submitted).

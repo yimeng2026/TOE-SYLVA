@@ -94,7 +94,7 @@ sylva-fluid demonstrates that **academic quantum information theory can become i
 
 [1] Anderson, J. D. (2016). *Computational Fluid Dynamics: The Basics*. Springer.
 [2] Sagaut, P. (2006). *Large Eddy Simulation for Incompressible Flows*. Springer.
-[3] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[3] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 
 ---
 

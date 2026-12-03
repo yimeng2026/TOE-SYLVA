@@ -115,7 +115,7 @@ The TOE-SYLVA prediction of 1.7 μas entanglement ripples in Sgr A* is **definit
 
 ## References
 
-[1] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[1] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [2] ngEHT Collaboration (2025). *BAAS* 53, 0206.
 [3] EHT Collaboration (2019). *Astrophys. J. Lett.* 875, L1-L6.
 [4] TOE-SYLVA (2026). *Astrophys. J. Lett.* (submitted, APJL-2026-0731).

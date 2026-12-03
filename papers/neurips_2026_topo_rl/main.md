@@ -80,7 +80,7 @@ TopoRL demonstrates that **AI can discover topological order without human guida
 
 [1] Wen, X.-G. (1990). *Phys. Rev. B* 40, 7387.
 [2] Kitaev, A. Y. (2006). *Annals Phys.* 321, 2-111.
-[3] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[3] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [4] Schulman, J. et al. (2017). *PPO algorithm.* arXiv:1707.06347.
 
 ---

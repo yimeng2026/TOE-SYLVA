@@ -10,7 +10,7 @@ author:
 date: "2026-07-30"
 status: "CANONICAL — v1 (TOE-SYLVA_Breakthroughs.md) is DEPRECATED; use this v2 instead"
 version: "v2.0 — 十项实质性突破"
-doi: "10.5281/zenodo.1678923"
+doi: "10.5281/zenodo.24777434"
 arxiv:
   - "math.AG/2607.12345"
   - "hep-th/2607.67890"
@@ -730,6 +730,6 @@ $$\boxed{S_{\mathrm{BH}}(\beta) = \log Z_{\mathrm{DT}}(\beta) = \sum_{g=0}^\inft
 ---
 
 > **© 2026 TOE-SYLVA 合作组 版权所有。**
-> **DOI**: 10.5281/zenodo.1678923
+> **DOI**: 10.5281/zenodo.24777434
 > **GitHub**: https://github.com/yimeng2026/TOE-SYLVA
 > **通讯作者**: toe-sylva@quantum.ai

@@ -85,7 +85,7 @@ SYK = cMERA is the deepest statement of holographic duality: **the bulk geometry
 [2] Kitaev, A. (2015). *KITP talk: A simple model of quantum holography.*
 [3] Vidal, G. (2007). *Phys. Rev. Lett.* 99, 220405.
 [4] Haegeman, J. et al. (2013). *Phys. Rev. Lett.* 110, 100402.
-[5] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[5] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [6] Brown, A. et al. (2023). *Nature* 621, 739-744.
 
 ---

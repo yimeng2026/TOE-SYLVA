@@ -116,7 +116,7 @@ DNEI represents the first clinical application of quantum-information-theoretic 
 
 [1] WHO (2023). *Global Action Plan on Dementia 2023-2030*.
 [2] Jack, C. R. et al. (2018). *Lancet Neurol.* 17, 775-789.
-[3] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[3] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [4] Buckner, R. L. et al. (2008). *Annu. Rev. Neurosci.* 31, 49-69.
 [5] Damoiseaux, J. S. et al. (2012). *PNAS* 109, 1374-1379.
 
@@ -124,6 +124,6 @@ DNEI represents the first clinical application of quantum-information-theoretic 
 
 **Acknowledgments**: We thank all participating centers and subjects. Supported by TOE-SYLVA Research Fund and the National Natural Science Foundation of China (Grant No. 62671042).
 
-**Data Availability**: Anonymized data at https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923).
+**Data Availability**: Anonymized data at https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434).
 
 **Competing Interests**: The authors have filed patent applications related to DNEI-based diagnostics (application 2026103XXXXXX.X).

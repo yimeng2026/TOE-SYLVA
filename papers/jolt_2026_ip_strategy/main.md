@@ -141,7 +141,7 @@ The TOE-SYLVA IP portfolio demonstrates that **fundamental physics can generate 
 ## References
 
 [1] Preskill, J. (2018). *Quantum* 2, 79.
-[2] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[2] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [3] Lemley, M. A. & Shapiro, C. (2007). *Stan. Tech. L. Rev.* 1.
 [4] Boldrin, M. & Levine, D. K. (2008). *Against Intellectual Monopoly*. CUP.
 

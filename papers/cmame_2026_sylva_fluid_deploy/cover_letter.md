@@ -21,7 +21,7 @@ The solver is deployed as Docker container `sylva-fluid:2.0` with full MPI+OpenA
 - Prof. Herman Deconinck (VUB) — computational aerodynamics
 - Prof. 张来平 (Chinese Academy of Sciences) — CFD for aerospace
 
-**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 
 We confirm originality and no concurrent submission.
 

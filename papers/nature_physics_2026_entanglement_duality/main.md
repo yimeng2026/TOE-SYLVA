@@ -110,7 +110,7 @@ Preprocessing: SPM12 (motion correction, normalization to MNI space, smoothing F
 [3] van Raamsdonk, M. (2010). *Gen. Rel. Grav.* 42, 2323-2329.
 [4] Swingle, B. (2012). *Phys. Rev. D* 86, 065007.
 [5] Almheiri, A. et al. (2021). *JHEP* 05, 013.
-[6] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[6] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [7] Hubeny, V. E., Rangamani, M. & Takayanagi, T. (2007). *JHEP* 07, 062.
 [8] Sachdev, S. & Ye, J. (1993). *Phys. Rev. Lett.* 70, 3339.
 [9] Maldacena, J., Shenker, S. H. & Stanford, D. (2016). *JHEP* 08, 106.
@@ -122,6 +122,6 @@ Preprocessing: SPM12 (motion correction, normalization to MNI space, smoothing F
 
 **Acknowledgments**: We thank the EHT Collaboration for public data access, IBM Quantum for cloud access, and Origin Quantum for hardware testing. Supported by the TOE-SYLVA Research Fund.
 
-**Data Availability**: All data and code are available at https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923).
+**Data Availability**: All data and code are available at https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434).
 
 **Competing Interests**: The authors have filed patents related to topological qubit design and brain entropy diagnostics.

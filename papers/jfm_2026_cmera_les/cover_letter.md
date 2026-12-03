@@ -20,7 +20,7 @@ The solver is containerized (Docker, 10,000+ pulls) and portable to heterogeneou
 - Prof. Pierre Sagaut (CNRS) — subgrid modeling
 - Prof. Xiang Zhang (Tsinghua) — CFD-DEM coupling
 
-**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.1678923)
+**Data availability**: https://github.com/yimeng2026/TOE-SYLVA (DOI: 10.5281/zenodo.24777434)
 
 We confirm originality and no concurrent submission.
 

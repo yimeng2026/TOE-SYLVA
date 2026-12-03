@@ -81,7 +81,7 @@ TOE-SYLVA provides the first **falsifiable quantum gravity prediction** testable
 [1] EHT Collaboration (2019). *Astrophys. J. Lett.* 875, L1-L6.
 [2] Almheiri, A. et al. (2021). *JHEP* 05, 013.
 [3] Penington, G. (2020). *JHEP* 09, 002.
-[4] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.1678923.
+[4] TOE-SYLVA Collaboration (2026). *Zenodo* 10.5281/zenodo.24777434.
 [5] TOE-SYLVA (2026). *Nature Physics* (submitted, under review).
 [6] ngEHT Collaboration (2025). *BAAS* 53, 0206.
 
