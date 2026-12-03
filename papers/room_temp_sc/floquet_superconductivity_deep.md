@@ -558,7 +558,7 @@ $$\tau_F \rightarrow \tau_F^{\text{Floquet}} = \tau_F \times f(\Omega, V_0)$$
 
 1. **步骤1**：计算Floquet单粒子态
    - 对角化 $H_F^{mn} = H_{n-m} + n\Omega\delta_{nm}$
-   
+  
 2. **步骤2**：计算Floquet-电子-声子耦合矩阵元
    - $g_{\mathbf{q}, n-m}^{\text{Floquet}} = \langle u_{\mathbf{k}+\mathbf{q}}^{(n)} | \partial_{\mathbf{q}\nu} V_{\text{eff}} | u_{\mathbf{k}}^{(m)} \rangle$
 

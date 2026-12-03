@@ -4204,7 +4204,7 @@ $$
 D_x f \cdot f = f_x f - f f_x = 0
 $$
 
-(c) 
+(c)
 
 $$
 D_x^2 f \cdot f = (\partial_x - \partial_{x'})^2 f(x)f(x')|_{x'=x} = (f_{xx}f - 2f_x f_x + f f_{xx}) = 2(f_{xx}f - f_x^2)
@@ -6463,7 +6463,7 @@ Despite this ambition, Sylva faces significant gaps:
 ## 统一综述理论（Unified Synthesis Theory）
 
 > **创始人原创框架** | 状态：v0.1 概念草案 | 待形式化
-> 
+>
 > 本文件基于创始人提供的原始思想整理。所有标注「创始人原创」的术语在标准物理/数学文献中无直接对应，属于新创概念体系。
 
 ---
@@ -6513,7 +6513,7 @@ Despite this ambition, Sylva faces significant gaps:
 
 #### 数学/形式化表述（待补充）
 > 创始人原始表述：「相对于行为本体的完美表意」
-> 
+>
 > 形式化缺口：需要定义「行为本体」的数学结构（可能的起点：范畴论中的「主体」、控制论中的「认知系统」、或信息论中的「压缩器」）。
 
 #### 与其他子理论的关联
@@ -6543,9 +6543,9 @@ Despite this ambition, Sylva faces significant gaps:
 
 #### 数学/形式化表述（待补充）
 > 创始人原始表述：「存在的时态有着客观响应」
-> 
+>
 > 形式化缺口：可能的数学起点——因果集（Causal Set）理论中的偏序结构、或动力系统中的庞加莱截面序结构。
-> 
+>
 > 候选框架：将「时态」建模为偏序集 $(S, \preceq)$，其中 $S$ 为时态集合，$\preceq$ 为因果优先关系。客观响应对应于偏序上的单调映射：$R: S \times \mathcal{A} \to S$，其中 $\mathcal{A}$ 为行为本体动作集合。
 
 #### 与其他子理论的关联
@@ -6577,9 +6577,9 @@ Despite this ambition, Sylva faces significant gaps:
 
 #### 数学/形式化表述（待创始人澄清）
 > 创始人原始表述：「量子态论就是言「为什么」量子态论「怎么」定义量子态论等」
-> 
+>
 > 形式化缺口：自指结构的严格形式化需要类型论中的宇宙层级（universe hierarchy）或模态逻辑中的反思原则（reflection principle）。
-> 
+>
 > 候选方向：可能对应于量子逻辑（Quantum Logic）的元理论扩展，或拓扑量子场论中「观测-被观测」的辫群结构。
 
 #### 与其他子理论的关联
@@ -6611,7 +6611,7 @@ Despite this ambition, Sylva faces significant gaps:
 
 #### 数学/形式化表述（待补充）
 > 创始人原始表述：「相对言定的时态等无行为态论」
-> 
+>
 > 形式化缺口：需要定义「无行为交互」的数学条件。可能的起点——范畴论中的「初始对象」（null object）、或量子信息中的「零量子信道」（completely depolarizing channel）。
 
 #### 与其他子理论的关联
@@ -6644,7 +6644,7 @@ Despite this ambition, Sylva faces significant gaps:
 
 #### 数学/形式化表述（待创始人澄清）
 > 创始人原始表述：「语言流形论即言为什么用定序论的语言流形论等」
-> 
+>
 > 形式化缺口：「语言流形」的数学定义需要明确。候选方向：
 > 1. 信息几何（Information Geometry）——统计流形上的语言分布
 > 2. 拓扑斯理论（Topos Theory）——逻辑与几何的统一
@@ -6678,7 +6678,7 @@ Despite this ambition, Sylva faces significant gaps:
 
 #### 数学/形式化表述（待补充）
 > 创始人原始表述：「信息态论 + 社会态论就是「无形态论」等」
-> 
+>
 > 形式化缺口：需要定义「态」的二元运算。候选方向：
 > - 信息态：可形式化为概率分布空间 $\mathcal{P}(\Omega)$ 上的泛函
 > - 社会态：可形式化为多主体博弈的纳什均衡集合

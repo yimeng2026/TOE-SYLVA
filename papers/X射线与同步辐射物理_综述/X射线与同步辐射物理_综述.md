@@ -148,7 +148,7 @@ XANES谱则对吸收原子的化学价态和局域对称性高度敏感。近边
 
 ### 4.4 小角X射线散射
 
-小角X射线散射（Small-Angle X-ray Scattering，SAXS）探测的是散射角 $2\theta \lesssim 1°$ 范围内的弹性散射信号，对应于倒易空间中 $q = 4\pi\sin\theta/\lambda \lesssim 1 \, \text{nm}^{-1}$ 的区域，反映了物质在纳米至微米尺度上的电子密度不均匀性[^glatter-1982]。
+小角X射线散射（Small-Angle X-ray Scattering，SAXS）探测的是散射角 $2\theta \lesssim 1^{\circ}$ 范围内的弹性散射信号，对应于倒易空间中 $q = 4\pi\sin\theta/\lambda \lesssim 1 \, \text{nm}^{-1}$ 的区域，反映了物质在纳米至微米尺度上的电子密度不均匀性[^glatter-1982]。
 
 SAXS的散射强度 $I(q)$ 与形状因子 $P(q)$ 和结构因子 $S(q)$ 相关。对于球形粒子体系，Guinier近似在 $qR_g \ll 1$ 条件下给出：
 

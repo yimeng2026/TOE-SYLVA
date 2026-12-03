@@ -51,7 +51,7 @@ For Sgr A* ($M = 4.1 \times 10^6 M_\odot$):
 |-----------|-------|--------|
 | Ripple amplitude | $1.7 \pm 0.4$ μas | RT formula + island term |
 | Characteristic frequency | 12.3 GHz | $f = c/(2\pi R_s)$ |
-| Polarization angle | $22.5° \pm 5°$ | Berry phase of entangled modes |
+| Polarization angle | $22.5^{\circ} \pm 5^{\circ}$ | Berry phase of entangled modes |
 | Stacked SNR (50 baselines) | >10 | Radiometer equation |
 
 ### 3.2 Detectability

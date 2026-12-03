@@ -68,7 +68,7 @@ $$
 
 论文中的 **Theorem 2.1** 可以扩展为：
 
-> **Theorem 2.1' (Eliashberg Tc的严格边界)**: 
+> **Theorem 2.1' (Eliashberg Tc的严格边界)**:
 > 在标准Eliashberg模型中，设P为可容许概率测度，λ > 0，则：
 > 1. 存在唯一的临界温度 Tc(λ,P) > 0，由变分原理 λ = 1/t(P,T) 定义
 > 2. 对足够大的λ，Tc(λ,P) 满足以下严格边界：
