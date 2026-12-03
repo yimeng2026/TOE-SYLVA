@@ -742,7 +742,7 @@ PMNS和CKM矩阵的元素通过相同的GUT参数表达，因此存在理论关�
 特定的GUT模型（如minimal SO(10)）预言：
 $$\sin\theta_{13} \approx \frac{1}{\sqrt{2}}\sin\theta_C \sin\theta_{23}$$
 
-与观测到的 $\theta_{13} \approx 8.5°$ 一致。
+与观测到的 $\theta_{13} \approx 8.5^{\circ}$ 一致。
 
 **证毕。**
 

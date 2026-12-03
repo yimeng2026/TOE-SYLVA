@@ -34,7 +34,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 考虑德拜球内的势能 $U$ 与动能 $K$ 的比值：
 > $$\frac{U}{K} \sim \frac{e^2/(4\pi\varepsilon_0 \lambda_D)}{k_B T_e} = \frac{1}{4\pi n_e \lambda_D^3} = \frac{1}{4\pi\Lambda}$$
-> 
+>
 > 当 $\Lambda \gg 1$ 时，$U/K \ll 1$，粒子间的集体屏蔽效应使得远距离的库仑相互作用被有效抑制，系统表现为弱耦合的理想等离子体。证毕。
 
 ---
@@ -53,26 +53,26 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 考虑球对称情况下的泊松方程：
 > $$\nabla^2\phi = -\frac{\rho}{\varepsilon_0}$$
-> 
+>
 > 其中电荷密度 $\rho$ 包含外部电荷和等离子体响应。在热平衡条件下，电子和离子服从玻尔兹曼分布：
 > $$n_e = n_0 \exp\left(\frac{e\phi}{k_B T_e}\right) \approx n_0\left(1 + \frac{e\phi}{k_B T_e}\right)$$
 > $$n_i = n_0 \exp\left(-\frac{e\phi}{k_B T_i}\right) \approx n_0\left(1 - \frac{e\phi}{k_B T_i}\right)$$
-> 
+>
 > 空间电荷密度为：
 > $$\rho = e(n_i - n_e) + q\delta(\mathbf{r}) = -\frac{n_0 e^2\phi}{k_B}\left(\frac{1}{T_e} + \frac{1}{T_i}\right) + q\delta(\mathbf{r})$$
-> 
+>
 > 定义有效德拜长度：
 > $$\frac{1}{\lambda_D^2} = \frac{1}{\lambda_{De}^2} + \frac{1}{\lambda_{Di}^2} = \frac{n_0 e^2}{\varepsilon_0 k_B}\left(\frac{1}{T_e} + \frac{1}{T_i}\right)$$
-> 
+>
 > 泊松方程变为：
 > $$\nabla^2\phi = \frac{\phi}{\lambda_D^2} - \frac{q}{\varepsilon_0}\delta(\mathbf{r})$$
-> 
+>
 > 对于 $r > 0$，方程为：
 > $$\frac{1}{r^2}\frac{d}{dr}\left(r^2\frac{d\phi}{dr}\right) = \frac{\phi}{\lambda_D^2}$$
-> 
+>
 > 设 $\phi = u/r$，则：
 > $$\frac{d^2u}{dr^2} = \frac{u}{\lambda_D^2}$$
-> 
+>
 > 通解为 $u = A e^{-r/\lambda_D} + B e^{r/\lambda_D}$。由于边界条件要求 $r \to \infty$ 时 $\phi \to 0$，故 $B = 0$。当 $r \to 0$ 时，应恢复为点电荷势 $\phi \to q/(4\pi\varepsilon_0 r)$，因此 $A = q/(4\pi\varepsilon_0)$。证毕。
 
 ---
@@ -82,7 +82,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **定义 1.4（等离子体频率）**
 > 电子等离子体频率 $\omega_{pe}$ 定义为等离子体对电荷扰动响应的特征频率：
 > $$\omega_{pe} = \sqrt{\frac{n_e e^2}{\varepsilon_0 m_e}}$$
-> 
+>
 > 离子等离子体频率定义为：
 > $$\omega_{pi} = \sqrt{\frac{n_i Z^2 e^2}{\varepsilon_0 m_i}}$$
 
@@ -92,13 +92,13 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 考虑电子相对于固定离子背景的位移 $\xi$。由此产生的电场为：
 > $$E = \frac{n_e e \xi}{\varepsilon_0}$$
-> 
+>
 > 电子的运动方程为：
 > $$m_e \ddot{\xi} = -eE = -\frac{n_e e^2 \xi}{\varepsilon_0}$$
-> 
+>
 > 即：
 > $$\ddot{\xi} + \omega_{pe}^2 \xi = 0$$
-> 
+>
 > 其中 $\omega_{pe}^2 = n_e e^2/(\varepsilon_0 m_e)$。证毕。
 
 ---
@@ -149,30 +149,30 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从弗拉索夫-泊松方程组出发，考虑一维情况下的电子等离子体波。设扰动分布函数为 $f = f_0 + f_1$，其中 $f_0$ 是平衡态麦克斯韦分布：
 > $$f_0(v) = n_e \sqrt{\frac{m_e}{2\pi k_B T_e}} \exp\left(-\frac{m_e v^2}{2k_B T_e}\right)$$
-> 
+>
 > 线性化的弗拉索夫方程为：
 > $$\frac{\partial f_1}{\partial t} + v \frac{\partial f_1}{\partial x} = \frac{eE_1}{m_e} \frac{\partial f_0}{\partial v}$$
-> 
+>
 > 进行傅里叶-拉普拉斯变换，设 $f_1, E_1 \propto \exp(i(kx - \omega t))$，得：
 > $$f_1 = \frac{eE_1}{m_e} \frac{\partial f_0/\partial v}{i(kv - \omega)}$$
-> 
+>
 > 代入泊松方程 $ikE_1 = -e/\varepsilon_0 \int f_1 dv$，得到色散关系：
 > $$1 + \frac{\omega_{pe}^2}{n_e k^2} \int_{-\infty}^{\infty} \frac{\partial f_0/\partial v}{v - \omega/k} dv = 0$$
-> 
+>
 > 对于麦克斯韦分布，利用等离子体色散函数 $Z(\zeta)$：
 > $$\zeta = \frac{\omega}{kv_{th}}, \quad v_{th} = \sqrt{\frac{2k_B T_e}{m_e}}$$
-> 
+>
 > 色散关系可写为：
 > $$1 + \frac{1}{k^2\lambda_D^2}\left[1 + \zeta Z(\zeta)\right] = 0$$
-> 
+>
 > 对于长波极限 $k\lambda_D \ll 1$，展开得到玻姆-格罗斯色散关系：
 > $$\omega^2 = \omega_{pe}^2 + 3k^2 v_{te}^2$$
-> 
+>
 > 其中 $v_{te} = \sqrt{k_B T_e/m_e}$ 是电子热速度。
-> 
+>
 > 考虑复频率 $\omega = \omega_r + i\gamma$，利用朗道围道积分处理共振分母。当 $f_0$ 在共振速度 $v_\phi = \omega_r/k$ 处的斜率为负时，阻尼率为：
 > $$\gamma = \frac{\pi \omega_{pe}^3}{2n_e k^2} \left.\frac{\partial f_0}{\partial v}\right|_{v=\omega/k}$$
-> 
+>
 > 代入麦克斯韦分布的导数，经过代数运算，得到所述的朗道阻尼率表达式。证毕。
 
 ---
@@ -186,30 +186,30 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 > $$D_i = \varepsilon_0 \varepsilon_{ij} E_j$$
 > 对于冷均匀磁化等离子体，介电张量可表示为：
 > $$\varepsilon = \begin{pmatrix} S & -iD & 0 \\ iD & S & 0 \\ 0 & 0 & P \end{pmatrix}$$
-> 
+>
 > 其中：
 > $$S = 1 - \sum_\alpha \frac{\omega_{p\alpha}^2}{\omega^2 - \Omega_{c\alpha}^2}, \quad D = \sum_\alpha \frac{\Omega_{c\alpha}\omega_{p\alpha}^2}{\omega(\omega^2 - \Omega_{c\alpha}^2)}, \quad P = 1 - \sum_\alpha \frac{\omega_{p\alpha}^2}{\omega^2}$$
-> 
+>
 > $\Omega_{c\alpha} = q_\alpha B_0/m_\alpha$ 是粒子回旋频率。
 
 **定理 3.1（冷等离子体色散关系）**
 > 对于沿磁场方向传播的波，色散关系为：
 > $$n^2 = R = 1 - \sum_\alpha \frac{\omega_{p\alpha}^2}{\omega(\omega + \Omega_{c\alpha})} \quad \text{(右旋波)}$$
 > $$n^2 = L = 1 - \sum_\alpha \frac{\omega_{p\alpha}^2}{\omega(\omega - \Omega_{c\alpha})} \quad \text{(左旋波)}$$
-> 
+>
 > 其中 $n = ck/\omega$ 是折射率。
 
 **证明：**
 > 从冷等离子体的运动方程出发，设粒子速度响应 $\mathbf{v}_\alpha \propto \exp(i(kz - \omega t))$，运动方程为：
 > $$-i\omega m_\alpha \mathbf{v}_\alpha = q_\alpha(\mathbf{E} + \mathbf{v}_\alpha \times \mathbf{B}_0)$$
-> 
+>
 > 对于沿 $z$ 方向的磁场 $\mathbf{B}_0 = B_0\hat{z}$，解得：
 > $$v_{\alpha x} = \frac{q_\alpha}{m_\alpha}\frac{i\omega E_x + \Omega_{c\alpha}E_y}{\omega^2 - \Omega_{c\alpha}^2}$$
 > $$v_{\alpha y} = \frac{q_\alpha}{m_\alpha}\frac{i\omega E_y - \Omega_{c\alpha}E_x}{\omega^2 - \Omega_{c\alpha}^2}$$
-> 
+>
 > 电流密度 $\mathbf{J} = \sum_\alpha n_\alpha q_\alpha \mathbf{v}_\alpha$，结合麦克斯韦方程组，得到：
 > $$\mathbf{k} \times (\mathbf{k} \times \mathbf{E}) + \frac{\omega^2}{c^2}\mathbf{\varepsilon} \cdot \mathbf{E} = 0$$
-> 
+>
 > 对于平行传播 $\mathbf{k} \parallel \mathbf{B}_0$，设 $E_\pm = E_x \pm iE_y$，得到右旋和左旋圆偏振波的色散关系。证毕。
 
 ---
@@ -228,18 +228,18 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 > 从理想磁流体方程出发：
 > $$\rho_m \frac{d\mathbf{v}}{dt} = -\nabla p + \mathbf{J} \times \mathbf{B}$$
 > $$\frac{\partial \mathbf{B}}{\partial t} = \nabla \times (\mathbf{v} \times \mathbf{B})$$
-> 
+>
 > 考虑小扰动，设 $\mathbf{B} = \mathbf{B}_0 + \mathbf{B}_1$，$\mathbf{v} = \mathbf{v}_1$，对于不可压缩模式（$\nabla \cdot \mathbf{v}_1 = 0$），线性化方程为：
 > $$\rho_m \frac{\partial \mathbf{v}_1}{\partial t} = \frac{1}{\mu_0}(\nabla \times \mathbf{B}_1) \times \mathbf{B}_0$$
 > $$\frac{\partial \mathbf{B}_1}{\partial t} = \nabla \times (\mathbf{v}_1 \times \mathbf{B}_0)$$
-> 
+>
 > 假设平面波解 $\propto \exp(i(kz - \omega t))$，其中 $\mathbf{k} \parallel \mathbf{B}_0$，得到：
 > $$-\rho_m i\omega \mathbf{v}_1 = \frac{ik}{\mu_0}(\hat{z} \times \mathbf{B}_1) \times \mathbf{B}_0$$
 > $$-i\omega \mathbf{B}_1 = ik(\hat{z} \times \mathbf{v}_1) \times \mathbf{B}_0 = ik B_0 \mathbf{v}_{1\perp}$$
-> 
+>
 > 对于横波 $\mathbf{v}_1 \perp \mathbf{B}_0$，得到：
 > $$\omega^2 = \frac{k^2 B_0^2}{\mu_0 \rho_m} = k^2 v_A^2$$
-> 
+>
 > 因此 $\omega = kv_A$。证毕。
 
 ---
@@ -257,18 +257,18 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从双流体方程出发，考虑低频 $(\omega \ll \omega_{pi})$、长波 $(k\lambda_{De} \ll 1)$ 极限。电子服从玻尔兹曼分布：
 > $$n_e = n_0 \exp(e\phi/k_B T_e) \approx n_0(1 + e\phi/k_B T_e)$$
-> 
+>
 > 离子的连续性方程和运动方程：
 > $$\frac{\partial n_i}{\partial t} + \nabla \cdot (n_i \mathbf{v}_i) = 0$$
 > $$m_i n_i \frac{d\mathbf{v}_i}{dt} = -\nabla p_i + en_i\mathbf{E}$$
-> 
+>
 > 线性化并假设平面波解，利用准中性条件 $n_i \approx n_e$，得到：
 > $$-i\omega n_1 + ik n_0 v_1 = 0$$
 > $$-i\omega m_i n_0 v_1 = -ik(\gamma_i n_0 k_B T_i + n_0 e\phi) = -ik\gamma_i n_0 k_B T_i v_1 - ik^2 n_0 e^2\phi$$
-> 
+>
 > 由 $n_1 = n_0 e\phi/(k_B T_e)$ 消去 $\phi$，得到：
 > $$\omega^2 = \frac{k^2(\gamma_i k_B T_i + k_B T_e)}{m_i(1 + k^2\lambda_{De}^2)} = \frac{k^2 c_s^2}{1 + k^2\lambda_{De}^2}$$
-> 
+>
 > 证毕。
 
 ---
@@ -290,10 +290,10 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 考虑粒子在弱梯度磁场中的运动，将磁场在引导中心处展开：
 > $$\mathbf{B}(\mathbf{r}) \approx \mathbf{B}(\mathbf{R}) + (\mathbf{r} - \mathbf{R}) \cdot \nabla \mathbf{B}$$
-> 
+>
 > 粒子运动方程的一阶修正给出漂移速度。更严格地，从拉格朗日量出发，对快变的回旋运动做平均，得到有效漂移：
 > $$\mathbf{v}_{\nabla B} = \frac{1}{q}\frac{\mathbf{B} \times \nabla(\mu B)}{B^2} = \frac{\mu}{qB^3}\mathbf{B} \times \nabla B$$
-> 
+>
 > 证毕。
 
 ---
@@ -311,19 +311,19 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 在缓变磁场中，磁矩 $\mu = mv_\perp^2/(2B)$ 是绝热不变量。能量守恒给出：
 > $$\frac{1}{2}m(v_\parallel^2 + v_\perp^2) = \text{常数}$$
-> 
+>
 > 因此：
 > $$\frac{1}{2}mv_\parallel^2 + \mu B = \text{常数} = \mu B_{max}$$
-> 
+>
 > 当粒子到达转折点时 $v_\parallel = 0$，此时 $B = B_{max}$。在中心处 $(B = B_{min})$：
 > $$\frac{1}{2}mv_{\parallel,0}^2 + \mu B_{min} = \mu B_{max}$$
-> 
+>
 > 由于 $\mu = mv_{\perp,0}^2/(2B_{min})$，得到：
 > $$v_{\parallel,0}^2 = v_{\perp,0}^2\left(\frac{B_{max}}{B_{min}} - 1\right) = v_{\perp,0}^2(R_m - 1)$$
-> 
+>
 > 令 $v_0^2 = v_{\parallel,0}^2 + v_{\perp,0}^2$，则：
 > $$\sin^2\theta_0 = \frac{v_{\perp,0}^2}{v_0^2} = \frac{1}{R_m}$$
-> 
+>
 > 对于 $\sin^2\theta_0 > 1/R_m$，粒子有足够的垂直能量被约束。证毕。
 
 ---
@@ -343,10 +343,10 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 考虑环形坐标系 $(r, \theta, \phi)$，其中 $\phi$ 是环向角。磁力线的轨迹满足：
 > $$\frac{rd\theta}{B_\theta} = \frac{Rd\phi}{B_\phi}$$
-> 
+>
 > 沿磁力线旋转一周 $(\Delta\phi = 2\pi)$ 后，极向角的变化为：
 > $$\Delta\theta = \frac{r B_\phi}{R B_\theta} \cdot 2\pi = 2\pi q$$
-> 
+>
 > 因此 $q$ 表示磁力线绕环向一周时绕极向的圈数。对于 MHD 稳定性，扭折模式（kink mode）的分析表明 $q > 1$ 是避免电流驱动不稳定的必要条件。证毕。
 
 ---
@@ -367,7 +367,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从 Grad-Shafranov 方程出发，利用能量原理分析 MHD 稳定性。对于理想 MHD，势能变分为：
 > $$\delta W = \frac{1}{2}\int d^3r \left[|Q_\perp|^2 + B^2|\nabla \cdot \xi_\perp|^2 + \gamma p |\nabla \cdot \xi|^2 - 2(\mathbf{J} \times \mathbf{n})\cdot(\mathbf{B} \cdot \nabla \mathbf{n})|\xi_\perp|^2\right]$$
-> 
+>
 > 其中 $Q = \nabla \times (\xi \times \mathbf{B})$。通过优化分析，Troyon 等人发现对于高 $n$ 气球模，稳定性边界给出上述 beta 极限。数值模拟验证了 $C_{Troyon} \approx 3.5$ 的经验值。证毕。
 
 ---
@@ -388,7 +388,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从理想 MHD 方程出发，考虑在有理面 $q = m/n$ 附近的局域扰动。利用能量原理，势能变分的主导项为：
 > $$\delta W \propto \int dr \left[\frac{r^3}{q^2}\left(\frac{d\xi_r}{dr}\right)^2 + \frac{r\xi_r^2}{q^2}\left(1 - \frac{nq}{m}\right)\left(1 + \frac{m}{nq}\right)\right]$$
-> 
+>
 > 对于内模 $(r < r_s)$，通过分部积分和边界条件分析，发现当 $dq/dr < 0$ 时存在使 $\delta W < 0$ 的试探函数，系统不稳定。因此稳定性要求 $dq/dr > 0$。证毕。
 
 ---
@@ -423,10 +423,10 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 对于通过势垒的离子，能量和磁矩守恒给出：
 > $$\frac{1}{2}mv_{\parallel,c}^2 + \mu B_c + q\Phi_c = \frac{1}{2}mv_{\parallel,p}^2 + \mu B_p + q\Phi_p$$
-> 
+>
 > 在转折点 $v_{\parallel,p} = 0$，得到反射条件：
 > $$\frac{1}{2}mv_{\parallel,c}^2 < \mu(B_p - B_c) + q(\Phi_p - \Phi_c)$$
-> 
+>
 > 因此有效势垒为磁场势垒和静电势垒之和。证毕。
 
 ---
@@ -449,13 +449,13 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从冷等离子体的色散关系出发：
 > $$\omega^2 = \omega_{pe}^2 + k^2c^2$$
-> 
+>
 > 当 $\omega = \omega_{pe}$ 时，$k = 0$，波不能传播。由此定义临界密度：
 > $$n_c = \frac{\varepsilon_0 m_e \omega^2}{e^2} = \frac{m_e}{e^2\varepsilon_0}\left(\frac{2\pi c}{\lambda}\right)^2$$
-> 
+>
 > 代入数值常数，得到：
 > $$n_c [\text{cm}^{-3}] = \frac{1.1 \times 10^{21}}{\lambda^2 [\mu m]}$$
-> 
+>
 > 证毕。
 
 ---
@@ -490,10 +490,10 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从自调节烧蚀模型出发，激光能量通过逆轫致辐射在临界面附近沉积。稳态条件下，能量通量守恒给出：
 > $$I = \frac{1}{2}\rho v^3 + \frac{5}{2}pv + \text{热传导项}$$
-> 
+>
 > 在强烧蚀极限下，压力做功主导，简化分析给出：
 > $$P = \rho c_s^2 \propto I^{2/3}$$
-> 
+>
 > 通过详细的自相似解或数值模拟标度，得到上述比例关系。证毕。
 
 ---
@@ -511,10 +511,10 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 假设黑腔处于辐射平衡，入射激光功率 $\eta I_L A_L$ 等于黑腔壁的辐射损失。根据斯特藩-玻尔兹曼定律：
 > $$\eta I_L A_L = \sigma T_{rad}^4 A_h$$
-> 
+>
 > 因此：
 > $$T_{rad} = \left(\frac{\eta I_L A_L}{\sigma A_h}\right)^{1/4}$$
-> 
+>
 > 证毕。
 
 ---
@@ -534,7 +534,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 点火条件要求热点达到特定的 $\rho R$ 和温度。快点火中，热点由外部能量注入形成，点火能量为：
 > $$E_{ig} = \frac{4\pi}{3}(\rho R)^3 \cdot \frac{3kT}{2m_i} \cdot \frac{1}{\rho^2}$$
-> 
+>
 > 由于点火发生在压缩完成后，$\rho R$ 是固定值，因此 $E_{ig} \propto \rho^{-2}$。这与中心点火的自加热要求形成对比，在中心点火中燃料的自我加热要求更严格。证毕。
 
 ---
@@ -552,7 +552,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从双流体模型出发，考虑束和背景等离子体的线性化方程。在忽略压强的冷等离子体近似下，电子运动方程为：
 > $$\frac{\partial \mathbf{v}_e}{\partial t} = -\frac{e}{m_e}\mathbf{E} - \frac{e}{m_e}\mathbf{v}_e \times \mathbf{B} - \nu_{ei}\mathbf{v}_e$$
-> 
+>
 > 麦克斯韦方程组给出场的演化。对于沿束方向的扰动，横电磁模的色散关系给出上述增长率。最大增长率发生在 $k \sim \omega_{pe}/c$，量级为 $\gamma_{max} \sim \omega_{pe}(n_b/n_p)^{1/3}$。证毕。
 
 ---
@@ -573,19 +573,19 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 聚变反应率正比于：
 > $$\langle\sigma v\rangle \propto \int_0^\infty \sigma(E) v(E) f(E) dE$$
-> 
+>
 > 其中 Gamow 因子给出隧穿概率：
 > $$\sigma(E) \propto \frac{1}{E}\exp\left(-\frac{\pi \alpha Z_1 Z_2 \hbar c}{\sqrt{2mE}}\right)$$
-> 
+>
 > 麦克斯韦分布为：
 > $$f(E) \propto \sqrt{E}\exp\left(-\frac{E}{T}\right)$$
-> 
+>
 > 被积函数在指数因子的极值处达到峰值：
 > $$\frac{d}{dE}\left(\frac{b}{\sqrt{E}} + \frac{E}{T}\right) = 0$$
-> 
+>
 > 其中 $b = \pi \alpha Z_1 Z_2 \hbar c/\sqrt{2m}$。解得：
 > $$E_0 = \left(\frac{bT}{2}\right)^{2/3} = \left(\frac{m}{2}\right)^{1/3}\left(\frac{\pi \alpha Z_1 Z_2 \hbar c}{\sqrt{2}}\right)^{2/3} T^{2/3}$$
-> 
+>
 > 证毕。
 
 ---
@@ -604,23 +604,23 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 > 考虑等离子体的能量平衡。热源包括：
 > - $\alpha$ 粒子加热：$P_\alpha = n^2 \langle\sigma v\rangle E_\alpha / 4$
 > - 辅助加热：$P_{aux}$
-> 
+>
 > 能量损失包括：
 > - 轫致辐射：$P_{rad} = C_B n^2 \sqrt{T}$
 > - 输运损失：$P_{loss} = 3nkT/\tau_E$
-> 
+>
 > 点火条件要求 $P_{aux} = 0$ 时仍能维持平衡：
 > $$P_\alpha \geq P_{rad} + P_{loss}$$
-> 
+>
 > 对于 D-T 反应在 $T \approx 10-20$ keV，辐射损失相对较小，主要平衡为：
 > $$\frac{n^2\langle\sigma v\rangle E_\alpha}{4} \approx \frac{3nkT}{\tau_E}$$
-> 
+>
 > 整理得到：
 > $$n\tau_E \geq \frac{12kT}{\langle\sigma v\rangle E_\alpha}$$
-> 
+>
 > 在 $T = 10$ keV，$\langle\sigma v\rangle \approx 10^{-22}$ m$^3$/s，代入数值得到：
 > $$n\tau_E \geq 1.5 \times 10^{20} \text{ m}^{-3}\cdot\text{s}$$
-> 
+>
 > 证毕。
 
 ---
@@ -639,16 +639,16 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从能量平衡方程出发：
 > $$P_{aux} + P_\alpha = P_{rad} + P_{loss}$$
-> 
+>
 > 利用 $P_f = 5P_\alpha$（D-T反应每次释放 17.6 MeV，其中 3.5 MeV 给 $\alpha$ 粒子），得到：
 > $$P_{aux} = P_{loss} + P_{rad} - \frac{P_f}{5}$$
-> 
+>
 > 因此：
 > $$Q = \frac{P_f}{P_{loss} + P_{rad} - P_f/5}$$
-> 
+>
 > 整理后得到：
 > $$Q = \frac{5P_\alpha}{P_{loss} + P_{rad} - P_\alpha}$$
-> 
+>
 > 证毕。
 
 ---
@@ -664,7 +664,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 > 主要的氚增殖反应为：
 > $$^6\text{Li} + n \rightarrow T + ^4\text{He} + 4.8 \text{ MeV}$$
 > $$^7\text{Li} + n \rightarrow T + ^4\text{He} + n - 2.5 \text{ MeV}$$
-> 
+>
 > 总氚增殖比的理论极限为：
 > $$TBR_{max} = 1 + \frac{\sigma(^7\text{Li})}{\sigma(^6\text{Li})} \approx 1.8$$
 
@@ -686,7 +686,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 >  scrape-off layer 中的平行热流密度为 $q_{\parallel} = \kappa_{\parallel}\nabla_{\parallel}T$。在稳态下，$\nabla \cdot \mathbf{q} = 0$ 给出指数衰减的温度剖面，衰减长度 $\lambda_q$ 由热传导系数和粒子输运决定。极向热流密度与平行热流的关系由磁场的几何决定：
 > $$q_{pol} = q_{\parallel} \sin\theta$$
-> 
+>
 > 其中 $\theta$ 是极向角。沿靶板积分得到总功率，除以有效面积得到峰值热负荷。证毕。
 
 ---
@@ -708,7 +708,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 > - 真空系统
 > - 燃料循环系统
 > - 氚处理系统
-> 
+>
 > 净输出功率为总发电减去循环功率。证毕。
 
 ---
@@ -729,7 +729,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从格点 QCD 的有限温度场论出发，配分函数为：
 > $$Z = \int \mathcal{D}A_\mu \mathcal{D}\bar{\psi}\mathcal{D}\psi \exp\left(-S_E[A,\psi]\right)$$
-> 
+>
 > 其中欧氏作用量在紧致化的时间方向具有周期性边界条件。Polyakov 圈表征了中心对称性的自发破缺——在高温相 $\langle L \rangle \neq 0$，中心对称性破缺；在低温相 $\langle L \rangle = 0$，中心对称性保持。格点计算证实相变发生在 $T_c \approx 155$ MeV。证毕。
 
 ---
@@ -781,7 +781,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 从质量、角动量和能量守恒方程出发，薄盘的能量耗散率为：
 > $$D(R) = \frac{3GM\dot{M}}{8\pi R^3}\left(1 - \sqrt{\frac{R_{in}}{R}}\right)$$
-> 
+>
 > 假设局域热平衡，辐射为黑体，$D(R) = \sigma T^4(R)$。每个半径处的辐射为黑体谱，积分后得到多色谱。谱的峰值由最内区温度决定，对 $\nu$ 的依赖关系反映了温度随半径的分布。证毕。
 
 ---
@@ -799,7 +799,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 考虑粒子在激波上下游之间的扩散。每次穿越激波，粒子获得平均能量增益：
 > $$\frac{\Delta E}{E} = \frac{4}{3}\frac{v_s}{c}$$
-> 
+>
 > 粒子逃逸概率与在激波区域的停留时间相关。通过计算循环次数的分布，得到稳态能谱的幂律指数。对于强激波，上下游密度比由 Rankine-Hugoniot 关系给出，$r = (\gamma+1)/(\gamma-1) = 4$。证毕。
 
 ---
@@ -820,7 +820,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 磁单极子穿过原子时，诱导电场加速电子。能量损失率为：
 > $$\frac{dE}{dx} = n_e \langle \Delta E \rangle \sigma$$
-> 
+>
 > 诱导电场 $E \sim gv/r^2$，其中 $r$ 是碰撞参数。积分后得到著名的 $dE/dx \propto v^{-2}$ 依赖关系。对于相对论性磁单极子，能量损失极大，导致快速热化。证毕。
 
 ---
@@ -835,7 +835,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 > 1. 重子数不守恒
 > 2. C 和 CP 破坏
 > 3. 偏离热平衡
-> 
+>
 > 在电弱相变中，如果是一级相变， bubble 壁处的非平衡过程可能产生观测到的重子不对称性。
 
 **证明：**
@@ -856,7 +856,7 @@ $$\sum_\alpha Z_\alpha n_\alpha = n_e$$
 **证明：**
 > 在对偶引力理论中，剪切粘度与黑洞膜的吸收截面相关。通过计算引力子穿越 $AdS_5$ 黑洞背景的传播，Kovtun、Son 和 Starinets 发现：
 > $$\eta = \frac{\sigma_{abs}(0)}{16\pi G_5}$$
-> 
+>
 > 利用黑洞热力学和全息重整化群，得到 $\eta/s = 1/(4\pi)$。这个值被认为是强耦合流体的普适下界（KSS 边界）。RHIC 实验测量的 QGP 剪切粘度接近这个边界，支持强耦合描述。证毕。
 
 ---

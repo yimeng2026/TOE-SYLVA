@@ -480,7 +480,7 @@ $$D^b(E) \cong D^\pi \mathcal{F}(E^\vee)$$
 3. **对应**: 建立映射
    - 点 $p \in E$ $\leftrightarrow$ 经 $p$ 的垂直线 $L_p \subset E^\vee$
    - 线丛 $\mathcal{O}_E(np)$ $\leftrightarrow$ $n$ 条平行线的并
-   
+  
 4. **验证**: 计算Hom空间，验证由**theta函数**给出的同构：
 
 $$\text{Hom}_{D^b(E)}(\mathcal{O}_E, \mathcal{O}_E(p)) \cong CF^*(L_0, L_p) = \mathbb{C}$$
@@ -564,12 +564,12 @@ $$Z_{\text{CY3}} = \sum_{\{\lambda_i\}} \prod_{v \in V} (-1)^{\gamma_v} C_{\lamb
 **定理 8.1.1 (Calabi-Yau紧致化的谱)**  
 弦理论在Calabi-Yau三fold $X$ 上的紧化给出：
 
-**IIB型弦**: 
+**IIB型弦**:
 - 超引力多重态: 1（引力子）
 - 矢量多重态: $h^{1,1}(X)$（规范场，来自 $H^{1,1}$）
 - 超多重态: $h^{2,1}(X) + 1$（来自 $H^{2,1}$ 和dilaton-axion）
 
-**IIA型弦**: 
+**IIA型弦**:
 - 矢量多重态: $h^{2,1}(X)$
 - 超多重态: $h^{1,1}(X) + 1$
 

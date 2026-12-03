@@ -76,10 +76,10 @@ $$E_2 < E_1 + \int d^3r \, [v_2(\mathbf{r}) - v_1(\mathbf{r})] n(\mathbf{r})$$
 **定义 2.1**（Hohenberg-Kohn 能量泛函）
 
 > $$E_{v}[n] = F_{\text{HK}}[n] + \int d^3r \, v_{\text{ext}}(\mathbf{r}) n(\mathbf{r})$$
-> 
+>
 > 其中 $F_{\text{HK}}[n]$ 是普适泛函：
 > $$F_{\text{HK}}[n] = T[n] + E_{\text{ee}}[n]$$
-> 
+>
 > $T[n]$ 为动能泛函，$E_{\text{ee}}[n]$ 为电子-电子相互作用泛函。
 
 ### 2.2 定理（变分原理）
@@ -88,7 +88,7 @@ $$E_2 < E_1 + \int d^3r \, [v_2(\mathbf{r}) - v_1(\mathbf{r})] n(\mathbf{r})$$
 
 > 对于给定的外势场 $v_{\text{ext}}(\mathbf{r})$，能量泛函 $E_{v}[n]$ 在正确的基态密度 $n_0(\mathbf{r})$ 处取最小值，且该最小值等于基态能量：
 > $$E_0 = \min_{n \in \mathcal{N}} E_{v}[n] = E_{v}[n_0]$$
-> 
+>
 > 其中 $\mathcal{N} = \{n : \int d^3r \, n(\mathbf{r}) = N, n(\mathbf{r}) \geq 0\}$。
 
 **证明：**
@@ -114,13 +114,13 @@ $$E_{v}[n] = F_{\text{HK}}[n] + \int d^3r \, v_{\text{ext}}(\mathbf{r}) n(\mathb
 **定义 2.2**（Kohn-Sham 辅助系统）
 
 > 引入一个虚构的无相互作用电子系统，其外势场 $v_{\text{eff}}(\mathbf{r})$ 选择使得该系统的密度 $n_s(\mathbf{r})$ 等于真实相互作用系统的密度 $n(\mathbf{r})$。
-> 
+>
 > Kohn-Sham 方程组：
 > $$\left[-\frac{\hbar^2}{2m_e}\nabla^2 + v_{\text{eff}}(\mathbf{r})\right]\phi_i(\mathbf{r}) = \varepsilon_i \phi_i(\mathbf{r})$$
-> 
+>
 > 其中：
 > $$n(\mathbf{r}) = \sum_{i=1}^{N} f_i |\phi_i(\mathbf{r})|^2$$
-> 
+>
 > $f_i$ 为占据数（对于基态，$f_i = \theta(\varepsilon_F - \varepsilon_i)$）。
 
 ### 2.4 定理（Kohn-Sham 自洽性）
@@ -129,10 +129,10 @@ $$E_{v}[n] = F_{\text{HK}}[n] + \int d^3r \, v_{\text{ext}}(\mathbf{r}) n(\mathb
 
 > 有效势场：
 > $$v_{\text{eff}}(\mathbf{r}) = v_{\text{ext}}(\mathbf{r}) + \int d^3r' \frac{n(\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|} + v_{\text{xc}}(\mathbf{r})$$
-> 
+>
 > 其中交换关联势：
 > $$v_{\text{xc}}(\mathbf{r}) = \frac{\delta E_{\text{xc}}[n]}{\delta n(\mathbf{r})}$$
-> 
+>
 > 使得 Kohn-Sham 密度等于真实系统的基态密度。
 
 **证明：**
@@ -156,10 +156,10 @@ $$\frac{\delta T_s[n]}{\delta n(\mathbf{r})} = -\frac{\hbar^2}{2m_e}\frac{\nabla
 
 > Kohn-Sham 单粒子轨道 $\{\phi_i(\mathbf{r})\}$ 满足正交归一条件：
 > $$\int d^3r \, \phi_i^*(\mathbf{r}) \phi_j(\mathbf{r}) = \delta_{ij}$$
-> 
+>
 > 密度由占据轨道构造：
 > $$n(\mathbf{r}) = \sum_{i=1}^{N_{\text{occ}}} |\phi_i(\mathbf{r})|^2$$
-> 
+>
 > 对于自旋极化系统：
 > $$n(\mathbf{r}) = n_{\uparrow}(\mathbf{r}) + n_{\downarrow}(\mathbf{r})$$
 
@@ -169,7 +169,7 @@ $$\frac{\delta T_s[n]}{\delta n(\mathbf{r})} = -\frac{\hbar^2}{2m_e}\frac{\nabla
 
 > 在精确的密度泛函理论中，最高占据 Kohn-Sham 轨道的本征值等于系统的电离能（带相反符号）：
 > $$\varepsilon_{\text{HOMO}} = -I$$
-> 
+>
 > 其中 $I$ 是第一电离能。
 
 **证明：**
@@ -198,10 +198,10 @@ $$I = \varepsilon_{\text{HOMO}}(f=1) - 0 = -\varepsilon_{\text{HOMO}}$$
 
 > 交换关联能 $E_{\text{xc}}[n]$ 定义为：
 > $$E_{\text{xc}}[n] = (T[n] - T_s[n]) + (E_{\text{ee}}[n] - E_{\text{Hartree}}[n])$$
-> 
+>
 > 其中 Hartree 能为：
 > $$E_{\text{Hartree}}[n] = \frac{1}{2}\int d^3r \int d^3r' \frac{n(\mathbf{r})n(\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|}$$
-> 
+>
 > 交换关联能可进一步分解为：
 > $$E_{\text{xc}}[n] = E_x[n] + E_c[n]$$
 
@@ -211,12 +211,12 @@ $$I = \varepsilon_{\text{HOMO}}(f=1) - 0 = -\varepsilon_{\text{HOMO}}$$
 
 > 局部密度近似假设交换关联能密度仅依赖于局域密度：
 > $$E_{\text{xc}}^{\text{LDA}}[n] = \int d^3r \, n(\mathbf{r}) \varepsilon_{\text{xc}}^{\text{unif}}(n(\mathbf{r}))$$
-> 
+>
 > 其中 $\varepsilon_{\text{xc}}^{\text{unif}}(n)$ 是均匀电子气的交换关联能密度。
-> 
+>
 > 交换部分（Dirac，1930）：
 > $$\varepsilon_x^{\text{unif}}(n) = -\frac{3}{4}\left(\frac{3}{\pi}\right)^{1/3} n^{1/3}$$
-> 
+>
 > 关联部分由量子蒙特卡洛计算拟合（Perdew-Wang, 1992）。
 
 ### 3.3 定理（LDA 的精确条件）
@@ -225,7 +225,7 @@ $$I = \varepsilon_{\text{HOMO}}(f=1) - 0 = -\varepsilon_{\text{HOMO}}$$
 
 > LDA 交换能精确满足均匀缩放关系：
 > $$E_x^{\text{LDA}}[n_\lambda] = \lambda E_x^{\text{LDA}}[n]$$
-> 
+>
 > 其中 $n_\lambda(\mathbf{r}) = \lambda^3 n(\lambda\mathbf{r})$。
 
 **证明：**
@@ -249,13 +249,13 @@ $$= \lambda^4 \cdot \lambda^{-3} \int d^3r' \, n(\mathbf{r}') \varepsilon_x^{\te
 
 > 广义梯度近似在 LDA 基础上引入密度梯度：
 > $$E_{\text{xc}}^{\text{GGA}}[n] = \int d^3r \, n(\mathbf{r}) \varepsilon_{\text{xc}}^{\text{GGA}}(n(\mathbf{r}), |\nabla n(\mathbf{r})|)$$
-> 
+>
 > 通常写为：
 > $$E_{\text{xc}}^{\text{GGA}}[n] = \int d^3r \, n(\mathbf{r}) \varepsilon_x^{\text{unif}}(n) F_{\text{xc}}(s)$$
-> 
+>
 > 其中无量纲梯度：
 > $$s = \frac{|\nabla n|}{2(3\pi^2 n)^{1/3} n} = \frac{|\nabla n|}{2k_F n}$$
-> 
+>
 > $F_{\text{xc}}(s)$ 为增强因子，满足 $F_{\text{xc}}(0) = 1$（LDA 极限）。
 
 ### 3.5 定理（GGA 的渐近行为）
@@ -264,7 +264,7 @@ $$= \lambda^4 \cdot \lambda^{-3} \int d^3r' \, n(\mathbf{r}') \varepsilon_x^{\te
 
 > 正确的交换泛函在密度梯度大的区域应满足：
 > $$F_x(s) \xrightarrow{s \to \infty} \frac{\mu}{s^{\alpha}}$$
-> 
+>
 > 其中对于交换能，$\alpha = 1$，$\mu \approx 0.21951$（由 Lieb-Oxford 不等式约束）。
 
 **证明：**
@@ -291,10 +291,10 @@ $$F_x(s) \propto \frac{1}{s} \text{ 当 } s \to \infty$$
 
 > 杂化泛函将精确交换（Hartree-Fock 交换）与 DFT 交换关联混合：
 > $$E_{\text{xc}}^{\text{hybrid}} = a E_x^{\text{exact}} + (1-a) E_x^{\text{DFT}} + E_c^{\text{DFT}}$$
-> 
+>
 > 最广泛使用的 B3LYP 泛函：
 > $$E_{\text{xc}}^{\text{B3LYP}} = E_{\text{xc}}^{\text{LDA}} + a_0(E_x - E_x^{\text{LDA}}) + a_x\Delta E_x^{\text{B88}} + a_c\Delta E_c^{\text{LYP}}$$
-> 
+>
 > 其中 $a_0 = 0.20$，$a_x = 0.72$，$a_c = 0.81$。
 
 ### 3.7 定理（杂化泛函的绝热连接）
@@ -303,7 +303,7 @@ $$F_x(s) \propto \frac{1}{s} \text{ 当 } s \to \infty$$
 
 > 精确的交换关联能可通过绝热连接表示：
 > $$E_{\text{xc}} = \int_0^1 d\lambda \, \langle\Psi_\lambda|\hat{V}_{\text{ee}}|\Psi_\lambda\rangle - E_{\text{Hartree}}$$
-> 
+>
 > 其中 $\Psi_\lambda$ 是耦合常数为 $\lambda$ 的系统的波函数，哈密顿量为：
 > $$\hat{H}_\lambda = \hat{T} + \lambda\hat{V}_{\text{ee}} + \hat{V}_\lambda^{\text{ext}}$$
 
@@ -329,9 +329,9 @@ $$E_{\text{xc}} = \int_0^1 d\lambda \, \frac{\partial E_\lambda}{\partial \lambd
 
 > DFT+U 方法在标准 DFT 能量上添加 Hubbard 型局域相互作用修正：
 > $$E^{\text{DFT+U}} = E^{\text{DFT}} + \sum_{I}\frac{U_I}{2}\sum_{\sigma}\left[\sum_{m} n_{m\sigma}^I(1 - n_{m\sigma}^I) - \sum_{m \neq m'} n_{m\sigma}^I n_{m'\sigma}^I\right]$$
-> 
+>
 > 其中 $n_{m\sigma}^I$ 是原子 $I$ 上轨道 $m$、自旋 $\sigma$ 的占据数。
-> 
+>
 > 简化的旋转不变形式（Dudarev, 1998）：
 > $$E^{\text{DFT+U}} = E^{\text{DFT}} + \sum_{I}\frac{U_I - J_I}{2}\sum_{\sigma}\sum_{m} \left(n_{m\sigma}^I - n_{m\sigma}^{I,2}\right)$$
 
@@ -341,7 +341,7 @@ $$E_{\text{xc}} = \int_0^1 d\lambda \, \frac{\partial E_\lambda}{\partial \lambd
 
 > DFT+U 方法对占据数矩阵 $n_{mm'}^{I\sigma}$ 的有效势为：
 > $$V_{mm'}^{I\sigma} = \frac{\partial E^{\text{DFT+U}}}{\partial n_{mm'}^{I\sigma}} = V_{mm'}^{\text{DFT}} + \sum_{m''} \left(\delta_{mm''} - n_{mm''}^{I\sigma}\right) V_{m''m'}^{\text{Hub}}$$
-> 
+>
 > 其中 $V^{\text{Hub}}$ 是 Hubbard 相互作用矩阵。
 
 **证明：**
@@ -367,12 +367,12 @@ $$V_{\text{eff}} = \frac{\delta E^{\text{DFT+U}}}{\delta \psi^*} = \frac{\delta 
 
 > 在周期势场 $V(\mathbf{r} + \mathbf{R}) = V(\mathbf{r})$ 中，单电子薛定谔方程的解满足 Bloch 定理：
 > $$\psi_{n\mathbf{k}}(\mathbf{r}) = e^{i\mathbf{k}\cdot\mathbf{r}} u_{n\mathbf{k}}(\mathbf{r})$$
-> 
+>
 > 其中 $u_{n\mathbf{k}}(\mathbf{r} + \mathbf{R}) = u_{n\mathbf{k}}(\mathbf{r})$ 具有晶格周期性。
-> 
+>
 > 倒空间中的周期性：
 > $$\psi_{n,\mathbf{k}+\mathbf{G}}(\mathbf{r}) = \psi_{n\mathbf{k}}(\mathbf{r})$$
-> 
+>
 > 其中 $\mathbf{G}$ 为倒格矢。
 
 ### 4.2 定理（能带结构的完备性）
@@ -381,7 +381,7 @@ $$V_{\text{eff}} = \frac{\delta E^{\text{DFT+U}}}{\delta \psi^*} = \frac{\delta 
 
 > 周期体系的本征态可标记为带指标 $n$ 和晶体动量 $\mathbf{k}$：
 > $$\hat{H}\psi_{n\mathbf{k}} = E_{n\mathbf{k}}\psi_{n\mathbf{k}}$$
-> 
+>
 > 能带 $E_{n\mathbf{k}}$ 是 $\mathbf{k}$ 的连续周期函数，具有第一布里渊区的周期性：
 > $$E_{n,\mathbf{k}+\mathbf{G}} = E_{n\mathbf{k}}$$
 
@@ -411,12 +411,12 @@ $$\psi_{\mathbf{k}}(\mathbf{r} + \mathbf{R}) = e^{i\mathbf{k}\cdot\mathbf{R}}\ps
 
 > **直接带隙** $E_g^{\text{dir}}$：
 > $$E_g^{\text{dir}} = E_c^{\min}(\mathbf{k}_0) - E_v^{\max}(\mathbf{k}_0)$$
-> 
+>
 > 其中导带底和价带顶在同一 $\mathbf{k}$ 点 $\mathbf{k}_0$。
-> 
+>
 > **间接带隙** $E_g^{\text{ind}}$：
 > $$E_g^{\text{ind}} = E_c^{\min}(\mathbf{k}_c) - E_v^{\max}(\mathbf{k}_v)$$
-> 
+>
 > 其中 $\mathbf{k}_c \neq \mathbf{k}_v$，需要声子参与动量守恒。
 
 ### 4.4 定理（带隙的光学选择定则）
@@ -425,10 +425,10 @@ $$\psi_{\mathbf{k}}(\mathbf{r} + \mathbf{R}) = e^{i\mathbf{k}\cdot\mathbf{R}}\ps
 
 > 光学跃迁速率由费米黄金定则给出：
 > $$W_{i \to f} = \frac{2\pi}{\hbar}|\langle f|\hat{H}'|i\rangle|^2 \delta(E_f - E_i - \hbar\omega)$$
-> 
+>
 > **直接跃迁**（电偶极近似）：
 > $$\langle c\mathbf{k}|\hat{H}'|v\mathbf{k}\rangle \propto \langle u_{c\mathbf{k}}|\hat{\mathbf{p}}|u_{v\mathbf{k}}\rangle$$
-> 
+>
 > **间接跃迁**（二阶过程）：
 > $$W_{\text{indirect}} \propto |M_{\text{electron-phonon}}|^2 \cdot |M_{\text{optical}}|^2 \cdot \delta(E_g^{\text{ind}} - \hbar\omega \mp \hbar\Omega_{\text{phonon}})$$
 
@@ -456,7 +456,7 @@ $$W_{\text{indirect}} = \frac{2\pi}{\hbar}\sum_{\mathbf{q}}\left|\sum_{m}\frac{\
 
 > 能带极值点附近，定义有效质量张量：
 > $$\left(\frac{1}{m^*}\right)_{\alpha\beta} = \frac{1}{\hbar^2}\frac{\partial^2 E_{n\mathbf{k}}}{\partial k_\alpha \partial k_\beta}$$
-> 
+>
 > 在各向同性情况下简化为标量：
 > $$m^* = \hbar^2 \left(\frac{\partial^2 E}{\partial k^2}\right)^{-1}$$
 
@@ -489,10 +489,10 @@ $$E_n^{(2)} = \frac{\hbar^2}{m_e^2}\sum_{n' \neq n}\frac{|\langle n\mathbf{k}_0|
 
 > 单位能量间隔内的电子态数目：
 > $$D(E) = \sum_{n\mathbf{k}} \delta(E - E_{n\mathbf{k}}) = \frac{\Omega}{(2\pi)^3}\sum_n \int_{\text{BZ}} d^3k \, \delta(E - E_{n\mathbf{k}})$$
-> 
+>
 > 投影态密度（PDOS）：
 > $$D_i(E) = \sum_{n\mathbf{k}} |\langle i|n\mathbf{k}\rangle|^2 \delta(E - E_{n\mathbf{k}})$$
-> 
+>
 > 其中 $|i\rangle$ 是局域基函数。
 
 ### 4.8 定理（Van Hove 奇点）
@@ -500,15 +500,15 @@ $$E_n^{(2)} = \frac{\hbar^2}{m_e^2}\sum_{n' \neq n}\frac{|\langle n\mathbf{k}_0|
 **定理 4.4**（态密度的临界行为）
 
 > 在能带的极值点或鞍点（Van Hove 奇点）处，态密度呈现奇异性：
-> 
+>
 > **三维情况：**
 > - 极小值：$D(E) \propto \sqrt{E - E_c}$
 > - 极大值：$D(E) \propto \sqrt{E_v - E}$
 > - 鞍点：$D(E) \propto $ 常数（对数发散修正）
-> 
+>
 > **二维情况：**
 > - 极值点：阶梯式奇异性
-> 
+>
 > **一维情况：**
 > - 极值点：$\frac{1}{\sqrt{|E - E_0|}}$ 发散
 
@@ -541,10 +541,10 @@ $$D(E) \propto \frac{1}{|dE/dk|} \propto \frac{1}{\sqrt{|E - E_0|}}$$
 
 > 对于参数空间中的量子态 $|\psi(\mathbf{R})\rangle$，定义 Berry 联络：
 > $$\mathcal{A}_\mu(\mathbf{R}) = i\langle\psi(\mathbf{R})|\partial_\mu|\psi(\mathbf{R})\rangle$$
-> 
+>
 > 在晶体动量空间中（Berry 相位）：
 > $$\mathcal{A}_{n\mu}(\mathbf{k}) = i\langle u_{n\mathbf{k}}|\partial_{k_\mu}|u_{n\mathbf{k}}\rangle$$
-> 
+>
 > Berry 曲率：
 > $$\mathcal{F}_{n,\mu\nu}(\mathbf{k}) = \partial_{k_\mu}\mathcal{A}_{n\nu} - \partial_{k_\nu}\mathcal{A}_{n\mu}$$
 
@@ -554,7 +554,7 @@ $$D(E) \propto \frac{1}{|dE/dk|} \propto \frac{1}{\sqrt{|E - E_0|}}$$
 
 > Berry 曲率可用带间矩阵元表示：
 > $$\mathcal{F}_{n,\mu\nu}(\mathbf{k}) = i\sum_{m \neq n}\frac{\langle u_{n\mathbf{k}}|\partial_{k_\mu}\hat{H}|u_{m\mathbf{k}}\rangle\langle u_{m\mathbf{k}}|\partial_{k_\nu}\hat{H}|u_{n\mathbf{k}}\rangle - (\mu \leftrightarrow \nu)}{(E_{n\mathbf{k}} - E_{m\mathbf{k}})^2}$$
-> 
+>
 > Berry 曲率是规范不变的物理量。
 
 **证明：**
@@ -579,10 +579,10 @@ $$\partial_{k_\mu}|u_{n\mathbf{k}}\rangle = \sum_{m \neq n}\frac{|u_{m\mathbf{k}
 
 > 对于二维体系，第一 Chern数定义为：
 > $$C_n = \frac{1}{2\pi}\int_{\text{BZ}} d^2k \, \mathcal{F}_{n,xy}(\mathbf{k})$$
-> 
+>
 > 等价地，用 Berry 相位表示：
 > $$C_n = \frac{1}{2\pi i}\oint_{\partial\text{BZ}} d\mathbf{k}\cdot\langle u_{n\mathbf{k}}|\nabla_{\mathbf{k}}|u_{n\mathbf{k}}\rangle$$
-> 
+>
 > Chern 数必为整数：$C_n \in \mathbb{Z}$。
 
 ### 5.4 定理（TKNN 公式）
@@ -591,7 +591,7 @@ $$\partial_{k_\mu}|u_{n\mathbf{k}}\rangle = \sum_{m \neq n}\frac{|u_{m\mathbf{k}
 
 > 二维周期势中电子的霍尔电导由 Chern 数给出：
 > $$\sigma_{xy} = \frac{e^2}{h}\sum_n C_n$$
-> 
+>
 > 其中求和是对所有占据带进行。
 
 **证明：**
@@ -616,13 +616,13 @@ $$c_1 = \frac{1}{2\pi}\int_{T^2} \mathcal{F} \in \mathbb{Z}$$
 **定义 5.3**（$\mathbb{Z}_2$ 拓扑不变量）
 
 > 对于具有时间反演对称性的二维和三维体系，定义 $\mathbb{Z}_2$ 拓扑不变量。
-> 
+>
 > **二维：**
 > $$\nu = \frac{1}{2\pi}\left(\oint_{\partial\text{BZ}/2} \mathcal{A} - \int_{\text{BZ}/2} \mathcal{F}\right) \mod 2$$
-> 
+>
 > **三维（四个弱指标和一个强指标）：**
 > $$(\nu_0; \nu_1, \nu_2, \nu_3)$$
-> 
+>
 > 其中 $\nu_0$ 为强拓扑指标，$\nu_i$ 为弱拓扑指标。
 
 ### 5.6 定理（拓扑绝缘体的表面态）
@@ -630,10 +630,10 @@ $$c_1 = \frac{1}{2\pi}\int_{T^2} \mathcal{F} \in \mathbb{Z}$$
 **定理 5.3**（体-边对应原理）
 
 > 对于 $\mathbb{Z}_2$ 非平庸的三维拓扑绝缘体（$\nu_0 = 1$），表面存在奇数个 Dirac 锥。
-> 
+>
 > 表面态色散关系：
 > $$E_{\text{surface}}(\mathbf{k}_{||}) = \pm \hbar v_F |\mathbf{k}_{||}|$$
-> 
+>
 > 其中 $\mathbf{k}_{||}$ 为表面动量，$v_F$ 为 Fermi 速度。
 
 **证明：**
@@ -658,10 +658,10 @@ $$\hat{H}_{\text{surface}} = \hbar v_F(\mathbf{k}_{||} \times \boldsymbol{\sigma
 
 > Weyl 费米子由 Weyl 哈密顿量描述：
 > $$\hat{H}_W = \hbar v_F \mathbf{k}\cdot\boldsymbol{\sigma} = \hbar v_F \begin{pmatrix} k_z & k_x - ik_y \\ k_x + ik_y & -k_z \end{pmatrix}$$
-> 
+>
 > 本征值：
 > $$E_{\pm}(\mathbf{k}) = \pm \hbar v_F |\mathbf{k}|$$
-> 
+>
 > Weyl 点：能带简并点，具有手征性 $\chi = \pm 1$。
 
 ### 5.8 定理（Weyl 点的拓扑保护）
@@ -670,10 +670,10 @@ $$\hat{H}_{\text{surface}} = \hbar v_F(\mathbf{k}_{||} \times \boldsymbol{\sigma
 
 > Weyl 半金属中，Weyl 点的产生和湮灭遵循手征守恒：
 > $$\sum_i \chi_i = 0 \quad \text{(bulk)}$$
-> 
+>
 > 在表面上，连接不同手征 Weyl 点的投影形成 Fermi 弧：
 > $$\mathbf{k}_{\text{arc}} \text{ 连接 } \mathbf{k}_{W,\chi=+1} \text{ 和 } \mathbf{k}_{W,\chi=-1}$$
-> 
+>
 > Fermi 弧的数量等于两个 Weyl 点手征之差的绝对值。
 
 **证明：**
@@ -697,12 +697,12 @@ $$\sum_i \chi_i = 0$$
 **定义 5.5**（量子反常霍尔效应）
 
 > Chern 绝缘体是破坏时间反演对称性的二维拓扑体系，其陈数 $C \neq 0$。
-> 
+>
 > 量子反常霍尔电导：
 > $$\sigma_{xy} = C \frac{e^2}{h}$$
-> 
+>
 > 在零磁场下实现整数量子霍尔效应。
-> 
+>
 > Haldane 模型（1988）：
 > $$\hat{H} = -t\sum_{\langle ij\rangle} c_i^\dagger c_j - t_2\sum_{\langle\langle ij\rangle\rangle} e^{i\phi_{ij}}c_i^\dagger c_j + M\sum_i (-1)^i c_i^\dagger c_i$$
 
@@ -712,7 +712,7 @@ $$\sum_i \chi_i = 0$$
 
 > Haldane 模型的陈数为：
 > $$C = \begin{cases} +1 & M/t_2 < -3\sqrt{3}\sin\phi \\ 0 & -3\sqrt{3}\sin\phi < M/t_2 < +3\sqrt{3}\sin\phi \\ -1 & M/t_2 > +3\sqrt{3}\sin\phi \end{cases}$$
-> 
+>
 > 其中 $\phi$ 为次近邻跃迁的复相位，$M$ 为交错势。
 
 **证明：**
@@ -747,9 +747,9 @@ $$d_z = M + 2t_2\sin\phi[\sin(k_x\sqrt{3}) - \sin(k_y) - \sin(k_x\sqrt{3} + k_y)
 
 > 定义无量纲的相互作用强度参数：
 > $$r_s = \left(\frac{3}{4\pi n}\right)^{1/3}\frac{1}{a_B}$$
-> 
+>
 > 其中 $a_B = \frac{\hbar^2}{m_e e^2}$ 为玻尔半径。
-> 
+>
 > **弱关联**（$r_s \ll 1$）：电子气行为，LDA/GGA 适用。
 > **强关联**（$r_s \gg 1$）：Wigner 晶格，需要超越单粒子图像的方法。
 
@@ -758,14 +758,14 @@ $$d_z = M + 2t_2\sin\phi[\sin(k_x\sqrt{3}) - \sin(k_y) - \sin(k_x\sqrt{3} + k_y)
 **定理 6.1**（从微观到宏观的涌现结构）
 
 > 强关联电子体系呈现层级涌现行为：
-> 
+>
 > **层级 1**（微观）：
 > $$\hat{H} = \sum_i \frac{\hat{\mathbf{p}}_i^2}{2m_e} + \frac{1}{2}\sum_{i \neq j}\frac{e^2}{|\mathbf{r}_i - \mathbf{r}_j|} + \sum_{i,I} V_{\text{ion}}(\mathbf{r}_i - \mathbf{R}_I)$$
-> 
+>
 > **层级 2**（准粒子）：
 > 在费米液体理论中，低能激发为 Landau 准粒子：
 > $$E_{\mathbf{k}}^{\text{QP}} = \frac{\hbar^2 k^2}{2m^*} + \Sigma(\mathbf{k}, E_{\mathbf{k}}^{\text{QP}})$$
-> 
+>
 > **层级 3**（集体激发）：
 > 等离激元、声子、自旋波等集体模式涌现：
 > $$\omega_{\text{plasmon}} = \sqrt{\frac{4\pi n e^2}{m^*}}$$
@@ -790,13 +790,13 @@ $$\varepsilon(\mathbf{q}, \omega) = 1 - v_q \Pi^0(\mathbf{q}, \omega) = 0$$
 **定义 6.2**（格点规范理论类比）
 
 > 强关联电子体系可以用格点规范理论描述：
-> 
+>
 > **Hubbard 模型与量子电动力学的对应：**
 > $$\hat{H}_{\text{Hubbard}} = -t\sum_{\langle ij\rangle,\sigma}(c_{i\sigma}^\dagger c_{j\sigma} + h.c.) + U\sum_i n_{i\uparrow}n_{i\downarrow}$$
-> 
+>
 > 在大 $U$ 极限下，映射为 $t-J$ 模型：
 > $$\hat{H}_{t-J} = -t\sum_{\langle ij\rangle,\sigma}(\tilde{c}_{i\sigma}^\dagger \tilde{c}_{j\sigma} + h.c.) + J\sum_{\langle ij\rangle}\left(\mathbf{S}_i\cdot\mathbf{S}_j - \frac{1}{4}n_in_j\right)$$
-> 
+>
 > 其中 $J = 4t^2/U$。
 
 ### 6.4 定理（AdS/CFT 与强关联）
@@ -804,10 +804,10 @@ $$\varepsilon(\mathbf{q}, \omega) = 1 - v_q \Pi^0(\mathbf{q}, \omega) = 0$$
 **定理 6.2**（全息对偶与量子材料）
 
 > 某些强关联电子体系具有全息对偶描述：
-> 
+>
 > **Sachdev-Ye-Kitaev (SYK) 模型：**
 > $$\hat{H}_{\text{SYK}} = \sum_{i<j<k<l} J_{ijkl} c_i^\dagger c_j^\dagger c_k c_l$$
-> 
+>
 > 在强耦合极限下，呈现：
 > - 近似共形对称性
 > - 涌现的 $AdS_2$ 时空
@@ -833,12 +833,12 @@ $$G(\omega) \sim |\omega|^{-\Delta}$$
 
 > 对于拓扑序体系，纠缠熵具有普适的长程贡献：
 > $$S_A = \alpha L_A - \gamma + O(L_A^{-1})$$
-> 
+>
 > 其中 $L_A$ 是区域 $A$ 的边界长度，$\gamma$ 为拓扑纠缠熵。
-> 
+>
 > 对于 $\mathbb{Z}_2$ 拓扑序：
 > $$\gamma = \ln\mathcal{D} = \ln\sqrt{\sum_i d_i^2}$$
-> 
+>
 > 其中 $d_i$ 为任意子的量子维数。
 
 ### 6.6 定理（拓扑材料的 TOE 地位）
@@ -846,14 +846,14 @@ $$G(\omega) \sim |\omega|^{-\Delta}$$
 **定理 6.3**（拓扑不变量的普适性）
 
 > 拓扑材料的分类由基本对称性和空间维度决定：
-> 
+>
 | 对称性 | 维度 | 拓扑分类 |
 |--------|------|----------|
 | 无对称性 | $d$ | $K^{-d}(pt)$ |
 | 时间反演 $\mathcal{T}^2 = -1$ | $d$ | $KR^{-d-2}(pt)$ |
 | 粒子-空穴 $\mathcal{C}^2 = +1$ | $d$ | $KR^{2-d}(pt)$ |
 | 手征对称性 | $d$ | $K^{-d}(pt) \oplus K^{-d}(pt)$ |
-> 
+>
 > 其中 $K$ 和 $KR$ 为 K-理论群。
 
 **证明：**
@@ -874,11 +874,11 @@ $$K^{-n-8}(pt) \cong K^{-n}(pt)$$
 **定义 6.4**（电子结构问题的计算复杂性类）
 
 > 电子基态能量的计算复杂性：
-> 
+>
 > **一般电子体系：** QMA-完全（量子 Merlin-Arthur 完全）
-> 
+>
 > **一维 gapped 局域哈密顿量：** 在 P 中（可高效计算）
-> 
+>
 > **二维及以上：** 一般而言是 QMA-完全的
 
 ### 6.8 定理（DFT 与量子多体问题的联系）
@@ -886,14 +886,14 @@ $$K^{-n-8}(pt) \cong K^{-n}(pt)$$
 **定理 6.4**（交换关联泛函的严格边界）
 
 > 交换关联能受以下严格约束：
-> 
+>
 > **Lieb-Oxford 下界：**
 > $$E_{\text{xc}}[n] \geq -1.679 \int d^3r \, n(\mathbf{r})^{4/3}$$
-> 
+>
 > **相互作用标度：**
 > 对于耦合常数 $\lambda$ 的标度：
 > $$\frac{\partial^2 E_{\text{xc},\lambda}}{\partial \lambda^2} \leq 0$$
-> 
+>
 > 即交换关联能是 $\lambda$ 的凹函数。
 
 **证明：**

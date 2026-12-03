@@ -139,7 +139,7 @@ $$\alpha_s(Q^2) = \frac{4\pi}{\beta_0 \ln(Q^2/\Lambda_{\text{QCD}}^2)} \left[1 -
 **推导**：
 
 1. 将能量尺度映射为网络的粗粒化层级：$Q = \Lambda_{\text{cutoff}} / \lambda^{N_{\text{cg}}}$
-   
+  
 2. 粗粒化层级 $N_{\text{cg}}$ 对应于重整化群方程的解：
    $$\frac{1}{\alpha_s(Q^2)} = \frac{1}{\alpha_s(\mu^2)} + \frac{\beta_0}{4\pi} \ln\left(\frac{Q^2}{\mu^2}\right)$$
 

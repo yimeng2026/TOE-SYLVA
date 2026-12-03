@@ -1,5 +1,4 @@
 # 精细结构常数α的精密实验验证方案
-
 ## Experimental Verification of the Fine-Structure Constant α Emergence
 
 **文档版本**: v1.0  
@@ -714,7 +713,7 @@ NIRSpec (近红外光谱仪):
   波长范围: 0.6 - 5.3 μm
   分辨率: R = 100, 1000, 2700
   灵敏度: AB = 29.5 @ R=100, 10σ, 10^4 s
-  slit 宽度: 0.2" - 1.6"
+   slit 宽度: 0.2" - 1.6"
   积分场单元 (IFU): 3" × 3"
 
 NIRCam (近红外相机):
@@ -774,7 +773,7 @@ def process_jwst_spectra(raw_data):
     # 2. 波长校准
     wavelength_solution = wavelength_calibration(corrected)
     
-    # 3. telluric 修正
+    # 3.  telluric 修正
     telluric_free = remove_telluric(wavelength_solution)
     
     # 4. 通量校准

@@ -1817,7 +1817,7 @@ $$
 D_x f \cdot f = f_x f - f f_x = 0
 $$
 
-(c) 
+(c)
 
 $$
 D_x^2 f \cdot f = (\partial_x - \partial_{x'})^2 f(x)f(x')|_{x'=x} = (f_{xx}f - 2f_x f_x + f f_{xx}) = 2(f_{xx}f - f_x^2)

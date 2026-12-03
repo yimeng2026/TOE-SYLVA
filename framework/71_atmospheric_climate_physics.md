@@ -737,7 +737,7 @@ Lorenz系统源于大气对流问题的截断谱展开。考虑Boussinesq流体�
 
 2. **线性稳定性**：在原点，Jacobian矩阵特征值满足
    $$\lambda^3 + (\sigma + 1 + \beta)\lambda^2 + (\sigma + \beta + \sigma\beta + \sigma\rho)\lambda + 2\sigma\beta(1-\rho) = 0$$
-   
+  
    当 $\rho > 1$ 时，存在一个正实特征值，原点不稳定。
 
 3. **奇异吸引子**：数值模拟显示，对于经典参数，轨迹在两个不稳定平衡点之间不规则跳跃，形成蝴蝶形吸引子。

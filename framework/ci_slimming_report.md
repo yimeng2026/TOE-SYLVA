@@ -513,7 +513,7 @@ lean_lib «SylvaFormalization» where
 **关键注释（第 13–28 行）**：
 
 > 原 lakefile.lean 被膨胀为 103,832 行的 monolithic 配置（备份：`lakefile.lean.bak_monolithic`），roots 数组枚举了 ~30 万个模块名，导致 `lake` 求值 `whnf` 超时。
-> 
+>
 > 本文件由脚本扫描包目录重建（2026-08-06），裁剪原则：
 > * 保留：顶层命名模块 + 真实子目录模块（按字母序排列）
 > * 排除：`.lake/`、`archive/`、`mathlib4_extracted/`、机器批量生成文件 `SYLVA_Proven*` 系列

@@ -61,7 +61,7 @@ $$\vec{n} = (\sin\theta\cos\phi, \sin\theta\sin\phi, \cos\theta) \in S^2$$
 
 单量子比特纯态空间与二维球面 $S^2$ 存在一一对应关系，其中对径点对应正交态。
 
-*证明*: 
+*证明*:
 由参数化 (1.2) 可知，映射 $(\theta, \phi) \mapsto |\psi\rangle$ 是满射。考虑等价关系 $|\psi\rangle \sim e^{i\gamma}|\psi\rangle$（全局相位不可观测），则投影空间 $\mathbb{C}P^1 \cong S^2$。正交条件 $\langle\psi|\psi^\perp\rangle = 0$ 对应 $\vec{n} \cdot \vec{n}^\perp = -1$，即 $\vec{n}^\perp = -\vec{n}$，恰为对径点。$\square$
 
 #### 定义 1.1.4 [密度矩阵与混合态]
@@ -213,7 +213,7 @@ $$U_f: |x\rangle|y\rangle \mapsto |x\rangle|y \oplus f(x)\rangle \tag{1.21}$$
 
 $$U_f \left(\frac{1}{\sqrt{2^n}}\sum_x|x\rangle|0\rangle\right) = \frac{1}{\sqrt{2^n}}\sum_x|x\rangle|f(x)\rangle \tag{1.22}$$
 
-*证明*: 
+*证明*:
 由线性性，$U_f$ 作用于叠加态等于各基态响应的叠加。每一基态 $|x\rangle|0\rangle$ 映射为 $|x\rangle|f(x)\rangle$，故整体映射如 (1.22)。$\square$
 
 **重要注记**: 虽然量子并行性允许同时计算所有函数值，但直接测量仅能随机获得某一个 $f(x)$。提取全局信息需利用量子干涉，这是量子算法设计的核心艺术。
@@ -308,7 +308,7 @@ $$\gcd(a^{r/2} \pm 1, N) \tag{2.7}$$
 
 均为 $N$ 的非平凡因子。
 
-*证明*: 
+*证明*:
 $a^r - 1 = (a^{r/2} - 1)(a^{r/2} + 1) \equiv 0 \pmod{N}$。因 $a^{r/2} \not\equiv -1$，故 $N$ 不整除 $(a^{r/2}+1)$；因 $r$ 最小，$N$ 不整除 $(a^{r/2}-1)$。故 $N$ 的因子分布于两因子之间，gcd给出非平凡因子。$\square$
 
 **步骤3：量子周期寻找算法**
@@ -441,7 +441,7 @@ $$BPP \subseteq BQP \subseteq PP \tag{2.16}$$
 - **PSPACE**: 多项式空间
 - **EXP**: 指数时间
 
-*证明草图*: 
+*证明草图*:
 $P \subseteq BPP$ 因确定性计算是概率计算的特例。$BPP \subseteq BQP$ 因经典随机性可由量子叠加模拟。$BQP \subseteq PSPACE$ 因量子计算可在多项式空间内模拟（利用Feynman路径积分）。$\square$
 
 #### 定理 2.4.2 [量子计算与NP问题]
@@ -500,7 +500,7 @@ $$\langle \psi | E_i^\dagger E_j | \phi \rangle = C_{ij} \langle \psi | \phi \ra
 
 **量子不可克隆定理** 禁止完美复制任意量子态，但量子纠错码通过将信息编码在多体态的纠缠模式中，避免了直接克隆，实现了等效保护。
 
-*解释*: 
+*解释*:
 量子纠错不复制态本身，而是将量子信息 "摊开" 在多个物理自由度上，使局域错误仅损伤可纠正的部分信息。
 
 ### 3.2 Stabilizer码理论
@@ -667,7 +667,7 @@ $$S_A = S(\rho_A) = -\text{tr}(\rho_A \log_2 \rho_A) \tag{4.3}$$
 2. $S_A = \log_2 d$ 当 $|\psi\rangle_{AB}$ 为最大纠缠态（$d$ 为Schmidt秩）
 3. 对Bell态，$S_A = 1$ (ebit)
 
-*证明*: 
+*证明*:
 由Schmidt分解 $|\psi\rangle = \sum_i \lambda_i |i\rangle_A |i\rangle_B$，$\rho_A = \sum_i \lambda_i^2 |i\rangle\langle i|$。可分态对应单一非零Schmidt系数，$S_A = 0$。最大纠缠态对应均匀分布 $\lambda_i = 1/\sqrt{d}$，$S_A = \log_2 d$。$\square$
 
 #### 定义 4.1.5 [纠缠单调量]

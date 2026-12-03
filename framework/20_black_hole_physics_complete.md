@@ -459,26 +459,26 @@ $$S_A = \frac{\mathcal{A}(\Sigma_A)}{4G\hbar}$$
 
 1. **步骤1：张量网络表示**
    将量子态 $|\psi\rangle_{AB}$ 表示为层化张量网络：
-   
+  
    $$|\psi\rangle = \sum_{i_1,\ldots,i_n} \mathcal{T}_{i_1\ldots i_n}^{(1)} \mathcal{T}_{i_1\ldots i_n}^{(2)} \cdots \mathcal{T}_{i_1\ldots i_n}^{(L_{max})} |i_1\rangle \otimes \cdots \otimes |i_n\rangle$$
 
 2. **步骤2：几何化映射**
    每个张量 $\mathcal{T}^{(L)}$ 映射为层化几何中的一点：
-   
+  
    $$\mathcal{T}_{abcd}^{(L)} \longleftrightarrow g_{\mu\nu}^{(L)}(x_{abcd})$$
 
 3. **步骤3：面积-熵对应**
    通过变分原理，RT曲面 $\Sigma_A$ 满足：
-   
+  
    $$\frac{\delta \mathcal{A}(\Sigma_A)}{\delta g_{\mu\nu}^{(L)}} = \frac{\delta S_A}{\delta \rho_A} \cdot \frac{\delta \rho_A}{\delta g_{\mu\nu}^{(L)}}$$
 
 4. **步骤4：CNF场方程**
    层化爱因斯坦场方程：
-   
+  
    $$G_{\mu\nu}^{(L)} + \Lambda^{(L)} g_{\mu\nu}^{(L)} = 8\pi G_N^{(L)} \langle T_{\mu\nu}^{(L)} \rangle_{\psi}$$
 
    其中能动张量期望值为：
-   
+  
    $$\langle T_{\mu\nu}^{(L)} \rangle_{\psi} = \frac{\delta S_A}{\delta g^{(L)\mu\nu}}$$
 
 5. **步骤5：唯一性证明**
@@ -946,7 +946,7 @@ $$\hat{\mathcal{T}}_{L \to L'} \quad \longleftrightarrow \quad \hat{U}(L, L') = 
 
 上述三个桥接注记建立了以下对偶链：
 
-$$\text{CNF层化动力学} \quad \longleftrightarrow \quad \text{UFPF谱流动力学} \quad \longleftrightarrow \quad \text{经典+量子引力}$$ 
+$$\text{CNF层化动力学} \quad \longleftrightarrow \quad \text{UFPF谱流动力学} \quad \longleftrightarrow \quad \text{经典+量子引力}$$
 
 这一对偶关系意味着：黑洞内部的层化网络收缩（Theorem 7.3）在UFPF语言中对应于 $A_{GR}$ 谱流向普朗克尺度的压缩，而谱边界反射对应于UFPF中的UV截断机制。两个框架的互补性为黑洞-白洞跃迁、量子反弹和信息恢复提供了自洽的双重描述。
 

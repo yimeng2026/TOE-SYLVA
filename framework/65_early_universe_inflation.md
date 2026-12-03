@@ -41,7 +41,7 @@ $$\chi = \int_{t_{\text{dec}}}^{t_0} \frac{dt}{a(t)} = \frac{1}{H_0} \int_0^{z_{
 在复合时刻，因果视界大小为：
 $$d_{\text{hor,dec}} = a_{\text{dec}} \int_0^{t_{\text{dec}}} \frac{dt'}{a(t')} \approx \frac{2}{H_{\text{dec}}}$$
 
-对于 $\theta \sim 1°$，计算得 $d_{\text{sep}}/d_{\text{hor,dec}} \sim 100$，即分离区域远超因果联系范围。证毕。
+对于 $\theta \sim 1^{\circ}$，计算得 $d_{\text{sep}}/d_{\text{hor,dec}} \sim 100$，即分离区域远超因果联系范围。证毕。
 
 **定义 1.1.3**（平坦性问题）：观测表明宇宙空间曲率极接近于零，但标准模型中曲率随时间演化会偏离零。
 

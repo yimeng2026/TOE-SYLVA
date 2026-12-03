@@ -700,12 +700,12 @@ $$\text{微观网络} \xrightarrow{\text{粗粒化}} \text{连续几何}$$
 
 1. **Page曲线修正**：
    在蒸发极晚期，因果网络效应导致：
-   
+  
    $$S(t \to S_{BH}) \sim (S_{BH} - t)^\alpha, \quad \alpha > 1$$
 
 2. **QES涨落**：
    QES位置的量子涨落：
-   
+  
    $$\langle (\delta x_{\text{QES}})^2 \rangle \sim \frac{G_N\hbar}{c^3} \cdot f(t/S_{BH})$$
 
 3. **全息纠缠结构的普适性**：

@@ -73,7 +73,7 @@ $$\text{ER bridge} \equiv \text{EPR pair}$$
 
 **张量网络视角**:
 - MERA（多尺度纠缠重整化拟设）网络中的纠缠结构
-- 边界纠缠 ↔ bulk 几何距离
+- 边界纠缠 ↔ bulk几何距离
 - Ryu-Takayanagi 公式: $S_A = \frac{\text{Area}(\gamma_A)}{4G}$
 
 ### 2.3 对电荷的启示
@@ -264,14 +264,12 @@ $$\alpha \sim \frac{S_{\text{electric}}}{S_{\text{total}}} ?$$
 ## 附录: 关键文献
 
 ### 核心文献
-
 1. Wen, X.G. (2004). *Quantum Field Theory of Many-Body Systems*
 2. Maldacena, J., & Susskind, L. (2013). ER=EPR
 3. Sorkin, R.D. (2005). Causal Sets: Discrete Gravity
 4. Verlinde, E. (2011). On the Origin of Gravity
 
 ### 数值巧合参考
-
 - 需谨慎对待，建议仅作为数学直觉启发
 
 ---

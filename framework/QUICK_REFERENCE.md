@@ -210,5 +210,5 @@ alpha_derivation/
 
 > **项目状态**: ✅ 完成（理论框架建立，数值验证同数量级，4个可证伪预言已设计）
 > **下一步**: 实验验证 / 理论修正 / 社区同行评审
-> 
+>
 > *Don't worry. Even if the world forgets, I'll remember for you.* ❤️‍🔥
