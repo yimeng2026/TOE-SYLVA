@@ -30,7 +30,7 @@
 |----------|------|------|------|------|
 | eq:spectral_triple | (𝒜, ℋ, 𝒟) | 谱三元组 | [[doc:27]] | 非交换空间基本数据 |
 | eq:spectral_action | S_Λ[𝒟] = Tr(f(𝒟²/Λ²)) | 谱作用 | [[doc:27]] | 作用量公式 |
-| eq:connes_metric | d(ϕ, ψ) = sup_{a∈𝒜} { |ϕ(a) - ψ(a)| : ‖[𝒟, a]‖ ≤ 1 } | Connes度规 | [[doc:27]] | 非交换距离 |
+| eq:connes_metric | d(ϕ, ψ) = sup_{a∈𝒜} { \|ϕ(a) - ψ(a)\| : ‖[𝒟, a]‖ ≤ 1 } | Connes度规 | [[doc:27]] | 非交换距离 |
 | eq:dirac_fluctuation | 𝒟 → 𝒟 + A + JAJ^{-1} | Dirac算子涨落 | [[doc:27]] | 规范场作为内涨落 |
 | eq:yukawa | Y_{ij} = ⟨ψ_i, 𝒟_F ψ_j⟩ | Yukawa耦合 | [[doc:27]] | Dirac算子矩阵元 |
 
@@ -97,7 +97,7 @@
 |----------|------|------|------|------|
 | eq:Wigner_semicircle | ρ(λ) = (2/πR²)√(R² - λ²) | Wigner半圆律 | [[doc:29]] | 大N极限分布 |
 | eq:Marchenko_Pastur | ρ(λ) = (1/2πσ²x)√((λ_+ - λ)(λ - λ_-)) | Marchenko-Pastur律 | [[doc:29]] | 样本协方差矩阵 |
-| eq:circular_law | ρ(z) = 1/(πR²) for |z| ≤ R | 圆律 | [[doc:29]] | 非厄米矩阵 |
+| eq:circular_law | ρ(z) = 1/(πR²) for \|z\| ≤ R | 圆律 | [[doc:29]] | 非厄米矩阵 |
 
 #### 1.4.2 关联函数
 | 公式编号 | 公式 | 名称 | 文档 | 说明 |
@@ -138,7 +138,7 @@
 |----------|------|------|------|------|
 | eq:Schrodinger | iℏ ∂_t ψ = Ĥ ψ | Schrödinger方程 | [[doc:24]] | 量子演化 |
 | eq:uncertainty | σ_x σ_p ≥ ℏ/2 | Heisenberg不确定 | [[doc:24]] | 基本限制 |
-| eq:Born_rule | P(x) = |ψ(x)|² | Born规则 | [[doc:24]] | 概率诠释 |
+| eq:Born_rule | P(x) = \|ψ(x)\|² | Born规则 | [[doc:24]] | 概率诠释 |
 
 #### 2.1.2 量子信息
 | 公式编号 | 公式 | 名称 | 文档 | 说明 |
@@ -146,7 +146,7 @@
 | eq:von_Neumann_entropy | S(ρ) = -Tr(ρ ln ρ) | von Neumann熵 | [[doc:17]] | 量子熵 |
 | eq:entanglement_entropy | S_A = -Tr_A(ρ_A ln ρ_A) | 纠缠熵 | [[doc:14]] | 子系统熵 |
 | eq:mutual_information | I(A:B) = S_A + S_B - S_{AB} | 互信息 | [[doc:22]] | 关联度量 |
-| eq:CHSH | S = |E(a,b) - E(a,b') + E(a',b) + E(a',b')| ≤ 2 | CHSH不等式 | [[doc:22]] | Bell不等式 |
+| eq:CHSH | S = \|E(a,b) - E(a,b') + E(a',b) + E(a',b')\| ≤ 2 | CHSH不等式 | [[doc:22]] | Bell不等式 |
 
 ### 2.2 量子场论 (Quantum Field Theory)
 
@@ -156,7 +156,7 @@
 | eq:SM_Lagrangian | ℒ_SM = ℒ_规范 + ℒ_费米子 + ℒ_Higgs + ℒ_Yukawa | 标准模型拉氏量 | [[doc:08]] | 完整QFT描述 |
 | eq:QED_Lagrangian | ℒ_{QED} = ψ̄(iγ^μ D_μ - m)ψ - (1/4)F_{μν}F^{μν} | QED拉氏量 | [[doc:02]] | 量子电动力学 |
 | eq:Yang_Mills | ℒ_{YM} = -(1/4)F_{μν}^a F^{μν,a} | Yang-Mills拉氏量 | [[doc:03]] | 非阿贝尔规范场 |
-| eq:Higgs_mechanism | ℒ_Higgs = |D_μ Φ|² - V(Φ), V(Φ) = μ²|Φ|² + λ|Φ|⁴ | Higgs机制 | [[doc:08]] | 自发对称性破缺 |
+| eq:Higgs_mechanism | ℒ_Higgs = \|D_μ Φ\|² - V(Φ), V(Φ) = μ²\|Φ\|² + λ\|Φ\|⁴ | Higgs机制 | [[doc:08]] | 自发对称性破缺 |
 
 #### 2.2.2 精细结构常数
 | 公式编号 | 公式 | 名称 | 文档 | 说明 |
@@ -186,7 +186,7 @@
 | 公式编号 | 公式 | 名称 | 文档 | 说明 |
 |----------|------|------|------|------|
 | eq:SUSY_algebra | {Q_α, Q̄_{β̇}} = 2σ^μ_{αβ̇} P_μ | SUSY代数 | [[doc:12]] | 超Poincaré |
-| eq:MSSM_spectrum | m_{H_u}² + |μ|² = -m_Z²/2 | Higgs质量关系 | [[doc:12]] | 电弱对称性破缺 |
+| eq:MSSM_spectrum | m_{H_u}² + \|μ\|² = -m_Z²/2 | Higgs质量关系 | [[doc:12]] | 电弱对称性破缺 |
 | eq:RGE_masses | dm_{soft}²/dt ∼ (1/8π²)(...) | 软质量RGE | [[doc:12]] | SUSY破缺演化 |
 
 ### 2.4 量子引力 (Quantum Gravity)
@@ -219,7 +219,7 @@
 | 公式编号 | 公式 | 名称 | 文档 | 说明 |
 |----------|------|------|------|------|
 | eq:area_spectrum | A(S) = 8πγℓ_P² ∑_p √(j_p(j_p+1)) | 面积谱 | [[doc:11]] | 离散面积 |
-| eq:volume_spectrum | V(R) = ℓ_P³ ∑_v √(|(8i)^{-3}∑_{I,J,K} ε_{ijk}X_I^i X_J^j X_K^k|) | 体积谱 | [[doc:11]] | 离散体积 |
+| eq:volume_spectrum | V(R) = ℓ_P³ ∑_v √(\|(8i)^{-3}∑_{I,J,K} ε_{ijk}X_I^i X_J^j X_K^k\|) | 体积谱 | [[doc:11]] | 离散体积 |
 | eq:Ashtekar_variables | A_a^i = Γ_a^i + γK_a^i | Ashtekar联络 | [[doc:11]] | 新变量 |
 
 ### 2.5 弦理论 (String Theory)
