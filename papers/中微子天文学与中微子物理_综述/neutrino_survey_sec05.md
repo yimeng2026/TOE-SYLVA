@@ -16,7 +16,7 @@ IceCube-Gen2的规划进一步提升了多信使观测的潜力。该升级方�
 
 此外，中微子与暗物质的相互作用正成为交叉研究的热点。如果暗物质粒子与中微子存在非引力耦合，则中微子通过暗物质聚集区（如星系中心或太阳核心）时可能产生可观测的能谱畸变。IceCube和Super-Kamiokande已利用大气和太阳中微子数据对多种暗物质模型给出了约束[^arguelles-2022-dm]。
 
-[^abbasi-2023-gw]: R. Abbasi et al. (IceCube Collaboration). IceCube search for neutrinos coincident with gravitational wave events from LIGO/Virgo Run O3. Astrophys. J. 944, 80 (2023). https://doi.org/10.3847/1538-4357/aca5c6
+[^abbasi-2023-gw]: R. Abbasi et al. (IceCube Collaboration). IceCube search for neutrinos coincident with gravitational wave events from LIGO/Virgo Run O3. Astrophys. J. 944, 80 (2023). https://doi.org/10.3847/1538-4357/aca5fc
 [^aiello-2024-km3net-gw]: S. Aiello et al. (KM3NeT Collaboration). Searches for neutrino counterparts of gravitational waves from the LIGO/Virgo third observing run with KM3NeT. JCAP 04, 026 (2024). https://doi.org/10.1088/1475-7516/2024/04/026
 [^abe-2021-sk-gw]: K. Abe et al. (Super-Kamiokande Collaboration). Search for neutrinos in coincidence with gravitational wave events from the LIGO-Virgo O3a observing run. Astrophys. J. 918, 78 (2021). https://doi.org/10.3847/1538-4357/ac0633
 [^ackermann-2022-snowmass]: M. Ackermann et al. High-energy and ultra-high-energy neutrinos: a Snowmass white paper. J. High Energ. Astrophys. 36, 55 (2022). https://doi.org/10.1016/j.jheap.2022.07.001
