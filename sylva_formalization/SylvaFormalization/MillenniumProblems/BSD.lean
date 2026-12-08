@@ -12,7 +12,9 @@ Main formula:
 L*(E,1) = (|Sha| · Regulator · Period · Tamagawa product) / |E(Q)_tors|²
 
 where L*(E,1) is the leading coefficient of the Taylor expansion of L(E,s) at s=1.
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
 import Basic
 
@@ -30,22 +32,30 @@ For simplicity, we focus on short Weierstrass form: y² = x³ + ax + b
 -/`
 
 /-- Short Weierstrass form: y² = x³ + ax + b
-    with discriminant condition 4a³ + 27b² ≠ 0 -/\n\nstructure ShortWeierstrassCurve where
+    with discriminant condition 4a³ + 27b² ≠ 0 -/
+
+structure ShortWeierstrassCurve where
   a : ℚ
   b : ℚ
   deriving Inhabited
 
 namespace ShortWeierstrassCurve
 
-/-- Discriminant of short Weierstrass form: Δ = -16(4a³ + 27b²) -/\n\ndef discriminant (E : ShortWeierstrassCurve) : ℚ :=
+/-- Discriminant of short Weierstrass form: Δ = -16(4a³ + 27b²) -/
+
+def discriminant (E : ShortWeierstrassCurve) : ℚ :=
   -16 * (4 * E.a ^ 3 + 27 * E.b ^ 2)
 
-/-- A short Weierstrass curve is an elliptic curve if its discriminant is nonzero -/\n\ndef IsElliptic (E : ShortWeierstrassCurve) : Prop :=
+/-- A short Weierstrass curve is an elliptic curve if its discriminant is nonzero -/
+
+def IsElliptic (E : ShortWeierstrassCurve) : Prop :=
   E.discriminant ≠ 0
 
 /-- Convert to general Weierstrass form:
     y² = x³ + ax + b  ↔  Y² + a₁XY + a₃Y = X³ + a₂X² + a₄X + a₆
-    with a₁ = a₂ = a₃ = 0, a₄ = a, a₆ = b -/\n\ndef toWeierstrass (E : ShortWeierstrassCurve) : WeierstrassCurve ℚ where
+    with a₁ = a₂ = a₃ = 0, a₄ = a, a₆ = b -/
+
+def toWeierstrass (E : ShortWeierstrassCurve) : WeierstrassCurve ℚ where
   a₁ := 0
   a₂ := 0
   a₃ := 0
@@ -72,7 +82,9 @@ where r is the rank.
 -/`
 
 /-- The Mordell-Weil group E(Q) of rational points on an elliptic curve.
-    This is a finitely generated abelian group. -/\n\ndef MordellWeilGroup (E : ShortWeierstrassCurve) : Type :=
+    This is a finitely generated abelian group. -/
+
+def MordellWeilGroup (E : ShortWeierstrassCurve) : Type :=
   ℤ  -- Simplified: representing the group structure
 
 instance : AddCommGroup (MordellWeilGroup E) := by
@@ -93,11 +105,15 @@ def rank_EllipticCurve (E : ShortWeierstrassCurve) : ℕ :=
   0  -- Placeholder: actual rank computation requires advanced algorithms
 
 /-- The torsion subgroup E(Q)_tors consists of points of finite order.
-    By Mazur's theorem, it is isomorphic to one of 15 possible groups. -/\n\ndef torsion_subgroup (E : ShortWeierstrassCurve) : Set ℚ :=
+    By Mazur's theorem, it is isomorphic to one of 15 possible groups. -/
+
+def torsion_subgroup (E : ShortWeierstrassCurve) : Set ℚ :=
   -- Points of finite order
   {x | ∃ n > 0, n • x = 0}
 
-/-- The free part of E(Q) is isomorphic to ℤʳ where r = rank(E) -/\n\ndef rank_characterization (E : ShortWeierstrassCurve) (r : ℕ) : Prop :=
+/-- The free part of E(Q) is isomorphic to ℤʳ where r = rank(E) -/
+
+def rank_characterization (E : ShortWeierstrassCurve) (r : ℕ) : Prop :=
   ∃ (basis : Fin r → MordellWeilGroup E),
     -- The basis elements are linearly independent
     (∀ (c : Fin r → ℤ), ∑ i, c i • basis i = 0 → ∀ i, c i = 0) ∧
@@ -154,7 +170,9 @@ def analytic_rank (E : ShortWeierstrassCurve) : ℕ :=
   -- This is conjecturally equal to the algebraic rank
   0  -- Placeholder
 
-/-- Taylor expansion of L(E,s) at s=1 -/\n\ndef LFunction_Taylor (E : ShortWeierstrassCurve) (n : ℕ) : ℝ :=
+/-- Taylor expansion of L(E,s) at s=1 -/
+
+def LFunction_Taylor (E : ShortWeierstrassCurve) (n : ℕ) : ℝ :=
   -- n-th coefficient in the Taylor expansion L(E,s) = Σ a_n (s-1)^n
   0
 
@@ -196,7 +214,9 @@ def Sha (E : ShortWeierstrassCurve) : Type :=
   -- Conjecturally a finite abelian group
   Unit  -- Placeholder
 
-/-- Conjecture: The Tate-Shafarevich group is finite -/\n\ndef Sha_finite (E : ShortWeierstrassCurve) : Prop :=
+/-- Conjecture: The Tate-Shafarevich group is finite -/
+
+def Sha_finite (E : ShortWeierstrassCurve) : Prop :=
   Finite (Sha E)
 
 /-- The order of Sha, which appears in the BSD formula.
@@ -212,7 +232,9 @@ noncomputable def Sha_order (E : ShortWeierstrassCurve) : ℕ :=
   -- Conjectured to be finite and a perfect square
   1  -- Placeholder (would be computed if Sha is known finite)
 
-/-- Sha is conjectured to be a finite group whose order is a perfect square -/\n\ndef Sha_order_square (E : ShortWeierstrassCurve) : Prop :=
+/-- Sha is conjectured to be a finite group whose order is a perfect square -/
+
+def Sha_order_square (E : ShortWeierstrassCurve) : Prop :=
   ∃ k : ℕ, Sha_order E = k ^ 2
 
 
