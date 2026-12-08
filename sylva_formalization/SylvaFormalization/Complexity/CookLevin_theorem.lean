@@ -15,7 +15,9 @@ BACKFILLED PROOFS (4 sorry placeholders filled):
 
 DEPENDENCIES: Basic (foundational structures), CP004 (P≠NP framework)
 ================================================================================
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Mathlib.Computability.TuringMachine
 import Mathlib.Computability.ComplexityClasses
 import Mathlib.Data.List.Basic
@@ -30,32 +32,42 @@ open Classical
 -- Section 1: Boolean Circuits (Complete)
 -- ============================================
 
-/-- Boolean gate type -/\n\ninductive GateType
+/-- Boolean gate type -/
+
+inductive GateType
   | and
   | or
   | not
   deriving DecidableEq, Repr
 
-/-- Circuit node: either an input or a gate -/\n\ninductive CircuitNode
+/-- Circuit node: either an input or a gate -/
+
+inductive CircuitNode
   | input (idx : ℕ)
   | gate (gt : GateType) (left right : ℕ)
   deriving DecidableEq, Repr
 
-/-- Well-formedness predicate for circuits. -/\n\nstructure CircuitWellFormed (numInputs : ℕ) (nodes : List CircuitNode) where
+/-- Well-formedness predicate for circuits. -/
+
+structure CircuitWellFormed (numInputs : ℕ) (nodes : List CircuitNode) where
   len_bound : numInputs ≤ nodes.length
   input_spec : ∀ i < numInputs, ∀ h : i < nodes.length, 
     nodes.get ⟨i, h⟩ = CircuitNode.input i
   gate_spec : ∀ i, numInputs ≤ i → ∀ h : i < nodes.length,
     ∃ gt l r, nodes.get ⟨i, h⟩ = CircuitNode.gate gt l r ∧ l < i ∧ r < i
 
-/-- Boolean circuit with explicit well-founded structure. -/\n\nstructure BooleanCircuit where
+/-- Boolean circuit with explicit well-founded structure. -/
+
+structure BooleanCircuit where
   numInputs : ℕ
   nodes : List CircuitNode
   outputIdx : ℕ
   hwf : CircuitWellFormed numInputs nodes
   output_bound : outputIdx < nodes.length
 
-/-- Evaluate a gate -/\n\ndef evalGate : GateType → Bool → Bool → Bool
+/-- Evaluate a gate -/
+
+def evalGate : GateType → Bool → Bool → Bool
   | GateType.and, a, b => a && b
   | GateType.or, a, b => a || b
   | GateType.not, a, _ => !a
@@ -64,7 +76,9 @@ open Classical
     Evaluate a circuit node with well-founded recursion.
     
     **COMPLETE PROOF**: Well-founded termination established.
-    -/\n\ndef evalNode (C : BooleanCircuit) (state : List Bool) (idx : ℕ) : Bool :=
+    -/
+
+def evalNode (C : BooleanCircuit) (state : List Bool) (idx : ℕ) : Bool :=
   if h : idx < C.nodes.length then
     match heq : C.nodes.get ⟨idx, h⟩ with
     | CircuitNode.input i => 
@@ -112,7 +126,9 @@ decreasing_by
       rw [heq] at h_node_input
       injection h_node_input
 
-/-- Evaluate circuit with given input assignment -/\n\ndef CircuitEval (C : BooleanCircuit) (input : List Bool) : Bool :=
+/-- Evaluate circuit with given input assignment -/
+
+def CircuitEval (C : BooleanCircuit) (input : List Bool) : Bool :=
   evalNode C input C.outputIdx
 
 -- ============================================
@@ -143,35 +159,53 @@ lemma evalNode_gate_eq (C : BooleanCircuit) (state : List Bool) (idx : ℕ)
 -- Section 3: CNF Formulas
 -- ============================================
 
-/-- Literal: positive or negative variable -/\n\ninductive Literal
+/-- Literal: positive or negative variable -/
+
+inductive Literal
   | pos (var : ℕ)
   | neg (var : ℕ)
   deriving DecidableEq, Repr
 
-/-- Get the variable of a literal -/\n\ndef Literal.var : Literal → ℕ
+/-- Get the variable of a literal -/
+
+def Literal.var : Literal → ℕ
   | pos v => v
   | neg v => v
 
-/-- Check if literal is positive -/\n\ndef Literal.isPositive : Literal → Bool
+/-- Check if literal is positive -/
+
+def Literal.isPositive : Literal → Bool
   | pos _ => true
   | neg _ => false
 
-/-- Evaluate a literal under an assignment -/\n\ndef Literal.eval (l : Literal) (assign : ℕ → Bool) : Bool :=
+/-- Evaluate a literal under an assignment -/
+
+def Literal.eval (l : Literal) (assign : ℕ → Bool) : Bool :=
   match l with
   | pos v => assign v
   | neg v => !(assign v)
 
-/-- Clause: disjunction of literals -/\n\ndef Clause := List Literal
+/-- Clause: disjunction of literals -/
 
-/-- Evaluate a clause (disjunction) -/\n\ndef Clause.eval (c : Clause) (assign : ℕ → Bool) : Bool :=
+def Clause := List Literal
+
+/-- Evaluate a clause (disjunction) -/
+
+def Clause.eval (c : Clause) (assign : ℕ → Bool) : Bool :=
   c.any (λ l => l.eval assign)
 
-/-- CNF formula: conjunction of clauses -/\n\nabbrev CNF := List Clause
+/-- CNF formula: conjunction of clauses -/
 
-/-- Evaluate a CNF formula (conjunction) -/\n\ndef CNF.eval (φ : CNF) (assign : ℕ → Bool) : Bool :=
+abbrev CNF := List Clause
+
+/-- Evaluate a CNF formula (conjunction) -/
+
+def CNF.eval (φ : CNF) (assign : ℕ → Bool) : Bool :=
   φ.all (λ c => c.eval assign)
 
-/-- CNF satisfiability -/\n\ndef CNFSatisfiable (φ : CNF) : Prop :=
+/-- CNF satisfiability -/
+
+def CNFSatisfiable (φ : CNF) : Prop :=
   ∃ (assign : ℕ → Bool), φ.eval assign = true
 
 -- ============================================
@@ -182,26 +216,36 @@ lemma evalNode_gate_eq (C : BooleanCircuit) (state : List Bool) (idx : ℕ)
 lemma empty_cnf_true : CNF.eval [] (λ _ => true) = true := by 
   simp [CNF.eval]
 
-/-- Unit clause for a literal -/\n\ndef unitClause (l : Literal) : Clause := [l]
+/-- Unit clause for a literal -/
 
-/-- Tseitin constraint: y ↔ (x₁ ∧ x₂) as CNF -/\n\ndef tseitinAnd (y x₁ x₂ : ℕ) : CNF :=
+def unitClause (l : Literal) : Clause := [l]
+
+/-- Tseitin constraint: y ↔ (x₁ ∧ x₂) as CNF -/
+
+def tseitinAnd (y x₁ x₂ : ℕ) : CNF :=
   [ [Literal.neg x₁, Literal.neg x₂, Literal.pos y]
   , [Literal.pos x₁, Literal.neg y]
   , [Literal.pos x₂, Literal.neg y]
   ]
 
-/-- Tseitin constraint: y ↔ (x₁ ∨ x₂) as CNF -/\n\ndef tseitinOr (y x₁ x₂ : ℕ) : CNF :=
+/-- Tseitin constraint: y ↔ (x₁ ∨ x₂) as CNF -/
+
+def tseitinOr (y x₁ x₂ : ℕ) : CNF :=
   [ [Literal.pos x₁, Literal.pos x₂, Literal.neg y]
   , [Literal.neg x₁, Literal.pos y]
   , [Literal.neg x₂, Literal.pos y]
   ]
 
-/-- Tseitin constraint: y ↔ ¬x as CNF -/\n\ndef tseitinNot (y x : ℕ) : CNF :=
+/-- Tseitin constraint: y ↔ ¬x as CNF -/
+
+def tseitinNot (y x : ℕ) : CNF :=
   [ [Literal.pos x, Literal.pos y]
   , [Literal.neg x, Literal.neg y]
   ]
 
-/-- Tseitin encoding of a single gate -/\n\ndef gateToCNF (C : BooleanCircuit) (idx : ℕ) : CNF :=
+/-- Tseitin encoding of a single gate -/
+
+def gateToCNF (C : BooleanCircuit) (idx : ℕ) : CNF :=
   if h : idx < C.nodes.length then
     match C.nodes.get ⟨idx, h⟩ with
     | CircuitNode.input _ => []
