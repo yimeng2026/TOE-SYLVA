@@ -1,0 +1,139 @@
+name: lean-compile-check
+
+# Real compilation gate for the SYLVA Lean corpus.
+#
+# The pre-existing checks (Core Sorry Audit, Honesty Audit) only grep text; the
+# pre-existing "Lean Core Build" builds only four audited targets. Nothing before
+# this workflow ever asked Lean whether the corpus as a whole is accepted.
+#
+# v2 fixes the v1 slip: leanprover/lean-action expects a repository-root
+# lean-toolchain, but this repo pins it in sylva_formalization/SylvaFormalization.
+# v1 therefore died at the toolchain step and every real step was skipped - a red
+# run that said nothing about the corpus. v2 installs the pinned toolchain
+# explicitly and then compiles the theorem-bearing files one by one, so a failure
+# is attributable.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-compile-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PKG_DIR: sylva_formalization/SylvaFormalization
+
+jobs:
+  compile:
+    name: compile theorem-bearing files
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Read pinned toolchain from the package directory
+        id: tc
+        run: |
+          test -f "$PKG_DIR/lean-toolchain" || { echo "lean-toolchain not found"; exit 1; }
+          TC=$(cat "$PKG_DIR/lean-toolchain")
+          echo "name=$TC" >> "$GITHUB_OUTPUT"
+          echo "pinned toolchain is $TC"
+
+      - name: Install elan and the pinned toolchain
+        run: |
+          curl -sSfL https://github.com/leanprover/elan/releases/latest/download/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain "${{ steps.tc.outputs.name }}"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Confirm lean version
+        run: lean --version
+
+      - name: Fetch dependencies declared in lakefile
+        working-directory: ${{ env.PKG_DIR }}
+        run: lake update
+
+      - name: Download mathlib build cache
+        working-directory: ${{ env.PKG_DIR }}
+        run: lake exe cache get
+
+      - name: Compile theorem-bearing files that do not need mathlib
+        working-directory: ${{ env.PKG_DIR }}
+        # These are the files the local baseline found to contain theorem/lemma/example
+        # without importing Mathlib; all eight failed to parse locally. This step turns
+        # that local claim into a CI-verifiable one.
+        run: |
+          FILES="Tutorial/BasicTutorial.lean MathematicalTools/ProvingTechniques.lean Tests/VerificationTests.lean Superconductivity/Superconductivity_Pairing_Framework.lean MathematicalTools/DynamicalSystem.lean MathematicalTools/Renormalization_Group_Formalization.lean MathematicalTools/LocalGlobalTemplate.lean"
+          pass=0; fail=0
+          for f in $FILES; do
+            [ -f "$f" ] || { echo "SKIP(absent) $f"; continue; }
+            if out=$(lake env lean "$f" 2>&1); then
+              echo "PASS $f"; pass=$((pass+1))
+            else
+              echo "FAIL $f :: $(echo "$out" | head -2 | tr '\n' ' ' | cut -c1-180)"
+              fail=$((fail+1))
+            fi
+          done
+          echo "RESULT pass=$pass fail=$fail" | tee /tmp/stage1.txt
+          # gate stays red until every listed file actually elaborates
+          [ "$fail" -eq 0 ]
+
+      - name: Full package build attempt (informational)
+        if: always()
+        working-directory: ${{ env.PKG_DIR }}
+        continue-on-error: true
+        run: |
+          echo "Running full lake build; failures here are reported, not gated, so the"
+          echo "bounded verdict above stays readable."
+          lake build 2>&1 | tail -80
+
+  syntax-census:
+    name: Parse-only census over all lean files
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Count structural defects
+        run: |
+          python3 - <<'PY'
+          import os, re, json
+          ROOT = "sylva_formalization/SylvaFormalization"
+          EX = {"mathlib4_extracted", "archive", ".lake", "_lake", "__pycache__"}
+          esc = re.compile(r"-/\\n")
+          glued = re.compile(r"\S.*\bimport\b")
+          impt = re.compile(r"(?m)^([^\n]*\bimport\b[^\n]*)$")
+          n = empty = esc_n = glue_n = mathlib_n = 0
+          for dp, ds, fns in os.walk(ROOT):
+              ds[:] = [d for d in ds if d not in EX]
+              for fn in fns:
+                  if not fn.endswith(".lean"):
+                      continue
+                  p = os.path.join(dp, fn)
+                  try:
+                      t = open(p, encoding="utf-8", errors="replace").read()
+                  except OSError:
+                      continue
+                  n += 1
+                  if not t.strip():
+                      empty += 1
+                      continue
+                  if re.search(r"^import\s+Mathlib", t[:8000], re.M):
+                      mathlib_n += 1
+                  h = t[:8000]
+                  if esc.search(h):
+                      esc_n += 1
+                  if any(glued.search(l) for l in impt.findall(h)):
+                      glue_n += 1
+          print(json.dumps({"lean_files": n, "empty_files": empty,
+                            "mathlib_importing_files": mathlib_n,
+                            "escaped_newline_files": esc_n, "glued_import_files": glue_n}))
+          PY
