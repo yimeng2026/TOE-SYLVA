@@ -20,7 +20,9 @@ REFERENCE: The "energy level" metaphor is inspired by quantum mechanics,
 where particles occupy discrete energy states. Similarly, theorems naturally
 cluster into "energy bands" based on their mathematical relationships.
 ================================================================================
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Mathlib.Data.Finset.Basic
 import Mathlib.Data.Set.Basic
 import Mathlib.Data.List.Basic
@@ -34,24 +36,34 @@ set_option autoImplicit false
 -- SECTION 1: Core Types and Structures
 -- ============================================
 
-/-- A TheoremID uniquely identifies a theorem in the system -/\n\nabbrev TheoremID := String
+/-- A TheoremID uniquely identifies a theorem in the system -/
 
-/-- A DefinitionID uniquely identifies a definition -/\n\nabbrev DefinitionID := String
+abbrev TheoremID := String
 
-/-- Dependency edge: theorem A depends on theorem B -/\n\nstructure DependencyEdge where
+/-- A DefinitionID uniquely identifies a definition -/
+
+abbrev DefinitionID := String
+
+/-- Dependency edge: theorem A depends on theorem B -/
+
+structure DependencyEdge where
   fromTheorem : TheoremID
   toTheorem : TheoremID
   weight : ℕ  -- Dependency strength (how deeply A depends on B)
   deriving Repr, BEq, Hashable
 
-/-- A theorem with its metadata -/\n\nstructure TheoremNode where
+/-- A theorem with its metadata -/
+
+structure TheoremNode where
   id : TheoremID
   usesDefinitions : List DefinitionID  -- Definitions this theorem uses
   provedBy : List TheoremID            -- Theorems used in the proof
   depth : ℕ                           -- Depth in the dependency hierarchy
   deriving Repr, BEq
 
-/-- The full theorem universe - a dependency graph -/\n\nstructure TheoremUniverse where
+/-- The full theorem universe - a dependency graph -/
+
+structure TheoremUniverse where
   theorems : List TheoremNode
   dependencies : List DependencyEdge
   definitions : List DefinitionID
@@ -122,18 +134,24 @@ structure GravitationalStrength where
 
 namespace GravitationalStrength
 
-/-- Calculate shared definition count between two theorems -/\n\ndef calculateSharedMass (t₁ t₂ : TheoremNode) : ℕ :=
+/-- Calculate shared definition count between two theorems -/
+
+def calculateSharedMass (t₁ t₂ : TheoremNode) : ℕ :=
   let defs₁ := t₁.usesDefinitions.toFinset
   let defs₂ := t₂.usesDefinitions.toFinset
   (defs₁ ∩ defs₂).card
 
-/-- Calculate dependency depth similarity -/\n\ndef calculateDepthCoupling (t₁ t₂ : TheoremNode) : ℕ :=
+/-- Calculate dependency depth similarity -/
+
+def calculateDepthCoupling (t₁ t₂ : TheoremNode) : ℕ :=
   if t₁.depth = t₂.depth then 10
   else if |t₁.depth - t₂.depth| ≤ 1 then 5
   else if |t₁.depth - t₂.depth| ≤ 2 then 2
   else 0
 
-/-- Calculate interface coupling (simplified: proof overlap) -/\n\ndef calculateInterfaceCoupling (t₁ t₂ : TheoremNode) : ℕ :=
+/-- Calculate interface coupling (simplified: proof overlap) -/
+
+def calculateInterfaceCoupling (t₁ t₂ : TheoremNode) : ℕ :=
   let proofs₁ := t₁.provedBy.toFinset
   let proofs₂ := t₂.provedBy.toFinset
   let overlap := (proofs₁ ∩ proofs₂).card
@@ -190,24 +208,34 @@ def TarjanState.new : TarjanState :=
   , lowLinks := Std.HashMap.empty
   , sccs := [] }
 
-/-- Get all theorems that a given theorem depends on -/\n\ndef getDependencies (universe : TheoremUniverse) (theoremId : TheoremID) : List TheoremID :=
+/-- Get all theorems that a given theorem depends on -/
+
+def getDependencies (universe : TheoremUniverse) (theoremId : TheoremID) : List TheoremID :=
   universe.dependencies
     |>.filter (·.fromTheorem = theoremId)
     |>.map (·.toTheorem)
 
-/-- Strongly Connected Component (SCC) - a cluster of mutually dependent theorems -/\n\ndef SCC := List TheoremID
+/-- Strongly Connected Component (SCC) - a cluster of mutually dependent theorems -/
+
+def SCC := List TheoremID
 
 deriving instance Repr for SCC
 
 namespace SCC
 
-/-- Check if a theorem is in an SCC -/\n\ndef contains (scc : SCC) (theoremId : TheoremID) : Bool :=
+/-- Check if a theorem is in an SCC -/
+
+def contains (scc : SCC) (theoremId : TheoremID) : Bool :=
   theoremId ∈ scc
 
-/-- Size of the SCC -/\n\ndef size (scc : SCC) : ℕ :=
+/-- Size of the SCC -/
+
+def size (scc : SCC) : ℕ :=
   scc.length
 
-/-- Check if two SCCs are the same (as sets) -/\n\ndef equivalent (scc₁ scc₂ : SCC) : Bool :=
+/-- Check if two SCCs are the same (as sets) -/
+
+def equivalent (scc₁ scc₂ : SCC) : Bool :=
   scc₁.toFinset = scc₂.toFinset
 
 end SCC
