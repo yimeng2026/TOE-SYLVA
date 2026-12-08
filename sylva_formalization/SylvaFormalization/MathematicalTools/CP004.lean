@@ -22,7 +22,9 @@ TECHNICAL NOTES:
 - computationalEntropy defined via conditional sSup
 - EntropyGap defined via sInf of NP\P minus sSup of P
 ================================================================================
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Mathlib.Order.Basic
 import Mathlib.Order.Lattice
 import Mathlib.Order.Bounds.Defs
@@ -40,7 +42,9 @@ open Set Classical
 -- Section 0: Type Aliases and Basic Definitions
 -- ============================================================
 
-/-- Language: set of boolean lists -/\n\nabbrev Language := Set (List Bool)
+/-- Language: set of boolean lists -/
+
+abbrev Language := Set (List Bool)
 
 -- ============================================================
 -- Section 1: ComputationalModel Interface
@@ -187,7 +191,9 @@ noncomputable def EntropyGap (TM : Type) [ComputationalModel TM] : ℕ :=
     - Nat.sInf_nonneg: sInf of ℕ set is ≥ 0
     - sSup_nonneg: sSup of non-negative set is ≥ 0
     - Nat.sub_nonneg_of_le: a - b ≥ 0 when a ≥ b
-    -/\n\ntheorem entropy_gap_well_defined (TM : Type) [ComputationalModel TM] : 
+    -/
+
+theorem entropy_gap_well_defined (TM : Type) [ComputationalModel TM] : 
     EntropyGap TM ≥ 0 := by
   unfold EntropyGap entropyGap'
   -- Use simp to simplify all the if-then-else expressions
@@ -207,7 +213,9 @@ end EntropyGap
 
 section EquivalenceFramework
 
-/-- Theorem: P ⊆ NP -/\n\ntheorem P_subset_NP (TM : Type) [ComputationalModel TM] : ClassP TM ⊆ ClassNP TM := by
+/-- Theorem: P ⊆ NP -/
+
+theorem P_subset_NP (TM : Type) [ComputationalModel TM] : ClassP TM ⊆ ClassNP TM := by
   intro L hL
   rcases hL with ⟨tm, htm⟩
   use (λ x (_cert : List Bool) => eval tm x)
