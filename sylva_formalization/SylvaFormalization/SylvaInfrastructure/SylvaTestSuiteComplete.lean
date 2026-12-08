@@ -17,7 +17,9 @@ NOTE: ZetaVerifier and RiemannHypothesis are excluded due to a pre-existing
       compilation error in ZetaVerifier.error_bound_verified_region.
 
 Run with: lake build SylvaTestSuiteComplete
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Basic
 import Complexity
 import CP004
