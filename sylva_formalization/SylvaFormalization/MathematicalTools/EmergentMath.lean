@@ -19,7 +19,9 @@ mathematical structures.
 
 DEPENDENCY: Basic (for φ, GF3, and foundational structures)
 ================================================================================
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Basic
 
 namespace Sylva
@@ -38,7 +40,9 @@ namespace EmergentMath
     - 
     SYLVA INSIGHT: This is not just a mapping—it's a BIRTH process.
     The physical constraint "gives birth to" the mathematical structure
-    through necessity, not convenience. -/\n\nstructure EmergentStructure (PhysicalConstraint : Type) (MathematicalStructure : Type) where
+    through necessity, not convenience. -/
+
+structure EmergentStructure (PhysicalConstraint : Type) (MathematicalStructure : Type) where
   /-- The physical constraint that serves as the "mother" of the structure -/
   constraint : PhysicalConstraint
   
@@ -75,7 +79,9 @@ namespace EmergentMath
     SYLVA INSIGHT: The generation is not arbitrary. Physical constraints
     CREATE the mathematical structure through necessity. You cannot have
     quantum mechanics without complex Hilbert spaces—the structure is
-    FORCED by the physics. -/\n\nstructure GenerationMechanism (Constraint : Type) (Structure : Type) where
+    FORCED by the physics. -/
+
+structure GenerationMechanism (Constraint : Type) (Structure : Type) where
   /-- The mapping from physical constraint to mathematical necessity -/
   generate : Constraint → Structure
   
@@ -109,7 +115,9 @@ def SymmetryGroup (G : Type) [Group G] : GenerationMechanism (G → Prop) (G →
     SYLVA INSIGHT: Uniqueness is not imposed from outside—it is SELECTED
     by the constraint itself. The constraint "chooses" its mathematical
     expression through optimization principles (least action, minimality,
-    stability, etc.). -/\n\nstructure UniquenessMechanism (Constraint : Type) (Structure : Type) where
+    stability, etc.). -/
+
+structure UniquenessMechanism (Constraint : Type) (Structure : Type) where
   /-- The space of all possible structures compatible with the constraint -/
   candidate_structures : Set Structure
   
@@ -149,7 +157,9 @@ noncomputable def GoldenRatioUniqueness : UniquenessMechanism (ℝ × ℝ) ℝ w
     SYLVA INSIGHT: Locking is not a limitation—it is an ENABLING.
     Before locking, the structure is fluid, potential. After locking,
     it becomes a SOLID FOUNDATION that other structures can build upon.
-    This is the "crystallization" of mathematical truth. -/\n\nstructure LockingMechanism (Structure : Type) where
+    This is the "crystallization" of mathematical truth. -/
+
+structure LockingMechanism (Structure : Type) where
   /-- The axioms that lock the structure in place -/
   axioms : Set String
   
