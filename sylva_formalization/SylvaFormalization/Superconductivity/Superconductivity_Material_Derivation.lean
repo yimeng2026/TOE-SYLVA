@@ -17,7 +17,9 @@ theorem candidate_materials_from_theory :
 
 作者：SYLVA
 版本：v1.0
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import CrystalStructure
 import BandTheory
 
@@ -59,7 +61,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
 -- Section 1: 配对机制的形式化定义
 -- ============================================
 
-/-- 配对对称性 -/\n\ninductive PairingSymmetry
+/-- 配对对称性 -/
+
+inductive PairingSymmetry
   | sWave       -- s波：L=0, S=0
   | pWave       -- p波：L=1, S=1 (triplet)
   | dWave       -- d波：L=2, S=0
@@ -70,7 +74,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
   | dPlusID     -- d_x2-y2 + i d_xy
   deriving DecidableEq, Repr
 
-/-- 配对机制类型 -/\n\ninductive PairingMechanismType
+/-- 配对机制类型 -/
+
+inductive PairingMechanismType
   | phononMediated       -- 声子媒介 (BCS)
   | magneticFluctuation  -- 磁涨落媒介 (自旋涨落)
   | chargeFluctuation    -- 电荷涨落媒介
@@ -80,7 +86,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
   | topological          -- 拓扑保护配对
   deriving DecidableEq, Repr
 
-/-- 配对机制完整描述 -/\n\nstructure PairingMechanism where
+/-- 配对机制完整描述 -/
+
+structure PairingMechanism where
   mechanismType : PairingMechanismType
   symmetry : PairingSymmetry
   -- 必需的结构特征
@@ -90,7 +98,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
   couplingStrengthRange : Set ℝ
   cutoffEnergy : ℝ
 
-/-- 配对机制有效性 -/\n\ndef valid_mechanism (pm : PairingMechanism) : Prop :=
+/-- 配对机制有效性 -/
+
+def valid_mechanism (pm : PairingMechanism) : Prop :=
   -- 至少存在一个材料可以实现该机制
   ∃ mat : CrystalStructure 3, realizes_mechanism mat pm
 
@@ -98,15 +108,21 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
 -- Section 2: 材料-机制实现关系
 -- ============================================
 
-/-- 材料实现配对机制 -/\n\ndef realizes_mechanism (mat : CrystalStructure 3) (pm : PairingMechanism) : Prop :=
+/-- 材料实现配对机制 -/
+
+def realizes_mechanism (mat : CrystalStructure 3) (pm : PairingMechanism) : Prop :=
   -- 结构条件满足
   pm.requiredCrystalSymmetry mat.spaceGroup ∧
   -- 电子结构条件满足
   (∃ bands : BandStructure 3, bands.crystal = mat ∧ pm.requiredElectronStructure bands)
 
-/-- 候选材料族 -/\n\ndef MaterialFamily := Set (CrystalStructure 3)
+/-- 候选材料族 -/
 
-/-- 从理论推导材料的核心定理 -/\n\ntheorem candidate_materials_from_theory (pm : PairingMechanism)
+def MaterialFamily := Set (CrystalStructure 3)
+
+/-- 从理论推导材料的核心定理 -/
+
+theorem candidate_materials_from_theory (pm : PairingMechanism)
     (h_valid : valid_mechanism pm) :
     ∃ (material_family : MaterialFamily),
       ∀ m ∈ material_family, realizes_mechanism m pm := by
@@ -121,7 +137,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
 -- Section 3: 材料族的表示论定义
 -- ============================================
 
-/-- 材料族的表示论特征 -/\n\nstructure MaterialFamilyRepresentation where
+/-- 材料族的表示论特征 -/
+
+structure MaterialFamilyRepresentation where
   -- 点群表示
   pointGroupRep : PointOperation 3 → Matrix (Fin 3) (Fin 3) ℂ
   -- 空间群表示
@@ -131,7 +149,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
   -- 表示的特征标
   character : ∀ op, Matrix.trace (pointGroupRep op)
 
-/-- 材料族的结构约束 -/\n\nstructure StructuralConstraint where
+/-- 材料族的结构约束 -/
+
+structure StructuralConstraint where
   -- 维度要求
   dimension : ℕ
   -- 晶格类型约束
@@ -141,7 +161,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
   -- Wyckoff位置约束
   requiredWyckoffPositions : List (WyckoffPosition dimension)
 
-/-- 材料族的电子约束 -/\n\nstructure ElectronicConstraint where
+/-- 材料族的电子约束 -/
+
+structure ElectronicConstraint where
   -- 能带特征
   requiredBandTopology : List BandTopology
   -- 费米面特征
@@ -151,7 +173,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
   -- 轨道特征
   activeOrbitals : List String  -- ["d_x2-y2", "d_z2", "p_x", ...]
 
-/-- 完整的材料族定义 -/\n\nstructure MaterialFamilyDefinition where
+/-- 完整的材料族定义 -/
+
+structure MaterialFamilyDefinition where
   name : String
   structural : StructuralConstraint
   electronic : ElectronicConstraint
@@ -161,7 +185,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
 -- Section 4: 层状d电子化合物的表示论约束
 -- ============================================
 
-/-- CuO2面的对称性分析 -/\n\ndef CuO2_plane_symmetry : StructuralConstraint where
+/-- CuO2面的对称性分析 -/
+
+def CuO2_plane_symmetry : StructuralConstraint where
   dimension := 3
   requiredBravaisTypes := [BravaisType.primitive]
   allowedSpaceGroups := ["I4/mmm", "Cmmm", "P4/mmm"]
@@ -170,13 +196,17 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
     { letter := 'c', multiplicity := 2, siteSymmetry := CuO2_O_siteSymmetry, coordinates := CuO2_O_coordinates }   -- O位置
   ]
 
-/-- 层状铜氧化物的电子结构要求 -/\n\ndef cuprate_electronic_requirements : ElectronicConstraint where
+/-- 层状铜氧化物的电子结构要求 -/
+
+def cuprate_electronic_requirements : ElectronicConstraint where
   requiredBandTopology := [BandTopology.semimetal]
   fermiSurfaceType := "cylindrical"
   correlationStrengthRange := (4.0, 10.0)  -- 强关联区域
   activeOrbitals := ["d_x2-y2", "p_x", "p_y"]
 
-/-- 层状d电子化合物的表示论约束定理 -/\n\npostulate layered_d_compound_representation_constraints :
+/-- 层状d电子化合物的表示论约束定理 -/
+
+postulate layered_d_compound_representation_constraints :
     ∀ (pm : PairingMechanism),
       pm.mechanismType = PairingMechanismType.magneticFluctuation →
       pm.symmetry = PairingSymmetry.dWave →
@@ -184,7 +214,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
         realizes_mechanism mat pm →
         isLayeredDCompound mat
 
-/-- d_x2-y2轨道表示 -/\n\ndef d_x2_y2_representation : MaterialFamilyRepresentation where
+/-- d_x2-y2轨道表示 -/
+
+def d_x2_y2_representation : MaterialFamilyRepresentation where
   pointGroupRep := d_x2_y2_pointGroupRep
   spaceGroupRep := d_x2_y2_spaceGroupRep
   orbitalRep := λ orbital =>
@@ -198,7 +230,9 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
 -- Section 5: 笼目晶格的表示论约束
 -- ============================================
 
-/-- 笼目晶格的结构约束 -/\n\ndef kagome_structural_constraints : StructuralConstraint where
+/-- 笼目晶格的结构约束 -/
+
+def kagome_structural_constraints : StructuralConstraint where
   dimension := 2
   requiredBravaisTypes := [BravaisType.primitive]
   allowedSpaceGroups := ["P6/mmm", "P-6m2", "P6_322"]
@@ -207,13 +241,17 @@ def d_x2_y2_character : (op : PointOperation 3) → ℂ := fun _ => 0
     { letter := 'b', multiplicity := 3, siteSymmetry := Kagome_b_siteSymmetry, coordinates := Kagome_b_coordinates }
   ]
 
-/-- 笼目晶格的电子结构约束 -/\n\ndef kagome_electronic_constraints : ElectronicConstraint where
+/-- 笼目晶格的电子结构约束 -/
+
+def kagome_electronic_constraints : ElectronicConstraint where
   requiredBandTopology := [BandTopology.topological, BandTopology.semimetal]
   fermiSurfaceType := "nested_with_flat_band"
   correlationStrengthRange := (1.0, 5.0)  -- 中等关联
   activeOrbitals := ["d_xy", "d_x2-y2"]
 
-/-- 笼目晶格的平带表示论起源 -/\n\npostulate kagome_flat_band_rep_theory_origin :
+/-- 笼目晶格的平带表示论起源 -/
+
+postulate kagome_flat_band_rep_theory_origin :
     ∀ (kg : KagomeLattice),
       ∃ (rep : MaterialFamilyRepresentation),
         rep.character (PointOperation.identity 2) = 3 ∧  -- 三子格导致平带

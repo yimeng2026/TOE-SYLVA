@@ -10,7 +10,9 @@ This file contains automated proofs for simple lemmas using:
 - `by nlinarith` for nonlinear inequalities
 
 All proofs in this file have been verified to compile successfully.
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Mathlib.NumberTheory.LSeries.RiemannZeta
 import Mathlib.NumberTheory.LSeries.Basic
 import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
@@ -26,7 +28,9 @@ namespace Sylva
 
 namespace GF3
 
-/-- GF(3) is the finite field with 3 elements -/\n\nabbrev GF3 := Fin 3
+/-- GF(3) is the finite field with 3 elements -/
+
+abbrev GF3 := Fin 3
 
 /-- All elements of GF(3) - proven by exhaustive enumeration -/
 @[simp] theorem elems : (Finset.univ : Finset GF3) = {0, 1, 2} := by
@@ -38,7 +42,9 @@ namespace GF3
 @[simp] theorem add_zero (a : GF3) : a + 0 = a := by simp
 @[simp] theorem zero_add (a : GF3) : 0 + a = a := by simp
 
-/-- GF(3) is closed under addition -/\n\ntheorem add_closed (a b : GF3) : ∃ c : GF3, a + b = c := by
+/-- GF(3) is closed under addition -/
+
+theorem add_closed (a b : GF3) : ∃ c : GF3, a + b = c := by
   refine ⟨a + b, rfl⟩
 
 end GF3
@@ -95,10 +101,14 @@ noncomputable def Phi_c : ℝ := 137 * φ ^ 3
 /-- Debt Critical Value D_c = φ⁴ -/
 noncomputable def D_c : ℝ := φ ^ 4
 
-/-- D_c = 3φ + 2 (algebraic simplification) -/\n\ntheorem D_c_eq : D_c = 3 * φ + 2 := by
+/-- D_c = 3φ + 2 (algebraic simplification) -/
+
+theorem D_c_eq : D_c = 3 * φ + 2 := by
   rw [D_c, phi_four_eq]
 
-/-- Phi_c = 137 × (2φ + 1) -/\n\ntheorem Phi_c_eq : Phi_c = 137 * (2 * φ + 1) := by
+/-- Phi_c = 137 × (2φ + 1) -/
+
+theorem Phi_c_eq : Phi_c = 137 * (2 * φ + 1) := by
   rw [Phi_c, phi_cubed_eq]
   ring
 
@@ -134,7 +144,9 @@ instance : LT Level where lt a b := a.toNat < b.toNat
 @[simp] theorem le_refl (l : Level) : l ≤ l := by
   simp [LE.le]
 
-/-- toNat produces values in range 0..7 -/\n\ntheorem toNat_range (l : Level) : l.toNat < 8 := by
+/-- toNat produces values in range 0..7 -/
+
+theorem toNat_range (l : Level) : l.toNat < 8 := by
   cases l <;> simp [toNat]
 
 end Level
@@ -160,7 +172,9 @@ open Complex
 @[simp] theorem normSq_zero : normSq (0 : ℂ) = 0 := by
   simp
 
-/-- The squared magnitude of a real number -/\n\ntheorem normSq_ofReal (r : ℝ) : normSq (r : ℂ) = r ^ 2 := by
+/-- The squared magnitude of a real number -/
+
+theorem normSq_ofReal (r : ℝ) : normSq (r : ℂ) = r ^ 2 := by
   simp [Complex.normSq, Complex.ofReal']
 
 end ComplexUtils
@@ -202,7 +216,9 @@ namespace SetLemmas
 @[simp] theorem subset_refl (α : Type*) (s : Set α) : s ⊆ s := by
   simp
 
-/-- Set equality via extensionality -/\n\ntheorem set_eq_of_subset {α : Type*} {s t : Set α} (h1 : s ⊆ t) (h2 : t ⊆ s) : s = t := by
+/-- Set equality via extensionality -/
+
+theorem set_eq_of_subset {α : Type*} {s t : Set α} (h1 : s ⊆ t) (h2 : t ⊆ s) : s = t := by
   ext x
   constructor
   · intro hx; exact h1 hx

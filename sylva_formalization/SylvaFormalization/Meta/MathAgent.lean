@@ -9,7 +9,9 @@ This module provides a mathematical research agent framework that integrates:
 - Numerical verification tools
 - Literature search capabilities
 - Integration with Sylva's core theory (φ, Φ_c, RH framework)
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Mathlib.Data.String.Defs
 import Basic
 import NumericalZeros
@@ -25,7 +27,9 @@ open NumericalVerification RH
 -- SECTION 1: MATHEMATICAL QUERY STRUCTURE
 -- =====================================================================
 
-/-- Source types for mathematical literature -/\n\ninductive SourceType
+/-- Source types for mathematical literature -/
+
+inductive SourceType
   | arXiv
   | MathOverflow
   | Wikipedia
@@ -34,7 +38,9 @@ open NumericalVerification RH
   | SylvaDatabase
   deriving DecidableEq, Repr, Inhabited
 
-/-- Mathematical query categories -/\n\ninductive QueryCategory
+/-- Mathematical query categories -/
+
+inductive QueryCategory
   | Theorem          -- Search for a specific theorem
   | Proof            -- Find or verify a proof
   | Definition       -- Look up a definition
@@ -45,7 +51,9 @@ open NumericalVerification RH
   | OpenProblem      -- Open problems
   deriving DecidableEq, Repr, Inhabited
 
-/-- Mathematical domain/tags -/\n\ninductive MathDomain
+/-- Mathematical domain/tags -/
+
+inductive MathDomain
   | NumberTheory
   | Algebra
   | Analysis
@@ -57,7 +65,9 @@ open NumericalVerification RH
   | SylvaTheory
   deriving DecidableEq, Repr, Inhabited
 
-/-- Mathematical query structure -/\n\nstructure MathQuery where
+/-- Mathematical query structure -/
+
+structure MathQuery where
   keywords : List String
   category : QueryCategory
   domain : Option MathDomain
@@ -68,7 +78,9 @@ open NumericalVerification RH
 
 namespace MathQuery
 
-/-- Default query constructor -/\n\ndef default : MathQuery where
+/-- Default query constructor -/
+
+def default : MathQuery where
   keywords := []
   category := .Theorem
   domain := none
@@ -76,20 +88,28 @@ namespace MathQuery
   includeNumerical := false
   precision := none
 
-/-- Create a query from keywords -/\n\ndef fromKeywords (kw : List String) : MathQuery :=
+/-- Create a query from keywords -/
+
+def fromKeywords (kw : List String) : MathQuery :=
   { default with keywords := kw }
 
-/-- Create a theorem query -/\n\ndef theoremQuery (name : String) : MathQuery :=
+/-- Create a theorem query -/
+
+def theoremQuery (name : String) : MathQuery :=
   { default with keywords := [name], category := .Theorem }
 
-/-- Create a numerical verification query -/\n\ndef numericalQuery (target : String) (prec : ℝ) : MathQuery :=
+/-- Create a numerical verification query -/
+
+def numericalQuery (target : String) (prec : ℝ) : MathQuery :=
   { default with 
     keywords := [target], 
     category := .Numerical,
     includeNumerical := true,
     precision := some prec }
 
-/-- Create a proof suggestion query -/\n\ndef proofQuery (theoremName : String) : MathQuery :=
+/-- Create a proof suggestion query -/
+
+def proofQuery (theoremName : String) : MathQuery :=
   { default with 
     keywords := [theoremName], 
     category := .Proof,
@@ -101,7 +121,9 @@ end MathQuery
 -- SECTION 2: THEOREM DATABASE INTERFACE
 -- =====================================================================
 
-/-- Search result from theorem database -/\n\nstructure TheoremResult where
+/-- Search result from theorem database -/
+
+structure TheoremResult where
   name : String
   statement : String
   source : SourceType
@@ -109,7 +131,9 @@ end MathQuery
   hasFormalProof : Bool
   deriving Repr
 
-/-- Theorem database interface -/\n\nstructure TheoremDatabase where
+/-- Theorem database interface -/
+
+structure TheoremDatabase where
   /-- Search for theorems matching query -/
   search : MathQuery → List TheoremResult
   
@@ -124,19 +148,25 @@ end MathQuery
 
 namespace TheoremDatabase
 
-/-- Default empty database -/\n\ndef empty : TheoremDatabase where
+/-- Default empty database -/
+
+def empty : TheoremDatabase where
   search _ := []
   getByName _ := none
   listByDomain _ := []
   exists _ := false
 
-/-- Create a singleton database with one theorem -/\n\ndef singleton (result : TheoremResult) : TheoremDatabase where
+/-- Create a singleton database with one theorem -/
+
+def singleton (result : TheoremResult) : TheoremDatabase where
   search q := if result.name ∈ q.keywords then [result] else []
   getByName name := if name = result.name then some result else none
   listByDomain _ := [result]
   exists name := name = result.name
 
-/-- Merge two databases (left-biased for duplicates) -/\n\ndef merge (db1 db2 : TheoremDatabase) : TheoremDatabase where
+/-- Merge two databases (left-biased for duplicates) -/
+
+def merge (db1 db2 : TheoremDatabase) : TheoremDatabase where
   search q := db1.search q ++ db2.search q
   getByName name := db1.getByName name <|> db2.getByName name
   listByDomain d := db1.listByDomain d ++ db2.listByDomain d
@@ -148,7 +178,9 @@ end TheoremDatabase
 -- SECTION 3: PROOF SUGGESTION ENGINE
 -- =====================================================================
 
-/-- Tactic suggestion types -/\n\ninductive TacticSuggestion
+/-- Tactic suggestion types -/
+
+inductive TacticSuggestion
   | intro          -- Introduction
   | apply          -- Apply a theorem
   | rw             -- Rewrite
@@ -167,14 +199,18 @@ end TheoremDatabase
   | sorry          -- Admit (placeholder)
   deriving DecidableEq, Repr
 
-/-- Proof step suggestion -/\n\nstructure ProofStep where
+/-- Proof step suggestion -/
+
+structure ProofStep where
   tactic : TacticSuggestion
   arguments : List String
   explanation : String
   priority : Nat  -- Higher = more likely to succeed
   deriving Repr
 
-/-- Proof suggestion result -/\n\nstructure ProofSuggestion where
+/-- Proof suggestion result -/
+
+structure ProofSuggestion where
   theoremName : String
   steps : List ProofStep
   estimatedDifficulty : Nat  -- 1-10 scale
@@ -184,21 +220,27 @@ end TheoremDatabase
 
 namespace ProofSuggestion
 
-/-- Empty proof suggestion -/\n\ndef empty (name : String) : ProofSuggestion where
+/-- Empty proof suggestion -/
+
+def empty (name : String) : ProofSuggestion where
   theoremName := name
   steps := []
   estimatedDifficulty := 5
   alternativeApproaches := []
   references := []
 
-/-- Add a step to a proof suggestion -/\n\ndef addStep (ps : ProofSuggestion) (step : ProofStep) : ProofSuggestion where
+/-- Add a step to a proof suggestion -/
+
+def addStep (ps : ProofSuggestion) (step : ProofStep) : ProofSuggestion where
   theoremName := ps.theoremName
   steps := ps.steps ++ [step]
   estimatedDifficulty := ps.estimatedDifficulty
   alternativeApproaches := ps.alternativeApproaches
   references := ps.references
 
-/-- Suggest proof for algebraic identities -/\n\ndef suggestAlgebraicProof (name : String) (isNonlinear : Bool) : ProofSuggestion where
+/-- Suggest proof for algebraic identities -/
+
+def suggestAlgebraicProof (name : String) (isNonlinear : Bool) : ProofSuggestion where
   theoremName := name
   steps := [
     { tactic := .intro, arguments := [], explanation := "Introduce variables", priority := 10 },
@@ -213,7 +255,9 @@ namespace ProofSuggestion
   alternativeApproaches := ["Direct computation", "Induction"]
   references := ["Mathlib.Algebra.Ring.Basic"]
 
-/-- Suggest proof for properties of φ -/\n\ndef suggestPhiProof (name : String) : ProofSuggestion where
+/-- Suggest proof for properties of φ -/
+
+def suggestPhiProof (name : String) : ProofSuggestion where
   theoremName := name
   steps := [
     { tactic := .rw, arguments := ["phi definition"], explanation "Expand φ = (1 + √5)/2", priority := 10 },

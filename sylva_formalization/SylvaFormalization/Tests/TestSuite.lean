@@ -7,7 +7,9 @@ Basic tests for:
 3. Boolean circuit evaluation
 4. CNF formulas
 ================================================================================
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Basic
 import CookLevin
 

@@ -1,7 +1,9 @@
 /-
 Sylva Test Suite - Simplified Version
 Tests module imports and basic definitions
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Basic
 import NumericalZeros
 import RiemannHypothesis

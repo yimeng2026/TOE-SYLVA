@@ -53,7 +53,9 @@ CONCEPT: 证明策略工具箱
 - 复杂证明 → have, calc, induction
 
 ================================================================================
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 
 namespace Sylva.Tutorial.ProvingTechniques
 
@@ -94,7 +96,9 @@ calc
 证明：(a + b)² + (a - b)² = 2(a² + b²)
 
 这个证明展示了 calc 块的典型用法。
--/\n\ntheorem calc_example_1 (a b : ℝ) : (a + b) ^ 2 + (a - b) ^ 2 = 2 * (a ^ 2 + b ^ 2) := by
+-/
+
+theorem calc_example_1 (a b : ℝ) : (a + b) ^ 2 + (a - b) ^ 2 = 2 * (a ^ 2 + b ^ 2) := by
   calc
     (a + b) ^ 2 + (a - b) ^ 2 
         = (a^2 + 2*a*b + b^2) + (a^2 - 2*a*b + b^2) := by ring
@@ -110,17 +114,23 @@ calc
 /-
 🎯 证明：a³ - b³ = (a-b)(a² + ab + b²)
 💡 提示：从右边展开，使用 ring
--/\n\ntheorem exercise_1_1 (a b : ℝ) : a^3 - b^3 = (a - b) * (a^2 + a*b + b^2) := by
+-/
+
+theorem exercise_1_1 (a b : ℝ) : a^3 - b^3 = (a - b) * (a^2 + a*b + b^2) := by
   postulate  -- 练习 1.2：不等式链（难度：⭐⭐⭐）
 /-
 🎯 证明：若 0 < a < b，则 a² < b²
 💡 提示：使用 nlinarith 或分步推导
--/\n\ntheorem exercise_1_2 (a b : ℝ) (ha : 0 < a) (h : a < b) : a^2 < b^2 := by
+-/
+
+theorem exercise_1_2 (a b : ℝ) (ha : 0 < a) (h : a < b) : a^2 < b^2 := by
   postulate  -- 练习 1.3：复杂等式（难度：⭐⭐⭐）
 /-
 🎯 证明黄金比例恒等式：φ⁵ = 5φ + 3
 💡 提示：利用 φ² = φ + 1 反复降次
--/\n\ntheorem exercise_1_3 {φ : ℝ} (hφ : φ^2 = φ + 1) : φ^5 = 5*φ + 3 := by
+-/
+
+theorem exercise_1_3 {φ : ℝ} (hφ : φ^2 = φ + 1) : φ^5 = 5*φ + 3 := by
   postulate  -- ============================================================================
 -- SECTION 2: have 辅助引理
 -- ============================================================================
@@ -157,7 +167,9 @@ have name : statement := by
 证明：对于所有 n ≥ 1，1 + 2 + ... + n = n(n+1)/2
 
 这个证明展示了如何使用 have 来组织归纳证明。
--/\n\ntheorem sum_formula (n : ℕ) : ∑ i in Finset.Icc 1 n, (i : ℝ) = n * (n + 1) / 2 := by
+-/
+
+theorem sum_formula (n : ℕ) : ∑ i in Finset.Icc 1 n, (i : ℝ) = n * (n + 1) / 2 := by
   induction n with
   | zero =>
     -- 基础情况：n = 0
@@ -184,13 +196,17 @@ have name : statement := by
 1. 先证明 a² ≥ 0 和 b² ≥ 0
 2. 然后证明 a² = 0 和 b² = 0
 3. 最后推出 a = 0 和 b = 0
--/\n\ntheorem exercise_2_1 (a b : ℝ) (h : a^2 + b^2 = 0) : a = 0 ∧ b = 0 := by
+-/
+
+theorem exercise_2_1 (a b : ℝ) (h : a^2 + b^2 = 0) : a = 0 ∧ b = 0 := by
   postulate  -- 练习 2.2：多辅助引理（难度：⭐⭐⭐）
 /-
 🎯 证明柯西-施瓦茨不等式的一个特例：
 (a² + b²)(c² + d²) ≥ (ac + bd)²
 💡 提示：展开右边，证明差值非负
--/\n\ntheorem exercise_2_2 (a b c d : ℝ) : (a^2 + b^2) * (c^2 + d^2) ≥ (a*c + b*d)^2 := by
+-/
+
+theorem exercise_2_2 (a b c d : ℝ) : (a^2 + b^2) * (c^2 + d^2) ≥ (a*c + b*d)^2 := by
   postulate  -- ============================================================================
 -- SECTION 3: 反证法
 -- ============================================================================
@@ -243,12 +259,16 @@ example : ¬ ∃ q : ℚ, (q : ℝ) = Real.sqrt 2 := by
 /-
 🎯 证明：若 n² 是偶数，则 n 是偶数（n 为自然数）
 💡 提示：反设 n 是奇数，推出 n² 是奇数，矛盾
--/\n\ntheorem exercise_3_1 (n : ℕ) (h : Even (n^2)) : Even n := by
+-/
+
+theorem exercise_3_1 (n : ℕ) (h : Even (n^2)) : Even n := by
   postulate  -- 练习 3.2：唯一性证明（难度：⭐⭐⭐）
 /-
 🎯 证明：方程 x³ = x 在自然数中只有 x = 0 或 x = 1 的解
 💡 提示：反设 x ≥ 2，证明 x³ > x
--/\n\ntheorem exercise_3_2 (x : ℕ) (h : x^3 = x) : x = 0 ∨ x = 1 := by
+-/
+
+theorem exercise_3_2 (x : ℕ) (h : x^3 = x) : x = 0 ∨ x = 1 := by
   postulate  -- ============================================================================
 -- SECTION 4: 归纳法进阶
 -- ============================================================================
@@ -286,7 +306,9 @@ induction n with
 斐波那契数列：F(0) = 0, F(1) = 1, F(n+2) = F(n) + F(n+1)
 
 证明：F(0) + F(1) + ... + F(n) = F(n+2) - 1
--/\n\ndef fib : ℕ → ℕ
+-/
+
+def fib : ℕ → ℕ
   | 0 => 0
   | 1 => 1
   | n + 2 => fib n + fib (n + 1)

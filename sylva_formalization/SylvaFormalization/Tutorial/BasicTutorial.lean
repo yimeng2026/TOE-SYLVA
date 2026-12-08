@@ -34,7 +34,9 @@ GF(3) = {0, 1, 2} 是一个包含三个元素的有限域。
 🔗 相关资源:
 Mathlib: Mathlib.Data.Fin.Basic
 ================================================================================
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 
 namespace Sylva.Tutorial.Basic
 
@@ -42,7 +44,9 @@ namespace Sylva.Tutorial.Basic
 -- SECTION 1: GF(3) 基础
 -- ============================================================================
 
-/-- GF(3) - 三元素伽罗瓦域 -/\n\nabbrev GF3 := Fin 3
+/-- GF(3) - 三元素伽罗瓦域 -/
+
+abbrev GF3 := Fin 3
 
 namespace GF3
 
@@ -74,7 +78,9 @@ def neg (a : GF3) : GF3 := -a
 - intro: 引入变量
 - fin_cases: 对有限类型进行情况分析
 - <;> : 顺序组合（对每种情况应用后续策略）
--/\n\ntheorem elems : (Finset.univ : Finset GF3) = {0, 1, 2} := by
+-/
+
+theorem elems : (Finset.univ : Finset GF3) = {0, 1, 2} := by
   simp [Finset.ext_iff, GF3]
   intro x
   fin_cases x <;> simp
@@ -87,7 +93,9 @@ def neg (a : GF3) : GF3 := -a
 /-
 🎯 目标：证明 2 + 1 = 0 (mod 3)
 💡 提示：使用 rfl（自反性）直接证明，因为 Fin 3 的加法已经定义好了
--/\n\ntheorem exercise_1_1 : add two one = zero := by
+-/
+
+theorem exercise_1_1 : add two one = zero := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -95,7 +103,9 @@ def neg (a : GF3) : GF3 := -a
 /-
 🎯 目标：证明 2 × 2 = 1 (mod 3)
 💡 提示：同样可以使用 rfl
--/\n\ntheorem exercise_1_2 : mul two two = one := by
+-/
+
+theorem exercise_1_2 : mul two two = one := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -103,7 +113,9 @@ def neg (a : GF3) : GF3 := -a
 /-
 🎯 目标：证明 0 是加法单位元
 💡 提示：使用 intro 引入 a，然后 fin_cases 分析所有情况
--/\n\ntheorem exercise_1_3 (a : GF3) : add a zero = a := by
+-/
+
+theorem exercise_1_3 (a : GF3) : add a zero = a := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -156,7 +168,9 @@ namespace Phi
 - have: 引入辅助引理
 - calc: 链式计算
 - nlinarith: 非线性算术求解器
--/\n\ntheorem phi_sq_eq_phi_add_one : φ ^ 2 = φ + 1 := by
+-/
+
+theorem phi_sq_eq_phi_add_one : φ ^ 2 = φ + 1 := by
   have h1 : Real.sqrt 5 ^ 2 = 5 := Real.sq_sqrt (show 0 ≤ (5 : ℝ) by norm_num)
   have h2 : φ = (1 + Real.sqrt 5) / 2 := rfl
   rw [h2]
@@ -175,7 +189,9 @@ namespace Phi
 使用的策略：
 - Real.sqrt_lt_sqrt: √ 函数的单调性
 - Real.sqrt_one: √1 = 1
--/\n\ntheorem exercise_2_1 : φ > 1 := by
+-/
+
+theorem exercise_2_1 : φ > 1 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -185,7 +201,9 @@ namespace Phi
 💡 提示：既然 φ > 1，那么显然 φ > 0
 使用的策略：
 - linarith: 线性不等式求解
--/\n\ntheorem exercise_2_2 : φ > 0 := by
+-/
+
+theorem exercise_2_2 : φ > 0 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -197,7 +215,9 @@ namespace Phi
 使用的策略：
 - calc: 链式计算
 - rw [phi_sq_eq_phi_add_one]: 使用已证明的引理
--/\n\ntheorem exercise_2_3 : φ ^ 3 = 2 * φ + 1 := by
+-/
+
+theorem exercise_2_3 : φ ^ 3 = 2 * φ + 1 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -230,7 +250,9 @@ noncomputable def D_c : ℝ := φ ^ 4
 使用的策略：
 - calc: 清晰的链式推导
 - ring: 处理环上的代数运算
--/\n\ntheorem D_c_eq : D_c = 3 * φ + 2 := by
+-/
+
+theorem D_c_eq : D_c = 3 * φ + 2 := by
   have h1 : φ ^ 2 = φ + 1 := phi_sq_eq_phi_add_one
   have h4 : φ ^ 3 = 2 * φ + 1 := by
     calc 
@@ -255,7 +277,9 @@ noncomputable def D_c : ℝ := φ ^ 4
 /-
 🎯 目标：将 Phi_c 用 φ 的线性表达式表示
 💡 提示：使用 exercise_2_3 的结果
--/\n\ntheorem exercise_3_1 : Phi_c = 137 * (2 * φ + 1) := by
+-/
+
+theorem exercise_3_1 : Phi_c = 137 * (2 * φ + 1) := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -265,7 +289,9 @@ noncomputable def D_c : ℝ := φ ^ 4
 💡 提示：利用 φ > 0，所以 φ 的任何正次幂都大于 0
 使用的策略：
 - positivity: 自动证明正性
--/\n\ntheorem exercise_3_2 : D_c > 0 := by
+-/
+
+theorem exercise_3_2 : D_c > 0 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -295,13 +321,17 @@ Sylva 框架使用七层架构来描述从基础到复杂的涌现：
 ================================================================================
 -/ 
 
-/-- 七层涌现架构 -/\n\ninductive Level
+/-- 七层涌现架构 -/
+
+inductive Level
   | L0 | L1 | L2 | L3 | L4 | L5 | L6 | L7
   deriving DecidableEq, Inhabited
 
 namespace Level
 
-/-- 将层级转换为自然数 -/\n\ndef toNat : Level → Nat
+/-- 将层级转换为自然数 -/
+
+def toNat : Level → Nat
   | L0 => 0 | L1 => 1 | L2 => 2 | L3 => 3
   | L4 => 4 | L5 => 5 | L6 => 6 | L7 => 7
 

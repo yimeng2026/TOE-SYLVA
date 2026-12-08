@@ -10,7 +10,9 @@
 - 配对对称性表示论
 - Ten-fold way分类
 - 各向异性分析
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Mathlib.RepresentationTheory.Basic
 import Mathlib.RepresentationTheory.Subrepresentation
 import Mathlib.RepresentationTheory.Character
@@ -29,13 +31,17 @@ namespace SuperconductivitySymmetryClassification
    第一部分：晶体结构和对称性基础
    ==========================================-/
 
-/-- 晶体结构定义 - 包含晶格和基元信息 -/\n\nstructure CrystalStructure where
+/-- 晶体结构定义 - 包含晶格和基元信息 -/
+
+structure CrystalStructure where
   latticePoints : Fin 3 → ℝ  -- 晶格矢量 a, b, c
   basisAtoms : List (Fin 3 → ℝ)  -- 基元原子位置
   spaceGroup : Type u  -- 空间群 (通过类型实现)
   deriving Inhabited
 
-/-- 对称性操作类型 -/\n\ninductive SymmetryOperation
+/-- 对称性操作类型 -/
+
+inductive SymmetryOperation
   | identity           -- 恒等操作
   | inversion          -- 反演操作
   | rotation (angle : ℝ) (axis : Fin 3 → ℝ)  -- 旋转操作
@@ -45,39 +51,55 @@ namespace SuperconductivitySymmetryClassification
   | screwRotation (angle : ℝ) (axis : Fin 3 → ℝ) (translation : ℝ)  -- 螺旋旋转
   deriving Inhabited, DecidableEq
 
-/-- 反演对称性判断 -/\n\ndef hasInversionSymmetry (crystal : CrystalStructure) : Prop :=
+/-- 反演对称性判断 -/
+
+def hasInversionSymmetry (crystal : CrystalStructure) : Prop :=
   ∃ op : SymmetryOperation,
     op = SymmetryOperation.inversion ∧
     -- 晶体在反演操作下保持不变
     crystal.spaceGroup = crystal.spaceGroup  -- 简化为空间群不变
 
-/-- 旋转对称性判断 -/\n\ndef hasRotationSymmetry (crystal : CrystalStructure) (n : ℕ) : Prop :=
+/-- 旋转对称性判断 -/
+
+def hasRotationSymmetry (crystal : CrystalStructure) (n : ℕ) : Prop :=
   ∃ op : SymmetryOperation,
     ∃ axis : Fin 3 → ℝ,
       op = SymmetryOperation.rotation (2 * Real.pi / n) axis ∧
       crystal.spaceGroup = crystal.spaceGroup  -- 简化为空间群不变
 
-/-- 四方对称性 - 四重旋转轴 -/\n\ndef hasTetragonalSymmetry (crystal : CrystalStructure) : Prop :=
+/-- 四方对称性 - 四重旋转轴 -/
+
+def hasTetragonalSymmetry (crystal : CrystalStructure) : Prop :=
   hasRotationSymmetry crystal 4
 
-/-- 六方对称性 - 六重旋转轴 -/\n\ndef hasHexagonalSymmetry (crystal : CrystalStructure) : Prop :=
+/-- 六方对称性 - 六重旋转轴 -/
+
+def hasHexagonalSymmetry (crystal : CrystalStructure) : Prop :=
   hasRotationSymmetry crystal 6
 
-/-- 立方对称性 - 立方晶系 -/\n\ndef hasCubicSymmetry (crystal : CrystalStructure) : Prop :=
+/-- 立方对称性 - 立方晶系 -/
+
+def hasCubicSymmetry (crystal : CrystalStructure) : Prop :=
   hasRotationSymmetry crystal 4 ∧
   hasRotationSymmetry crystal 3  -- 立方体有4重和3重轴
 
-/-- 各向异性判断 - 四方各向异性 -/\n\ndef hasTetragonalAnisotropy (crystal : CrystalStructure) : Prop :=
+/-- 各向异性判断 - 四方各向异性 -/
+
+def hasTetragonalAnisotropy (crystal : CrystalStructure) : Prop :=
   hasTetragonalSymmetry crystal
 
-/-- 六角各向异性 -/\n\ndef hasHexagonalAnisotropy (crystal : CrystalStructure) : Prop :=
+/-- 六角各向异性 -/
+
+def hasHexagonalAnisotropy (crystal : CrystalStructure) : Prop :=
   hasHexagonalSymmetry crystal
 
 /- ==========================================
    第二部分：配对对称性的表示论基础
    ==========================================-/
 
-/-- 配对通道类型（角动量量子数） -/\n\ninductive PairingChannel
+/-- 配对通道类型（角动量量子数） -/
+
+inductive PairingChannel
   | sWave    -- L = 0, s波配对
   | pWave    -- L = 1, p波配对 (三重态)
   | dWave    -- L = 2, d波配对 (单态)
@@ -85,18 +107,24 @@ namespace SuperconductivitySymmetryClassification
   | gWave    -- L = 4, g波配对 (单态)
   deriving Inhabited, DecidableEq, Repr
 
-/-- 自旋状态 -/\n\ninductive SpinState
+/-- 自旋状态 -/
+
+inductive SpinState
   | singlet  -- 自旋单态 (S=0)
   | triplet  -- 自旋三重态 (S=1)
   deriving Inhabited, DecidableEq, Repr
 
-/-- 配对态数据结构 -/\n\nstructure PairingState where
+/-- 配对态数据结构 -/
+
+structure PairingState where
   channel : PairingChannel
   spin : SpinState
   irrep : String  -- 不可约表示标记
   deriving Inhabited, DecidableEq
 
-/-- 配对态与晶体对称的兼容性判断 -/\n\ndef PairingState.compatibleWithCrystal (state : PairingState) (crystal : CrystalStructure) : Prop :=
+/-- 配对态与晶体对称的兼容性判断 -/
+
+def PairingState.compatibleWithCrystal (state : PairingState) (crystal : CrystalStructure) : Prop :=
   -- 配对态必须对应晶体点群的某个不可约表示
   -- 具体实现依赖于具体晶体结构
   True  -- 占位符，实际需要根据不可约表示理论实现
@@ -105,13 +133,17 @@ namespace SuperconductivitySymmetryClassification
    第三部分：配对对称性的群论判据
    ==========================================-/
 
-/-- 配对函数类型 - 波函数形式的配对 -/\n\ndef PairingFunction := Fin 3 → ℝ → ℝ  -- 波矢k → 配对振幅
+/-- 配对函数类型 - 波函数形式的配对 -/
+
+def PairingFunction := Fin 3 → ℝ → ℝ  -- 波矢k → 配对振幅
 
 /-- 比例关系：f ∝ g 表示 f 与 g 成正比 -/
 def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
   ∃ c : ℝ, c ≠ 0 ∧ ∀ x y, f x y = c * g x y
 
-/-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
+/-- 配对对称性变换 - 在群操作下的行为 -/
+
+def applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
   | SymmetryOperation.inversion =>
       fun k r => ψ k (-r)
@@ -123,7 +155,9 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
       fun k r => ψ k (-r)
   | _ => ψ
 
-/-- 偶宇称配对 (s波, d波, g波...) -/\n\ndef isEvenParityPairing (state : PairingState) : Bool :=
+/-- 偶宇称配对 (s波, d波, g波...) -/
+
+def isEvenParityPairing (state : PairingState) : Bool :=
   match state.channel with
   | PairingChannel.sWave => true
   | PairingChannel.pWave => false
@@ -131,10 +165,14 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
   | PairingChannel.fWave => false
   | PairingChannel.gWave => true
 
-/-- 奇宇称配对 (p波, f波...) -/\n\ndef isOddParityPairing (state : PairingState) : Bool :=
+/-- 奇宇称配对 (p波, f波...) -/
+
+def isOddParityPairing (state : PairingState) : Bool :=
   !isEvenParityPairing state
 
-/-- 配对态在反演下的性质 -/\n\ndef pairingParityUnderInversion (state : PairingState) : ℤ :=
+/-- 配对态在反演下的性质 -/
+
+def pairingParityUnderInversion (state : PairingState) : ℤ :=
   if isEvenParityPairing state then 1 else -1
 
 /- ==========================================
@@ -144,7 +182,9 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 /-- s波配对判据：
     1. 偶宇称
     2. 各向同性（球形对称）
-    3. 自旋单态 -/\n\ndef isSWavePairing (ψ : PairingFunction) (state : PairingState) : Prop :=
+    3. 自旋单态 -/
+
+def isSWavePairing (ψ : PairingFunction) (state : PairingState) : Prop :=
   state.channel = PairingChannel.sWave ∧
   state.spin = SpinState.singlet ∧
   isEvenParityPairing state = true
@@ -152,7 +192,9 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 /-- p波配对判据：
     1. 奇宇称
     2. 三重态配对
-    3. 矢量表示（p_x, p_y, p_z）-/\n\ndef isPWavePairing (ψ : PairingFunction) (state : PairingState) : Prop :=
+    3. 矢量表示（p_x, p_y, p_z）-/
+
+def isPWavePairing (ψ : PairingFunction) (state : PairingState) : Prop :=
   state.channel = PairingChannel.pWave ∧
   state.spin = SpinState.triplet ∧
   isOddParityPairing state = true
@@ -160,7 +202,9 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 /-- d波配对判据：
     1. 偶宇称
     2. 自旋单态
-    3. 五重简并（d_xy, d_xz, d_yz, d_x²-y², d_3z²-r²）-/\n\ndef isDWavePairing (ψ : PairingFunction) (state : PairingState) : Prop :=
+    3. 五重简并（d_xy, d_xz, d_yz, d_x²-y², d_3z²-r²）-/
+
+def isDWavePairing (ψ : PairingFunction) (state : PairingState) : Prop :=
   state.channel = PairingChannel.dWave ∧
   state.spin = SpinState.singlet ∧
   isEvenParityPairing state = true
@@ -168,7 +212,9 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 /-- f波配对判据：
     1. 奇宇称
     2. 自旋三重态
-    3. 七重简并 -/\n\ndef isFWavePairing (ψ : PairingFunction) (state : PairingState) : Prop :=
+    3. 七重简并 -/
+
+def isFWavePairing (ψ : PairingFunction) (state : PairingState) : Prop :=
   state.channel = PairingChannel.fWave ∧
   state.spin = SpinState.triplet ∧
   isOddParityPairing state = true
@@ -177,31 +223,41 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
    第五部分：Ten-Fold Way分类理论
    ==========================================-/
 
-/-- 费米面维度 -/\n\ninductive FermiSurfaceDimension
+/-- 费米面维度 -/
+
+inductive FermiSurfaceDimension
   | zeroD  -- 0维：量子点
   | oneD   -- 1维：量子线
   | twoD   -- 2维：量子阱
   | threeD -- 3维：体材料
   deriving Inhabited, DecidableEq
 
-/-- 时间反演对称性类型 -/\n\ninductive TimeReversalSymmetry
+/-- 时间反演对称性类型 -/
+
+inductive TimeReversalSymmetry
   | preserved   -- 时间反演对称性保持 (T² = +1)
   | broken      -- 时间反演对称性破缺
   | withSpin    -- 考虑自旋的时间反演 (T² = -1 for spin-1/2)
   deriving Inhabited, DecidableEq
 
-/-- 粒子-空穴对称性类型 -/\n\ninductive ParticleHoleSymmetry
+/-- 粒子-空穴对称性类型 -/
+
+inductive ParticleHoleSymmetry
   | preserved   -- 粒子-空穴对称性保持
   | broken      -- 粒子-空穴对称性破缺
   | constrained -- 特定约束下的粒子-空穴对称
   deriving Inhabited, DecidableEq
 
-/-- 手征对称性类型 -/\n\ninductive ChiralSymmetry
+/-- 手征对称性类型 -/
+
+inductive ChiralSymmetry
   | present     -- 手征对称性存在
   | absent      -- 手征对称性不存在
   deriving Inhabited, DecidableEq
 
-/-- Ten-fold way分类类别 - 10个Altland-Zirnbauer类 -/\n\ninductive TenFoldClass
+/-- Ten-fold way分类类别 - 10个Altland-Zirnbauer类 -/
+
+inductive TenFoldClass
   | chIsing   -- Class A: 无时间反演、无粒子-空穴、无手征
   | aIII      -- Class AIII: 无时间反演、无粒子-空穴、有手征
   | ai        -- Class AI: 有T, T²=+1, 无PH
@@ -214,7 +270,9 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
   | ci        -- Class CI: 有T, T²=+1, 有PH, PH²=-1, 有手征
   deriving Inhabited, DecidableEq, Repr
 
-/-- 获取Ten-Fold Way类的对称性特征 -/\n\ndef TenFoldClass.symmetries (c : TenFoldClass) :
+/-- 获取Ten-Fold Way类的对称性特征 -/
+
+def TenFoldClass.symmetries (c : TenFoldClass) :
     TimeReversalSymmetry × ParticleHoleSymmetry × ChiralSymmetry :=
   match c with
   | TenFoldClass.chIsing =>
