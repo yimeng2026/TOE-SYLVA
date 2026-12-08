@@ -12,7 +12,9 @@ Sylva 代码示例集
 
 作者: Sylva Tutorial
 版本: 0.1.0
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 import Basic
 import RiemannHypothesis
 import Complexity
