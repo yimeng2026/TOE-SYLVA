@@ -20,7 +20,9 @@ the system pays to achieve the paired ground state.
 ================================================================================
 DEPENDENCIES: Basic.lean (for φ, Debt structure, and foundational types)
 ================================================================================
--/\n\nimport Mathlib
+-/
+
+import Mathlib
 
 namespace Sylva
 
@@ -49,9 +51,13 @@ theorem phi_pos : φ > 0 := by linarith [phi_gt_one]
 -- SECTION 1: Many-Body System Foundation
 -- ============================================
 
-/-- Site index for lattice models - can be finite or infinite -/\n\nabbrev Site := ℤ
+/-- Site index for lattice models - can be finite or infinite -/
 
-/-- Spin index: Up (↑) or Down (↓) -/\n\ninductive Spin
+abbrev Site := ℤ
+
+/-- Spin index: Up (↑) or Down (↓) -/
+
+inductive Spin
   | up | down
   deriving DecidableEq, Inhabited, Fintype
 
@@ -73,25 +79,35 @@ theorem opposite_ne_self (s : Spin) : s.opposite ≠ s := by
 
 end Spin
 
-/-- Fermion creation/annihilation operator index -/\n\nstructure FermionIndex where
+/-- Fermion creation/annihilation operator index -/
+
+structure FermionIndex where
   site : Site
   spin : Spin
   deriving DecidableEq, Inhabited
 
-/-- Momentum space index -/\n\nabbrev Momentum := ℝ
+/-- Momentum space index -/
+
+abbrev Momentum := ℝ
 
 /-- Energy dispersion relation: ε(k) for free electrons -/
 noncomputable def freeElectronDispersion (k : Momentum) (m : ℝ) (ħ : ℝ) : ℝ :=
   (ħ ^ 2) * (k ^ 2) / (2 * m)
 
-/-- Fermi energy at zero temperature -/\n\nstructure FermiEnergy where
+/-- Fermi energy at zero temperature -/
+
+structure FermiEnergy where
   value : ℝ
   positive : value > 0
 
-/-- Chemical potential μ -/\n\nstructure ChemicalPotential where
+/-- Chemical potential μ -/
+
+structure ChemicalPotential where
   value : ℝ
 
-/-- Temperature in energy units (k_B T) -/\n\nstructure Temperature where
+/-- Temperature in energy units (k_B T) -/
+
+structure Temperature where
   value : ℝ
   nonneg : value ≥ 0
 
@@ -99,7 +115,9 @@ noncomputable def freeElectronDispersion (k : Momentum) (m : ℝ) (ħ : ℝ) : �
 -- SECTION 2: Hubbard Model Formalization
 -- ============================================
 
-/-- Hubbard model parameters -/\n\nstructure HubbardParams where
+/-- Hubbard model parameters -/
+
+structure HubbardParams where
   t : ℝ  -- Hopping parameter
   U : ℝ  -- On-site interaction (U > 0 for repulsion, U < 0 for attraction)
   μ : ChemicalPotential  -- Chemical potential
@@ -107,36 +125,54 @@ noncomputable def freeElectronDispersion (k : Momentum) (m : ℝ) (ħ : ℝ) : �
   -- Physical constraints
   hopping_pos : t > 0
 
-/-- The kinetic energy term coefficient -/\n\ndef HubbardParams.hoppingCoeff (p : HubbardParams) : ℝ := p.t
+/-- The kinetic energy term coefficient -/
 
-/-- The interaction strength -/\n\ndef HubbardParams.interaction (p : HubbardParams) : ℝ := p.U
+def HubbardParams.hoppingCoeff (p : HubbardParams) : ℝ := p.t
+
+/-- The interaction strength -/
+
+def HubbardParams.interaction (p : HubbardParams) : ℝ := p.U
 
 /-- Low-energy effective theory parameter: ratio U/t -/
 noncomputable def HubbardParams.couplingRatio (p : HubbardParams) : ℝ := p.U / p.t
 
-/-- Strong coupling regime: |U| >> t -/\n\ndef HubbardParams.isStrongCoupling (p : HubbardParams) : Prop :=
+/-- Strong coupling regime: |U| >> t -/
+
+def HubbardParams.isStrongCoupling (p : HubbardParams) : Prop :=
   |p.U| > 10 * p.t
 
-/-- Weak coupling regime: |U| << t -/\n\ndef HubbardParams.isWeakCoupling (p : HubbardParams) : Prop :=
+/-- Weak coupling regime: |U| << t -/
+
+def HubbardParams.isWeakCoupling (p : HubbardParams) : Prop :=
   |p.U| < 0.1 * p.t
 
-/-- Attractive interaction (necessary for s-wave pairing) -/\n\ndef HubbardParams.isAttractive (p : HubbardParams) : Prop :=
+/-- Attractive interaction (necessary for s-wave pairing) -/
+
+def HubbardParams.isAttractive (p : HubbardParams) : Prop :=
   p.U < 0
 
-/-- The Hubbard Hamiltonian density at a single site -/\n\ndef hubbardLocalHamiltonian (n_up n_down : ℝ) (U : ℝ) : ℝ :=
+/-- The Hubbard Hamiltonian density at a single site -/
+
+def hubbardLocalHamiltonian (n_up n_down : ℝ) (U : ℝ) : ℝ :=
   U * n_up * n_down
 
-/-- Kinetic energy contribution from hopping between sites i and j -/\n\ndef hubbardHoppingTerm (c_dagger_i c_j : Complex) (t : Real) : Complex :=
+/-- Kinetic energy contribution from hopping between sites i and j -/
+
+def hubbardHoppingTerm (c_dagger_i c_j : Complex) (t : Real) : Complex :=
   -t * c_dagger_i * c_j
 
 /-- Low-energy effective Hamiltonian: At the Fermi surface, only states
-    within energy cutoff Lambda contribute -/\n\nstructure LowEnergyEffectiveTheory where
+    within energy cutoff Lambda contribute -/
+
+structure LowEnergyEffectiveTheory where
   cutoff : ℝ  -- Energy cutoff
   params : HubbardParams
   cutoff_pos : cutoff > 0
   cutoff_valid : cutoff < |params.U|
 
-/-- Fermi surface: states with |ε(k) - μ| < Λ -/\n\ndef fermiSurface (μ : ℝ) (Λ : ℝ) : Set Momentum :=
+/-- Fermi surface: states with |ε(k) - μ| < Λ -/
+
+def fermiSurface (μ : ℝ) (Λ : ℝ) : Set Momentum :=
   {k | |freeElectronDispersion k 1 1 - μ| < Λ}
 
 /-- The density of states at Fermi level -/
@@ -148,12 +184,16 @@ noncomputable def densityOfStates (μ : ℝ) : ℝ :=
 -- SECTION 3: Pairing Theory Foundation
 -- ============================================
 
-/-- Pairing amplitude: the order parameter for superconductivity -/\n\nstructure PairingAmplitude where
+/-- Pairing amplitude: the order parameter for superconductivity -/
+
+structure PairingAmplitude where
   value : ℂ
 
 def PairingAmplitude.zero : PairingAmplitude := ⟨0⟩
 
-/-- The BCS gap parameter Δ -/\n\nstructure BCSGap where
+/-- The BCS gap parameter Δ -/
+
+structure BCSGap where
   amplitude : PairingAmplitude
   -- Self-consistency condition
   isSelfConsistent : Prop
@@ -188,7 +228,9 @@ noncomputable def bcsCoherenceFactorV (ε_k : ℝ) (E_k : ℝ) : ℝ :=
 -- SECTION 4: Cooper Pair Formalization
 -- ============================================
 
-/-- Cooper pair: two fermions with opposite spin and momentum -/\n\nstructure CooperPair where
+/-- Cooper pair: two fermions with opposite spin and momentum -/
+
+structure CooperPair where
   k : Momentum  -- Center of mass momentum
   k1 : Momentum  -- Relative momentum of particle 1
   k2 : Momentum  -- Relative momentum of particle 2
