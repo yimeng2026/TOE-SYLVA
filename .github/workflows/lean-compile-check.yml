@@ -1,0 +1,99 @@
+name: lean-compile-check
+
+# Real compilation gate. The existing sorry-audit only greps for the token `sorry`;
+# this workflow instead asks Lean itself whether the files are accepted.
+#
+# Drop-in for TOE-SYLVA at sylva_formalization/SylvaFormalization.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-compile-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compile:
+    name: lake build with mathlib cache
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: sylva_formalization/SylvaFormalization
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pinned Lean toolchain via elan
+        uses: leanprover/lean-action@v1
+        with:
+          use-github-cache: false
+
+      - name: Fetch dependencies declared in lakefile
+        run: lake update
+
+      - name: Download mathlib build cache
+        # If this step fails, the job must fail loudly rather than silently skip
+        # verification - a green run here means the oleans really were fetched.
+        run: lake exe cache get
+
+      - name: Build the curated roots
+        run: lake build
+
+      - name: Report axiom footprint of core modules
+        run: |
+          echo "printing axioms for modules that are expected to be axiom-clean"
+          for f in Sylva_CHSHCore.lean Causality.lean ReplicatorCore.lean; do
+            if [ -f "$f" ]; then
+              echo "--- $f ---"
+              grep -n "#print axioms" "$f" || echo "no #print axioms directive found"
+            fi
+          done
+
+  syntax-census:
+    name: Parse-only census over all lean files
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Count structural defects
+        run: |
+          python3 - <<'PY'
+          import os, re, json
+          ROOT = "sylva_formalization/SylvaFormalization"
+          EX = {"mathlib4_extracted", "archive", ".lake", "_lake", "__pycache__"}
+          esc = re.compile(r"-/\\n")
+          glued = re.compile(r"\S.*\bimport\b")
+          impt = re.compile(r"(?m)^([^\n]*\bimport\b[^\n]*)$")
+          n = empty = esc_n = glue_n = 0
+          for dp, ds, fns in os.walk(ROOT):
+              ds[:] = [d for d in ds if d not in EX]
+              for fn in fns:
+                  if not fn.endswith(".lean"):
+                      continue
+                  p = os.path.join(dp, fn)
+                  try:
+                      t = open(p, encoding="utf-8", errors="replace").read()
+                  except OSError:
+                      continue
+                  n += 1
+                  if not t.strip():
+                      empty += 1
+                      continue
+                  h = t[:8000]
+                  if esc.search(h):
+                      esc_n += 1
+                  if any(glued.search(l) for l in impt.findall(h)):
+                      glue_n += 1
+          print(json.dumps({"lean_files": n, "empty_files": empty,
+                            "escaped_newline_files": esc_n, "glued_import_files": glue_n}))
+          PY
