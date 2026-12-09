@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Basic Counting Principles
 -- ============================================================================
 
-/-- **Basic Counting Principles**: The fundamental principles of combinatorics are the sum, product, and bijection principles. -/
+--  **Basic Counting Principles**: The fundamental principles of combinatorics are the sum, product, and bijection principles. 
 
 /-- **CountingPrinciples**: Basic Counting Principles structure. -/
 structure CountingPrinciples where
@@ -40,7 +40,7 @@ theorem pigeonhole_principle : True := trivial
 -- Section 2: Generating Functions
 -- ============================================================================
 
-/-- **Generating Functions**: Generating functions encode sequences as power series — they turn counting into algebra. -/
+--  **Generating Functions**: Generating functions encode sequences as power series — they turn counting into algebra. 
 
 /-- **GeneratingFunction**: Generating Functions structure. -/
 structure GeneratingFunction where
@@ -57,7 +57,7 @@ theorem exponential_generating_function : True := trivial
 -- Section 3: Algebraic Combinatorics
 -- ============================================================================
 
-/-- **Algebraic Combinatorics**: Algebraic combinatorics applies algebraic structures to combinatorial problems — symmetric functions, Young tableaux. -/
+--  **Algebraic Combinatorics**: Algebraic combinatorics applies algebraic structures to combinatorial problems — symmetric functions, Young tableaux. 
 
 /-- **AlgebraicCombinatorics**: Algebraic Combinatorics structure. -/
 structure AlgebraicCombinatorics where
@@ -74,7 +74,7 @@ theorem hook_length_formula : True := trivial
 -- Section 4: Species and Combinatorial Structures
 -- ============================================================================
 
-/-- **Species and Combinatorial Structures**: Joyal's species formalize combinatorial structures as functors on the groupoid of finite sets. -/
+--  **Species and Combinatorial Structures**: Joyal's species formalize combinatorial structures as functors on the groupoid of finite sets. 
 
 /-- **CombinatorialSpecies**: Species and Combinatorial Structures structure. -/
 structure CombinatorialSpecies where
@@ -91,7 +91,7 @@ theorem species_derivative : True := trivial
 -- Section 5: Graph Enumeration
 -- ============================================================================
 
-/-- **Graph Enumeration**: Graph enumeration counts graphs with various properties — it uses exponential generating functions and Pólya theory. -/
+--  **Graph Enumeration**: Graph enumeration counts graphs with various properties — it uses exponential generating functions and Pólya theory. 
 
 /-- **GraphEnumeration**: Graph Enumeration structure. -/
 structure GraphEnumeration where
@@ -108,7 +108,7 @@ theorem polya_enumeration_theorem : True := trivial
 -- Section 6: q-Analogues and Partition Theory
 -- ============================================================================
 
-/-- **q-Analogues and Partition Theory**: q-analogues generalize classical results by introducing a parameter q — they connect to partition theory. -/
+--  **q-Analogues and Partition Theory**: q-analogues generalize classical results by introducing a parameter q — they connect to partition theory. 
 
 /-- **QAnalogue**: q-Analogues and Partition Theory structure. -/
 structure QAnalogue where

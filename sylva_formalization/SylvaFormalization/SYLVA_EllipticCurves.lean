@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Basic Theory
 -- ============================================================================
 
-/-- **Basic Theory**: Foundations of elliptic curve theory. -/
+--  **Basic Theory**: Foundations of elliptic curve theory. 
 
 /-- **Theorem**: Weierstrass equations and their normal forms. -/
 theorem weierstrass_equations : True := trivial
@@ -41,7 +41,7 @@ theorem endomorphism_ring : True := trivial
 -- Section 2: Arithmetic of Elliptic Curves
 -- ============================================================================
 
-/-- **Arithmetic of Elliptic Curves**: Number-theoretic properties. -/
+--  **Arithmetic of Elliptic Curves**: Number-theoretic properties. 
 
 /-- **Theorem**: Mordell-Weil theorem: E(Q) finitely generated. -/
 theorem mordell_weil : True := trivial
@@ -59,7 +59,7 @@ theorem integral_points : True := trivial
 -- Section 3: Modularity
 -- ============================================================================
 
-/-- **Modularity**: Connection to modular forms. -/
+--  **Modularity**: Connection to modular forms. 
 
 /-- **Theorem**: Every elliptic curve over Q is modular. -/
 theorem modularity_theorem : True := trivial
@@ -77,7 +77,7 @@ theorem wiles_proof : True := trivial
 -- Section 4: Elliptic Curve Cryptography
 -- ============================================================================
 
-/-- **Elliptic Curve Cryptography**: Applications to cryptography. -/
+--  **Elliptic Curve Cryptography**: Applications to cryptography. 
 
 /-- **Theorem**: Elliptic Curve Diffie-Hellman key exchange. -/
 theorem ecdh_protocol : True := trivial
@@ -95,7 +95,7 @@ theorem pairing_based : True := trivial
 -- Section 5: Complex Multiplication
 -- ============================================================================
 
-/-- **Complex Multiplication**: CM theory for elliptic curves. -/
+--  **Complex Multiplication**: CM theory for elliptic curves. 
 
 /-- **Theorem**: CM: End(E) is larger than Z. -/
 theorem cm_definition : True := trivial
@@ -113,7 +113,7 @@ theorem cm_and_l_functions : True := trivial
 -- Section 6: Arithmetic Geometry
 -- ============================================================================
 
-/-- **Arithmetic Geometry**: Geometric aspects. -/
+--  **Arithmetic Geometry**: Geometric aspects. 
 
 /-- **Theorem**: Neron models for elliptic curves over local fields. -/
 theorem neron_models : True := trivial

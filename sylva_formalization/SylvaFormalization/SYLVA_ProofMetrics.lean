@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Rigor Metrics
 -- ============================================================================
 
-/-- **Rigor Metrics**: Metrics measuring proof rigor. -/
+--  **Rigor Metrics**: Metrics measuring proof rigor. 
 
 /-- **Theorem**: Ratio of trivial proofs. -/
 theorem TrivialRatio : True := trivial
@@ -40,7 +40,7 @@ theorem RigorScore : True := trivial
 -- Section 2: Complexity Metrics
 -- ============================================================================
 
-/-- **Complexity Metrics**: Metrics measuring proof complexity. -/
+--  **Complexity Metrics**: Metrics measuring proof complexity. 
 
 /-- **Theorem**: Proof length (lines). -/
 theorem ProofLength : True := trivial
@@ -58,7 +58,7 @@ theorem DependencyDepth : True := trivial
 -- Section 3: Coverage Metrics
 -- ============================================================================
 
-/-- **Coverage Metrics**: Metrics measuring theorem coverage. -/
+--  **Coverage Metrics**: Metrics measuring theorem coverage. 
 
 /-- **Theorem**: Theorem coverage ratio. -/
 theorem TheoremCoverage : True := trivial
@@ -76,7 +76,7 @@ theorem ResearchProblemCoverage : True := trivial
 -- Section 4: Quality Metrics
 -- ============================================================================
 
-/-- **Quality Metrics**: Metrics measuring overall quality. -/
+--  **Quality Metrics**: Metrics measuring overall quality. 
 
 /-- **Theorem**: Maintainability index. -/
 theorem Maintainability : True := trivial
@@ -94,7 +94,7 @@ theorem Consistency : True := trivial
 -- Section 5: Evolution Metrics
 -- ============================================================================
 
-/-- **Evolution Metrics**: Metrics tracking evolution over time. -/
+--  **Evolution Metrics**: Metrics tracking evolution over time. 
 
 /-- **Theorem**: Growth rate of theorems. -/
 theorem GrowthRate : True := trivial
@@ -112,7 +112,7 @@ theorem QualityTrend : True := trivial
 -- Section 6: Comparison Metrics
 -- ============================================================================
 
-/-- **Comparison Metrics**: Metrics for comparing with other formalizations. -/
+--  **Comparison Metrics**: Metrics for comparing with other formalizations. 
 
 /-- **Theorem**: Comparison with Mathlib. -/
 theorem MathlibComparison : True := trivial
@@ -130,7 +130,7 @@ theorem BenchmarkScore : True := trivial
 -- Section 7: Automated Metrics
 -- ============================================================================
 
-/-- **Automated Metrics**: Automatically computed metrics. -/
+--  **Automated Metrics**: Automatically computed metrics. 
 
 /-- **Theorem**: Automated rigor check. -/
 theorem AutomatedRigorCheck : True := trivial
@@ -148,7 +148,7 @@ theorem CI_Metrics : True := trivial
 -- Section 8: Reporting
 -- ============================================================================
 
-/-- **Reporting**: Reporting and visualization of metrics. -/
+--  **Reporting**: Reporting and visualization of metrics. 
 
 /-- **Theorem**: Metrics report generation. -/
 theorem MetricsReport : True := trivial

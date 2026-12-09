@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Automorphic Forms
 -- ============================================================================
 
-/-- **Automorphic Forms**: Automorphic forms are generalizations of modular forms to higher-rank groups. -/
+--  **Automorphic Forms**: Automorphic forms are generalizations of modular forms to higher-rank groups. 
 
 /-- **Theorem**: Automorphic forms are functions on G(Q)\G(A) satisfying transformation properties. -/
 theorem automorphic_form_definition : True := trivial
@@ -41,7 +41,7 @@ theorem cusp_forms : True := trivial
 -- Section 2: Galois Representations
 -- ============================================================================
 
-/-- **Galois Representations**: Galois representations encode arithmetic information of number fields. -/
+--  **Galois Representations**: Galois representations encode arithmetic information of number fields. 
 
 /-- **Theorem**: A Galois representation is a continuous homomorphism from Gal(Qbar/Q) to GL_n. -/
 theorem galois_rep_definition : True := trivial
@@ -59,7 +59,7 @@ theorem local_langlands : True := trivial
 -- Section 3: L-Functions
 -- ============================================================================
 
-/-- **L-Functions**: L-functions generalize the Riemann zeta function. -/
+--  **L-Functions**: L-functions generalize the Riemann zeta function. 
 
 /-- **Theorem**: L-functions are Dirichlet series with Euler products. -/
 theorem l_function_definition : True := trivial
@@ -77,7 +77,7 @@ theorem special_values : True := trivial
 -- Section 4: Reciprocity Laws
 -- ============================================================================
 
-/-- **Reciprocity Laws**: Reciprocity laws connect Galois representations to automorphic forms. -/
+--  **Reciprocity Laws**: Reciprocity laws connect Galois representations to automorphic forms. 
 
 /-- **Theorem**: Langlands reciprocity: every Galois rep comes from an automorphic form. -/
 theorem langlands_reciprocity : True := trivial
@@ -95,7 +95,7 @@ theorem serre_conjecture : True := trivial
 -- Section 5: Geometric Langlands
 -- ============================================================================
 
-/-- **Geometric Langlands**: Geometric Langlands program replaces number fields by function fields. -/
+--  **Geometric Langlands**: Geometric Langlands program replaces number fields by function fields. 
 
 /-- **Theorem**: Geometric Langlands relates D-modules to l-adic sheaves. -/
 theorem geometric_langlands_statement : True := trivial
@@ -113,7 +113,7 @@ theorem kapustin_witten : True := trivial
 -- Section 6: The Fontaine-Mazur Conjecture
 -- ============================================================================
 
-/-- **The Fontaine-Mazur Conjecture**: Fontaine-Mazur characterizes geometric Galois representations. -/
+--  **The Fontaine-Mazur Conjecture**: Fontaine-Mazur characterizes geometric Galois representations. 
 
 /-- **Theorem**: Geometric Galois reps are exactly those from geometry. -/
 theorem fontaine_mazur_conjecture : True := trivial

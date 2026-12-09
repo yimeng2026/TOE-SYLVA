@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Internal Consistency
 -- ============================================================================
 
-/-- **Internal Consistency**: Internal consistency checks within SYLVA. -/
+--  **Internal Consistency**: Internal consistency checks within SYLVA. 
 
 /-- **Theorem**: Module-to-module consistency. -/
 theorem ModuleConsistency : True := trivial
@@ -40,7 +40,7 @@ theorem NotationConsistency : True := trivial
 -- Section 2: Cross-Domain Validation
 -- ============================================================================
 
-/-- **Cross-Domain Validation**: Validation across different domains. -/
+--  **Cross-Domain Validation**: Validation across different domains. 
 
 /-- **Theorem**: Physics-math validation. -/
 theorem PhysicsMathValidation : True := trivial
@@ -58,7 +58,7 @@ theorem PhysicsPhilosophyValidation : True := trivial
 -- Section 3: Methodological Cross-Check
 -- ============================================================================
 
-/-- **Methodological Cross-Check**: Cross-checking with different methods. -/
+--  **Methodological Cross-Check**: Cross-checking with different methods. 
 
 /-- **Theorem**: Analytical vs numerical. -/
 theorem AnalyticalNumerical : True := trivial
@@ -76,7 +76,7 @@ theorem MicroscopicMacroscopic : True := trivial
 -- Section 4: Historical Validation
 -- ============================================================================
 
-/-- **Historical Validation**: Validation against historical data. -/
+--  **Historical Validation**: Validation against historical data. 
 
 /-- **Theorem**: Historical predictions check. -/
 theorem HistoricalPredictions : True := trivial
@@ -94,7 +94,7 @@ theorem TheoryEvolution : True := trivial
 -- Section 5: Comparative Validation
 -- ============================================================================
 
-/-- **Comparative Validation**: Comparison with other frameworks. -/
+--  **Comparative Validation**: Comparison with other frameworks. 
 
 /-- **Theorem**: String theory comparison. -/
 theorem StringTheoryComparison : True := trivial
@@ -112,7 +112,7 @@ theorem StandardModelComparison : True := trivial
 -- Section 6: Statistical Validation
 -- ============================================================================
 
-/-- **Statistical Validation**: Statistical validation methods. -/
+--  **Statistical Validation**: Statistical validation methods. 
 
 /-- **Theorem**: Bayesian model comparison. -/
 theorem BayesianModelComparison : True := trivial
@@ -130,7 +130,7 @@ theorem BootstrapMethods : True := trivial
 -- Section 7: Robustness Analysis
 -- ============================================================================
 
-/-- **Robustness Analysis**: Robustness of SYLVA to assumptions. -/
+--  **Robustness Analysis**: Robustness of SYLVA to assumptions. 
 
 /-- **Theorem**: Assumption sensitivity. -/
 theorem AssumptionSensitivity : True := trivial
@@ -148,7 +148,7 @@ theorem PredictiveRobustness : True := trivial
 -- Section 8: Meta-Validation
 -- ============================================================================
 
-/-- **Meta-Validation**: Meta-level validation of the validation process. -/
+--  **Meta-Validation**: Meta-level validation of the validation process. 
 
 /-- **Theorem**: Validation of validation. -/
 theorem ValidationOfValidation : True := trivial

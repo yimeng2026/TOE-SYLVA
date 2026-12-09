@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Monoidal Categories
 -- ============================================================================
 
-/-- **Monoidal Categories**: A monoidal category (C, ⊗, I) has a tensor product ⊗ and unit object I, with associativity and unit constraints. -/
+--  **Monoidal Categories**: A monoidal category (C, ⊗, I) has a tensor product ⊗ and unit object I, with associativity and unit constraints. 
 
 /-- **Theorem**: Monoidal category (C, ⊗, I) with associator α and unitors λ, ρ. -/
 theorem monoidal_category_definition : True := trivial
@@ -35,7 +35,7 @@ theorem mac_lane_coherence : True := trivial
 -- Section 2: Braided Categories
 -- ============================================================================
 
-/-- **Braided Categories**: A braided monoidal category has natural isomorphisms c_{X,Y}: X⊗Y → Y⊗X satisfying the hexagon axioms, generalizing symmetry. -/
+--  **Braided Categories**: A braided monoidal category has natural isomorphisms c_{X,Y}: X⊗Y → Y⊗X satisfying the hexagon axioms, generalizing symmetry. 
 
 /-- **Theorem**: Braiding c satisfies hexagon axioms with associator. -/
 theorem braided_hexagon : True := trivial
@@ -47,7 +47,7 @@ theorem yang_baxter_equation : True := trivial
 -- Section 3: Fusion Categories
 -- ============================================================================
 
-/-- **Fusion Categories**: A fusion category is a semisimple rigid monoidal category with finitely many simple objects and finite-dimensional Hom spaces. -/
+--  **Fusion Categories**: A fusion category is a semisimple rigid monoidal category with finitely many simple objects and finite-dimensional Hom spaces. 
 
 /-- **Theorem**: Fusion category is semisimple with finitely many simples. -/
 theorem fusion_category_semisimple : True := trivial
@@ -59,7 +59,7 @@ theorem pivotal_structure : True := trivial
 -- Section 4: Pivotal and Spherical Structures
 -- ============================================================================
 
-/-- **Pivotal and Spherical Structures**: A pivotal structure gives natural isomorphisms X ≅ X**, and sphericality requires left and right traces to coincide. -/
+--  **Pivotal and Spherical Structures**: A pivotal structure gives natural isomorphisms X ≅ X**, and sphericality requires left and right traces to coincide. 
 
 /-- **Theorem**: Spherical: left trace = right trace. -/
 theorem spherical_trace_equality : True := trivial
@@ -71,7 +71,7 @@ theorem mtc_nondegenerate_s : True := trivial
 -- Section 5: Modular Tensor Categories
 -- ============================================================================
 
-/-- **Modular Tensor Categories**: A modular tensor category (MTC) is a ribbon fusion category with non-degenerate S-matrix, giving rise to 3D TQFT. -/
+--  **Modular Tensor Categories**: A modular tensor category (MTC) is a ribbon fusion category with non-degenerate S-matrix, giving rise to 3D TQFT. 
 
 /-- **Theorem**: Modular tensor category gives 3D TQFT (Reshetikhin-Turaev). -/
 theorem mtc_gives_tqft : True := trivial
@@ -80,7 +80,7 @@ theorem mtc_gives_tqft : True := trivial
 -- Section 6: Quantum Group Representations
 -- ============================================================================
 
-/-- **Quantum Group Representations**: Representations of quantum groups U_q(g) at roots of unity form modular tensor categories, connecting to Chern-Simons theory. -/
+--  **Quantum Group Representations**: Representations of quantum groups U_q(g) at roots of unity form modular tensor categories, connecting to Chern-Simons theory. 
 
 /-- **Theorem**: Rep(U_q(g)) at root of unity is modular tensor category. -/
 theorem quantum_group_rep_mtc : True := trivial
@@ -89,7 +89,7 @@ theorem quantum_group_rep_mtc : True := trivial
 -- Section 7: Drinfeld Center
 -- ============================================================================
 
-/-- **Drinfeld Center**: The Drinfeld center Z(C) of a monoidal category C is a braided category that encodes the 'center' of C, always modular if C is fusion. -/
+--  **Drinfeld Center**: The Drinfeld center Z(C) of a monoidal category C is a braided category that encodes the 'center' of C, always modular if C is fusion. 
 
 /-- **Theorem**: Drinfeld center Z(C) of fusion category is modular. -/
 theorem drinfeld_center_modular : True := trivial
@@ -98,7 +98,7 @@ theorem drinfeld_center_modular : True := trivial
 -- Section 8: SYLVA Categorified Symmetry
 -- ============================================================================
 
-/-- **SYLVA Categorified Symmetry**: The SYLVA symmetry principle is categorified in tensor categories, where symmetries become braided monoidal structures. -/
+--  **SYLVA Categorified Symmetry**: The SYLVA symmetry principle is categorified in tensor categories, where symmetries become braided monoidal structures. 
 
 /-- **Theorem**: FPdim(C) = Σ_i (dim X_i)^2 is a Perron-Frobenius dimension. -/
 theorem perron_frobenius_dimension : True := trivial

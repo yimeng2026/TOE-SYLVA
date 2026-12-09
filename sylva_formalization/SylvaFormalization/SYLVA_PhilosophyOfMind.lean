@@ -26,7 +26,7 @@ namespace Sylva.PhilosophyOfMind
 -- Section 1: The Mind-Body Problem
 -- ============================================================================
 
-/-- Dualism vs. physicalism: is the mind distinct from the body? Substance dualism, property dualism, and various forms of physicalism (reductive, non-reductive, eliminative). -/
+--  Dualism vs. physicalism: is the mind distinct from the body? Substance dualism, property dualism, and various forms of physicalism (reductive, non-reductive, eliminative). 
 
 /-- **Theorem**: The hard problem: explaining why physical processes give rise to subjective experience. -/
 theorem hard_problem_open : True := trivial
@@ -35,7 +35,7 @@ theorem hard_problem_open : True := trivial
 -- Section 2: The Hard Problem
 -- ============================================================================
 
-/-- Chalmers' hard problem: why is there subjective experience? The explanatory gap between physical processes and phenomenal consciousness. -/
+--  Chalmers' hard problem: why is there subjective experience? The explanatory gap between physical processes and phenomenal consciousness. 
 
 /-- **Theorem**: Mary's room: complete physical knowledge does not yield phenomenal knowledge. -/
 theorem mary_room_argument : True := trivial
@@ -47,7 +47,7 @@ theorem zombie_conceivability : True := trivial
 -- Section 3: Qualia and Phenomenal Consciousness
 -- ============================================================================
 
-/-- Qualia: the subjective qualities of experience. Mary's room thought experiment. The knowledge argument against physicalism. -/
+--  Qualia: the subjective qualities of experience. Mary's room thought experiment. The knowledge argument against physicalism. 
 
 /-- **Theorem**: Mental states are multiply realizable across different physical substrates. -/
 theorem multiple_realizability : True := trivial
@@ -59,7 +59,7 @@ theorem chinese_room_syntax : True := trivial
 -- Section 4: Functionalism and Multiple Realizability
 -- ============================================================================
 
-/-- Functionalism: mental states defined by functional role. Multiple realizability: the same mental state can be realized in different substrates. -/
+--  Functionalism: mental states defined by functional role. Multiple realizability: the same mental state can be realized in different substrates. 
 
 /-- **Theorem**: Harnad: symbols must be grounded in sensorimotor categories. -/
 theorem symbol_grounding_problem : True := trivial
@@ -71,7 +71,7 @@ theorem iit_phi_measure : True := trivial
 -- Section 5: The Chinese Room
 -- ============================================================================
 
-/-- Searle's Chinese room: syntax is not semantics. The symbol grounding problem. Strong vs. weak AI. -/
+--  Searle's Chinese room: syntax is not semantics. The symbol grounding problem. Strong vs. weak AI. 
 
 /-- **Theorem**: IIT: quality of experience determined by structure of integrated information. -/
 theorem iit_quality_quantity : True := trivial
@@ -83,7 +83,7 @@ theorem gwt_global_broadcast : True := trivial
 -- Section 6: Integrated Information Theory
 -- ============================================================================
 
-/-- Tononi's IIT: consciousness as integrated information (Φ). The quality and quantity of experience determined by informational structure. -/
+--  Tononi's IIT: consciousness as integrated information (Φ). The quality and quantity of experience determined by informational structure. 
 
 /-- **Theorem**: Graziano: consciousness is a model of attention. -/
 theorem attention_schema_theory : True := trivial
@@ -95,7 +95,7 @@ theorem panpsychism_fundamental : True := trivial
 -- Section 7: Global Workspace Theory
 -- ============================================================================
 
-/-- Baars' GWT: consciousness as global broadcast in a workspace. The theater metaphor of consciousness. -/
+--  Baars' GWT: consciousness as global broadcast in a workspace. The theater metaphor of consciousness. 
 
 /-- **Theorem**: Combination problem: how do micro-experiences combine into macro-experience. -/
 theorem combination_problem : True := trivial
@@ -107,7 +107,7 @@ theorem neutral_monism_mind_matter : True := trivial
 -- Section 8: Panpsychism and Neutral Monism
 -- ============================================================================
 
-/-- Panpsychism: consciousness is fundamental and ubiquitous. Neutral monism: mind and matter derive from a neutral substance. The combination problem. -/
+--  Panpsychism: consciousness is fundamental and ubiquitous. Neutral monism: mind and matter derive from a neutral substance. The combination problem. 
 
 /-- **Theorem**: Strong emergence: consciousness has irreducible causal powers; weak: reducible in principle. -/
 theorem emergence_strong_weak : True := trivial

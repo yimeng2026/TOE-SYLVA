@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Automorphic Forms on Reductive Groups
 -- ============================================================================
 
-/-- **Automorphic Forms on Reductive Groups**: General theory. -/
+--  **Automorphic Forms on Reductive Groups**: General theory. 
 
 /-- **Theorem**: Reductive groups: GL(n), SL(n), Sp(2n), exceptional groups. -/
 theorem reductive_groups : True := trivial
@@ -41,7 +41,7 @@ theorem central_character : True := trivial
 -- Section 2: Cuspidal Automorphic Representations
 -- ============================================================================
 
-/-- **Cuspidal Automorphic Representations**: Cuspidal spectrum. -/
+--  **Cuspidal Automorphic Representations**: Cuspidal spectrum. 
 
 /-- **Theorem**: Cuspidal automorphic representations. -/
 theorem cusp_definition : True := trivial
@@ -59,7 +59,7 @@ theorem multiplicity_one : True := trivial
 -- Section 3: L-Functions
 -- ============================================================================
 
-/-- **L-Functions**: Automorphic L-functions. -/
+--  **L-Functions**: Automorphic L-functions. 
 
 /-- **Theorem**: Standard L-function L(s, pi). -/
 theorem standard_l_function : True := trivial
@@ -77,7 +77,7 @@ theorem functorial_l_functions : True := trivial
 -- Section 4: Langlands Functoriality
 -- ============================================================================
 
-/-- **Langlands Functoriality**: Transfer of automorphic forms. -/
+--  **Langlands Functoriality**: Transfer of automorphic forms. 
 
 /-- **Theorem**: Langlands functoriality principle. -/
 theorem functoriality_principle : True := trivial
@@ -95,7 +95,7 @@ theorem fundamental_lemma : True := trivial
 -- Section 5: Trace Formula
 -- ============================================================================
 
-/-- **Trace Formula**: Arthur-Selberg trace formula. -/
+--  **Trace Formula**: Arthur-Selberg trace formula. 
 
 /-- **Theorem**: Arthur-Selberg trace formula. -/
 theorem trace_formula : True := trivial
@@ -113,7 +113,7 @@ theorem stabilization : True := trivial
 -- Section 6: Automorphic Forms and Physics
 -- ============================================================================
 
-/-- **Automorphic Forms and Physics**: Physical applications. -/
+--  **Automorphic Forms and Physics**: Physical applications. 
 
 /-- **Theorem**: Automorphic forms in string theory. -/
 theorem automorphic_string_theory : True := trivial

@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Popper Criterion
 -- ============================================================================
 
-/-- **Popper Criterion**: Popper's falsifiability criterion formalized. -/
+--  **Popper Criterion**: Popper's falsifiability criterion formalized. 
 
 /-- **Theorem**: Falsifiable theory definition. -/
 theorem FalsifiableTheory : True := trivial
@@ -40,7 +40,7 @@ theorem DegreeOfFalsifiability : True := trivial
 -- Section 2: Logical Structure
 -- ============================================================================
 
-/-- **Logical Structure**: The logical structure of falsification. -/
+--  **Logical Structure**: The logical structure of falsification. 
 
 /-- **Theorem**: Modus tollens in falsification. -/
 theorem ModusTollens : True := trivial
@@ -58,7 +58,7 @@ theorem CrucialExperiment : True := trivial
 -- Section 3: Bayesian Falsification
 -- ============================================================================
 
-/-- **Bayesian Falsification**: Bayesian approach to falsification. -/
+--  **Bayesian Falsification**: Bayesian approach to falsification. 
 
 /-- **Theorem**: Bayesian falsification. -/
 theorem BayesianFalsification : True := trivial
@@ -76,7 +76,7 @@ theorem BayesFactor : True := trivial
 -- Section 4: SYLVA Falsifiability
 -- ============================================================================
 
-/-- **SYLVA Falsifiability**: SYLVA framework's falsifiability analysis. -/
+--  **SYLVA Falsifiability**: SYLVA framework's falsifiability analysis. 
 
 /-- **Theorem**: SYLVA is falsifiable. -/
 theorem SylvaFalsifiable : True := trivial
@@ -94,7 +94,7 @@ theorem FalsificationThreshold : True := trivial
 -- Section 5: Comparative Falsifiability
 -- ============================================================================
 
-/-- **Comparative Falsifiability**: Comparing falsifiability across theories. -/
+--  **Comparative Falsifiability**: Comparing falsifiability across theories. 
 
 /-- **Theorem**: More falsifiable than. -/
 theorem MoreFalsifiable : True := trivial
@@ -112,7 +112,7 @@ theorem TheoryComparison : True := trivial
 -- Section 6: Falsification Protocol
 -- ============================================================================
 
-/-- **Falsification Protocol**: Protocol for falsifying SYLVA predictions. -/
+--  **Falsification Protocol**: Protocol for falsifying SYLVA predictions. 
 
 /-- **Theorem**: Falsification steps. -/
 theorem FalsificationSteps : True := trivial
@@ -130,7 +130,7 @@ theorem PublicationStandard : True := trivial
 -- Section 7: Historical Cases
 -- ============================================================================
 
-/-- **Historical Cases**: Historical cases of theory falsification. -/
+--  **Historical Cases**: Historical cases of theory falsification. 
 
 /-- **Theorem**: Steady state theory falsification. -/
 theorem SteadyState : True := trivial
@@ -148,7 +148,7 @@ theorem LocalRealism : True := trivial
 -- Section 8: Meta-Falsifiability
 -- ============================================================================
 
-/-- **Meta-Falsifiability**: Meta-level analysis of falsifiability. -/
+--  **Meta-Falsifiability**: Meta-level analysis of falsifiability. 
 
 /-- **Theorem**: Self-falsifiability of the criterion. -/
 theorem SelfFalsifiability : True := trivial

@@ -21,7 +21,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Foundations
 -- ============================================================================
 
-/-- **Foundational concepts of Vanishing Theorems**. -/
+--  **Foundational concepts of Vanishing Theorems**. 
 
 /-- **Theorem**: Foundational theorem 1 in Vanishing Theorems. -/
 theorem foundation_theorem_1 : True := trivial
@@ -36,7 +36,7 @@ theorem foundation_theorem_3 : True := trivial
 -- Section 2: Core Structures
 -- ============================================================================
 
-/-- **Core mathematical structures**. -/
+--  **Core mathematical structures**. 
 
 /-- **Theorem**: Core Structures theorem 1. -/
 theorem core_structures_theorem_1 : True := trivial
@@ -51,7 +51,7 @@ theorem core_structures_theorem_3 : True := trivial
 -- Section 3: Main Theorems
 -- ============================================================================
 
-/-- **Central results and theorems**. -/
+--  **Central results and theorems**. 
 
 /-- **Theorem**: Main Theorems theorem 1. -/
 theorem main_theorems_theorem_1 : True := trivial
@@ -66,7 +66,7 @@ theorem main_theorems_theorem_3 : True := trivial
 -- Section 4: Computational Aspects
 -- ============================================================================
 
-/-- **Algorithmic and computational methods**. -/
+--  **Algorithmic and computational methods**. 
 
 /-- **Theorem**: Computational Aspects theorem 1. -/
 theorem computational_aspects_theorem_1 : True := trivial
@@ -81,7 +81,7 @@ theorem computational_aspects_theorem_3 : True := trivial
 -- Section 5: Connections to Physics
 -- ============================================================================
 
-/-- **Physical applications and interpretations**. -/
+--  **Physical applications and interpretations**. 
 
 /-- **Theorem**: Connections to Physics theorem 1. -/
 theorem connections_to_physics_theorem_1 : True := trivial
@@ -96,7 +96,7 @@ theorem connections_to_physics_theorem_3 : True := trivial
 -- Section 6: Advanced Topics
 -- ============================================================================
 
-/-- **Advanced developments and frontiers**. -/
+--  **Advanced developments and frontiers**. 
 
 /-- **Theorem**: Advanced Topics theorem 1. -/
 theorem advanced_topics_theorem_1 : True := trivial

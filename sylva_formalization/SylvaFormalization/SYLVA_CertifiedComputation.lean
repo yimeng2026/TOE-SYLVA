@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Certified Computation Overview
 -- ============================================================================
 
-/-- **Certified Computation Overview**: Certified computation produces results with formal proofs. -/
+--  **Certified Computation Overview**: Certified computation produces results with formal proofs. 
 
 /-- **Theorem**: Certified computation = result + proof. -/
 theorem certified_definition : True := trivial
@@ -37,7 +37,7 @@ theorem certified_applications : True := trivial
 -- Section 2: Numerical Certification
 -- ============================================================================
 
-/-- **Numerical Certification**: Certification of numerical computations. -/
+--  **Numerical Certification**: Certification of numerical computations. 
 
 /-- **Theorem**: Interval arithmetic provides certified bounds. -/
 theorem interval_arithmetic : True := trivial
@@ -52,7 +52,7 @@ theorem numerical_to_formal : True := trivial
 -- Section 3: Symbolic Certification
 -- ============================================================================
 
-/-- **Symbolic Certification**: Certification of symbolic computations. -/
+--  **Symbolic Certification**: Certification of symbolic computations. 
 
 /-- **Theorem**: Symbolic algorithms are certified. -/
 theorem symbolic_algorithms_certified : True := trivial
@@ -67,7 +67,7 @@ theorem simplification_correct : True := trivial
 -- Section 4: Geometric Certification
 -- ============================================================================
 
-/-- **Geometric Certification**: Certification of geometric computations. -/
+--  **Geometric Certification**: Certification of geometric computations. 
 
 /-- **Theorem**: Geometric algorithms are certified. -/
 theorem geometric_algorithms_certified : True := trivial
@@ -82,7 +82,7 @@ theorem geometric_invariants_correct : True := trivial
 -- Section 5: Proof-Carrying Computation
 -- ============================================================================
 
-/-- **Proof-Carrying Computation**: Computation that carries its own proof. -/
+--  **Proof-Carrying Computation**: Computation that carries its own proof. 
 
 /-- **Theorem**: Proof-carrying code includes proofs. -/
 theorem proof_carrying_code : True := trivial
@@ -97,7 +97,7 @@ theorem trust_minimal : True := trivial
 -- Section 6: Reflection
 -- ============================================================================
 
-/-- **Reflection**: Reflection: turning computation into proof. -/
+--  **Reflection**: Reflection: turning computation into proof. 
 
 /-- **Theorem**: Reflection turns computation into proof. -/
 theorem reflection_principle : True := trivial
@@ -112,7 +112,7 @@ theorem reflection_powerful : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: Certified computation enables verified SYLVA calculations. -/
+--  **SYLVA Connection**: Certified computation enables verified SYLVA calculations. 
 
 /-- **Theorem**: Certified computation enables verification. -/
 theorem certified_enables_verification : True := trivial

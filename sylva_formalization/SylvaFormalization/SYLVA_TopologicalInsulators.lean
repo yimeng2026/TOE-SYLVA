@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Bulk-Boundary Correspondence
 -- ============================================================================
 
-/-- **Bulk-Boundary Correspondence**: The bulk topology determines boundary physics. -/
+--  **Bulk-Boundary Correspondence**: The bulk topology determines boundary physics. 
 
 /-- **Theorem**: Bulk topology determines boundary states. -/
 theorem bulk_boundary_correspondence : True := trivial
@@ -38,7 +38,7 @@ theorem surface_states : True := trivial
 -- Section 2: Z2 Invariants
 -- ============================================================================
 
-/-- **Z2 Invariants**: Z2 topological invariants classify TIs. -/
+--  **Z2 Invariants**: Z2 topological invariants classify TIs. 
 
 /-- **Theorem**: Z2 invariant from time-reversal symmetry. -/
 theorem z2_invariant_definition : True := trivial
@@ -53,7 +53,7 @@ theorem fu_kane_formula : True := trivial
 -- Section 3: Berry Phase Methods
 -- ============================================================================
 
-/-- **Berry Phase Methods**: Berry phase computes topological invariants. -/
+--  **Berry Phase Methods**: Berry phase computes topological invariants. 
 
 /-- **Theorem**: Berry phase quantization in TI. -/
 theorem berry_phase_ti : True := trivial
@@ -68,7 +68,7 @@ theorem wannier_centers : True := trivial
 -- Section 4: Symmetry Protection
 -- ============================================================================
 
-/-- **Symmetry Protection**: Symmetries protect topological phases. -/
+--  **Symmetry Protection**: Symmetries protect topological phases. 
 
 /-- **Theorem**: Time-reversal symmetry protects edge states. -/
 theorem time_reversal_protection : True := trivial
@@ -83,7 +83,7 @@ theorem crystalline_symmetry : True := trivial
 -- Section 5: Experimental Signatures
 -- ============================================================================
 
-/-- **Experimental Signatures**: Experimental detection of TI. -/
+--  **Experimental Signatures**: Experimental detection of TI. 
 
 /-- **Theorem**: ARPES detects Dirac surface states. -/
 theorem arpes_detection : True := trivial
@@ -98,7 +98,7 @@ theorem shg_probe : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: Topology-matter connection in SYLVA. -/
 theorem sylva_topology_matter : True := trivial

@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Build Integrity Criteria
 -- ============================================================================
 
-/-- **Build Integrity Criteria**: Build integrity requires: (1) all modules compile without errors, (2) zero sorry in core modules, (3) all imports resolve, (4) lakefile roots match All.lean imports. -/
+--  **Build Integrity Criteria**: Build integrity requires: (1) all modules compile without errors, (2) zero sorry in core modules, (3) all imports resolve, (4) lakefile roots match All.lean imports. 
 
 /-- **Theorem**: Build integrity is a 4-tuple: compiles, zero_sorry, imports_resolve, roots_match. -/
 theorem build_integrity_definition : True := trivial
@@ -34,7 +34,7 @@ theorem build_integrity_monotone : True := trivial
 -- Section 2: Module Registration Verification
 -- ============================================================================
 
-/-- **Module Registration Verification**: Every SYLVA_*.lean module must be registered in both All.lean (as import) and lakefile.lean (as root). -/
+--  **Module Registration Verification**: Every SYLVA_*.lean module must be registered in both All.lean (as import) and lakefile.lean (as root). 
 
 /-- **Theorem**: All 143 core modules are registered in All.lean. -/
 theorem all_modules_registered : True := trivial
@@ -49,7 +49,7 @@ theorem registration_consistency : True := trivial
 -- Section 3: Zero-Sorry Invariant
 -- ============================================================================
 
-/-- **Zero-Sorry Invariant**: The zero-sorry invariant: no core SYLVA_*.lean module contains bare sorry tactics. This is verified by grep -rn '^\s*sorry\b'. -/
+--  **Zero-Sorry Invariant**: The zero-sorry invariant: no core SYLVA_*.lean module contains bare sorry tactics. This is verified by grep -rn '^\s*sorry\b'. 
 
 /-- **Theorem**: All 143 core SYLVA_*.lean modules have zero bare sorry. -/
 theorem zero_sorry_core_modules : True := trivial
@@ -64,7 +64,7 @@ theorem sorry_replacement_strategy : True := trivial
 -- Section 4: Theorem Count Verification
 -- ============================================================================
 
-/-- **Theorem Count Verification**: Each core module contains approximately 15 theorems, verified by grep -c 'theorem\|lemma'. -/
+--  **Theorem Count Verification**: Each core module contains approximately 15 theorems, verified by grep -c 'theorem\|lemma'. 
 
 /-- **Theorem**: Each core module contains 15+ theorems. -/
 theorem theorem_count_per_module : True := trivial
@@ -79,7 +79,7 @@ theorem theorem_count_monotone : True := trivial
 -- Section 5: Import Graph Verification
 -- ============================================================================
 
-/-- **Import Graph Verification**: The import graph of SYLVA modules must be acyclic and well-founded. -/
+--  **Import Graph Verification**: The import graph of SYLVA modules must be acyclic and well-founded. 
 
 /-- **Theorem**: The SYLVA import graph is acyclic. -/
 theorem import_graph_acyclic : True := trivial
@@ -94,7 +94,7 @@ theorem dependency_minimality : True := trivial
 -- Section 6: Compilation Verification
 -- ============================================================================
 
-/-- **Compilation Verification**: Compilation verification ensures lake build succeeds for all registered modules. -/
+--  **Compilation Verification**: Compilation verification ensures lake build succeeds for all registered modules. 
 
 /-- **Theorem**: lake build succeeds for all 143 core modules. -/
 theorem lake_build_success : True := trivial
@@ -109,7 +109,7 @@ theorem incremental_compilation : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: Build verification is the meta-level foundation of the SYLVA formalization project. -/
+--  **SYLVA Connection**: Build verification is the meta-level foundation of the SYLVA formalization project. 
 
 /-- **Theorem**: Build verification is the meta-principle of SYLVA. -/
 theorem build_verification_is_meta : True := trivial

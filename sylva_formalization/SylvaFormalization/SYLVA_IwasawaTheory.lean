@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Z_p-extensions
 -- ============================================================================
 
-/-- **Z_p-extensions**: Infinite extensions with Galois group Z_p. -/
+--  **Z_p-extensions**: Infinite extensions with Galois group Z_p. 
 
 /-- **Theorem**: Z_p-extension: Galois extension with group Z_p. -/
 theorem zp_extension_definition : True := trivial
@@ -41,7 +41,7 @@ theorem modules_over_lambda : True := trivial
 -- Section 2: Class Groups in Towers
 -- ============================================================================
 
-/-- **Class Groups in Towers**: Behavior of class groups. -/
+--  **Class Groups in Towers**: Behavior of class groups. 
 
 /-- **Theorem**: Iwasawa: |Cl_n| = p^{mu*p^n + lambda*n + nu}. -/
 theorem class_number_growth : True := trivial
@@ -59,7 +59,7 @@ theorem structure_theorem : True := trivial
 -- Section 3: Main Conjecture
 -- ============================================================================
 
-/-- **Main Conjecture**: Iwasawa main conjecture. -/
+--  **Main Conjecture**: Iwasawa main conjecture. 
 
 /-- **Theorem**: Main conjecture relates p-adic L-function to class groups. -/
 theorem main_conjecture_statement : True := trivial
@@ -77,7 +77,7 @@ theorem gl2_main_conjecture : True := trivial
 -- Section 4: p-adic L-Functions
 -- ============================================================================
 
-/-- **p-adic L-Functions**: p-adic analogs of L-functions. -/
+--  **p-adic L-Functions**: p-adic analogs of L-functions. 
 
 /-- **Theorem**: Kubota-Leopoldt p-adic zeta function. -/
 theorem kubota_leopoldt : True := trivial
@@ -95,7 +95,7 @@ theorem exceptional_zeros : True := trivial
 -- Section 5: Euler Systems
 -- ============================================================================
 
-/-- **Euler Systems**: Euler systems prove main conjectures. -/
+--  **Euler Systems**: Euler systems prove main conjectures. 
 
 /-- **Theorem**: Euler systems are compatible cohomology classes. -/
 theorem euler_system_definition : True := trivial
@@ -113,7 +113,7 @@ theorem skinner_urban_euler : True := trivial
 -- Section 6: Noncommutative Iwasawa Theory
 -- ============================================================================
 
-/-- **Noncommutative Iwasawa Theory**: Noncommutative generalizations. -/
+--  **Noncommutative Iwasawa Theory**: Noncommutative generalizations. 
 
 /-- **Theorem**: Noncommutative Iwasawa theory for nonabelian extensions. -/
 theorem noncommutative_iwasawa : True := trivial

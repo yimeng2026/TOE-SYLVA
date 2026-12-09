@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Renormalization Group Flow
 -- ============================================================================
 
-/-- **Renormalization Group Flow**: The Wetterich equation ∂_t g_k = β_g gives the RG flow of couplings g_k with k the energy scale, defining the theory space trajectory. -/
+--  **Renormalization Group Flow**: The Wetterich equation ∂_t g_k = β_g gives the RG flow of couplings g_k with k the energy scale, defining the theory space trajectory. 
 
 /-- **Theorem**: Wetterich equation: ∂_t Γ_k = 1/2 Tr[(Γ_k^{(2)} + R_k)^{-1} ∂_t R_k]. -/
 theorem wetterich_equation : True := trivial
@@ -35,7 +35,7 @@ theorem uv_fixed_point : True := trivial
 -- Section 2: UV Fixed Point
 -- ============================================================================
 
-/-- **UV Fixed Point**: A non-Gaussian UV fixed point g* ≠ 0 of the RG flow makes gravity asymptotically safe, with finite couplings at all scales. -/
+--  **UV Fixed Point**: A non-Gaussian UV fixed point g* ≠ 0 of the RG flow makes gravity asymptotically safe, with finite couplings at all scales. 
 
 /-- **Theorem**: Critical exponents θ_i = -eigenvalues of stability matrix at g*. -/
 theorem critical_exponents : True := trivial
@@ -47,7 +47,7 @@ theorem finite_number_parameters : True := trivial
 -- Section 3: Critical Surface
 -- ============================================================================
 
-/-- **Critical Surface**: The critical surface is the set of RG trajectories attracted to the UV fixed point; its dimension is the number of free parameters. -/
+--  **Critical Surface**: The critical surface is the set of RG trajectories attracted to the UV fixed point; its dimension is the number of free parameters. 
 
 /-- **Theorem**: Newton's constant G_k approaches G* ≠ 0 in the UV. -/
 theorem newton_constant_uv : True := trivial
@@ -59,7 +59,7 @@ theorem cosmological_constant_uv : True := trivial
 -- Section 4: Spectral Truncation
 -- ============================================================================
 
-/-- **Spectral Truncation**: Functional renormalization group (fRG) uses spectral truncation to compute β-functions for the effective average action Γ_k. -/
+--  **Spectral Truncation**: Functional renormalization group (fRG) uses spectral truncation to compute β-functions for the effective average action Γ_k. 
 
 /-- **Theorem**: Spectral dimension D_s(k) → 2 as k → ∞. -/
 theorem dimensional_reduction_uv : True := trivial
@@ -71,7 +71,7 @@ theorem gaussian_matter_fixed_point : True := trivial
 -- Section 5: Dimensional Reduction
 -- ============================================================================
 
-/-- **Dimensional Reduction**: Asymptotic safety predicts dimensional reduction D(k) → 2 + ε in the UV, consistent with CDT and other approaches. -/
+--  **Dimensional Reduction**: Asymptotic safety predicts dimensional reduction D(k) → 2 + ε in the UV, consistent with CDT and other approaches. 
 
 /-- **Theorem**: Gauge couplings remain asymptotically free. -/
 theorem asymptotic_freedom_matter : True := trivial
@@ -80,7 +80,7 @@ theorem asymptotic_freedom_matter : True := trivial
 -- Section 6: Cosmological Constant
 -- ============================================================================
 
-/-- **Cosmological Constant**: The cosmological constant runs under RG flow, with a UV-attractive fixed point that may explain its small observed value. -/
+--  **Cosmological Constant**: The cosmological constant runs under RG flow, with a UV-attractive fixed point that may explain its small observed value. 
 
 /-- **Theorem**: RG-improved black holes have modified horizons. -/
 theorem rg_improved_black_holes : True := trivial
@@ -89,7 +89,7 @@ theorem rg_improved_black_holes : True := trivial
 -- Section 7: Phenomenology
 -- ============================================================================
 
-/-- **Phenomenology**: Asymptotic safety makes predictions for black hole remnants, inflation, and dark matter through RG-improved physics. -/
+--  **Phenomenology**: Asymptotic safety makes predictions for black hole remnants, inflation, and dark matter through RG-improved physics. 
 
 /-- **Theorem**: Asymptotic safety can drive Starobinsky-like inflation. -/
 theorem inflation_from_as : True := trivial
@@ -98,7 +98,7 @@ theorem inflation_from_as : True := trivial
 -- Section 8: SYLVA UV Completion
 -- ============================================================================
 
-/-- **SYLVA UV Completion**: The SYLVA dynamics principle achieves UV completion through asymptotic safety, with finite couplings at all energy scales. -/
+--  **SYLVA UV Completion**: The SYLVA dynamics principle achieves UV completion through asymptotic safety, with finite couplings at all energy scales. 
 
 /-- **Theorem**: Asymptotic safety predicts constraints on dark matter. -/
 theorem dark_matter_prediction : True := trivial

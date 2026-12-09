@@ -19,7 +19,7 @@ namespace Sylva.DistributedSystems
 -- Section 1: Distributed Consensus
 -- ============================================================================
 
-/-- Distributed consensus enables multiple nodes to agree on a value despite failures. Paxos and Raft are practical protocols. The SYLVA connection principle underlies distributed consensus. -/
+--  Distributed consensus enables multiple nodes to agree on a value despite failures. Paxos and Raft are practical protocols. The SYLVA connection principle underlies distributed consensus. 
 
 /-- **Theorem**: Asynchronous consensus is impossible with one fault. -/
 theorem flp_impossibility : True := trivial
@@ -31,7 +31,7 @@ theorem byzantine_fault_tolerance : True := trivial
 -- Section 2: Fault Tolerance
 -- ============================================================================
 
-/-- Byzantine fault tolerance enables systems to function despite malicious failures. The SYLVA resilience principle reaches its distributed form in Byzantine tolerance. -/
+--  Byzantine fault tolerance enables systems to function despite malicious failures. The SYLVA resilience principle reaches its distributed form in Byzantine tolerance. 
 
 /-- **Theorem**: Distributed systems cannot guarantee consistency, availability, and partition tolerance simultaneously. -/
 theorem cap_theorem : True := trivial
@@ -43,7 +43,7 @@ theorem paxos_correctness : True := trivial
 -- Section 3: CAP Theorem
 -- ============================================================================
 
-/-- The CAP theorem states that distributed systems cannot simultaneously guarantee consistency, availability, and partition tolerance. The SYLVA complexity principle manifests as the CAP tradeoff. -/
+--  The CAP theorem states that distributed systems cannot simultaneously guarantee consistency, availability, and partition tolerance. The SYLVA complexity principle manifests as the CAP tradeoff. 
 
 /-- **Theorem**: Raft protocol elects leaders with safety guarantees. -/
 theorem raft_leader_election : True := trivial
@@ -55,7 +55,7 @@ theorem linearizability_composability : True := trivial
 -- Section 4: Consistency Models
 -- ============================================================================
 
-/-- Consistency models (linearizability, sequential, eventual) define semantics for distributed data. The SYLVA causality principle governs consistency models. -/
+--  Consistency models (linearizability, sequential, eventual) define semantics for distributed data. The SYLVA causality principle governs consistency models. 
 
 /-- **Theorem**: Lamport clocks preserve causal ordering. -/
 theorem lamport_clocks_order : True := trivial
@@ -67,7 +67,7 @@ theorem vector_clocks_characterize : True := trivial
 -- Section 5: Distributed Clocks
 -- ============================================================================
 
-/-- Logical clocks (Lamport, vector clocks) order events in distributed systems without physical synchronization. The SYLVA causality principle underlies logical clocks. -/
+--  Logical clocks (Lamport, vector clocks) order events in distributed systems without physical synchronization. The SYLVA causality principle underlies logical clocks. 
 
 /-- **Theorem**: Two-phase commit blocks on coordinator failure. -/
 theorem two_phase_commit_blocking : True := trivial
@@ -79,7 +79,7 @@ theorem three_phase_commit_nonblocking : True := trivial
 -- Section 6: Leader Election
 -- ============================================================================
 
-/-- Leader election selects a coordinator in distributed systems. The SYLVA hierarchy principle manifests as leader election. -/
+--  Leader election selects a coordinator in distributed systems. The SYLVA hierarchy principle manifests as leader election. 
 
 /-- **Theorem**: Gossip protocols converge in logarithmic time. -/
 theorem gossip_convergence : True := trivial
@@ -91,7 +91,7 @@ theorem leader_election_ring : True := trivial
 -- Section 7: Distributed Transactions
 -- ============================================================================
 
-/-- Two-phase commit and three-phase commit protocols implement atomic transactions across nodes. The SYLVA connection principle governs distributed transactions. -/
+--  Two-phase commit and three-phase commit protocols implement atomic transactions across nodes. The SYLVA connection principle governs distributed transactions. 
 
 /-- **Theorem**: Bully algorithm elects the highest-ID node. -/
 theorem bully_algorithm : True := trivial
@@ -103,7 +103,7 @@ theorem eventual_consistency : True := trivial
 -- Section 8: Gossip Protocols
 -- ============================================================================
 
-/-- Gossip protocols disseminate information through epidemic-style communication. The SYLVA network principle underlies gossip protocols. -/
+--  Gossip protocols disseminate information through epidemic-style communication. The SYLVA network principle underlies gossip protocols. 
 
 /-- **Theorem**: Quorum systems require intersecting read/write sets. -/
 theorem quorum_intersection : True := trivial

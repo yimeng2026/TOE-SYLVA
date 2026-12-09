@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Certification Framework
 -- ============================================================================
 
-/-- **Certification Framework**: Framework for algorithm certification. -/
+--  **Certification Framework**: Framework for algorithm certification. 
 
 /-- **Theorem**: Algorithm specification. -/
 theorem AlgorithmSpec : True := trivial
@@ -40,7 +40,7 @@ theorem Certificate : True := trivial
 -- Section 2: Numerical Algorithms
 -- ============================================================================
 
-/-- **Numerical Algorithms**: Certified numerical algorithms. -/
+--  **Numerical Algorithms**: Certified numerical algorithms. 
 
 /-- **Theorem**: Certified root finding. -/
 theorem CertifiedRootFinding : True := trivial
@@ -58,7 +58,7 @@ theorem CertifiedLinearAlgebra : True := trivial
 -- Section 3: Combinatorial Algorithms
 -- ============================================================================
 
-/-- **Combinatorial Algorithms**: Certified combinatorial algorithms. -/
+--  **Combinatorial Algorithms**: Certified combinatorial algorithms. 
 
 /-- **Theorem**: Certified sorting. -/
 theorem CertifiedSorting : True := trivial
@@ -76,7 +76,7 @@ theorem CertifiedFlow : True := trivial
 -- Section 4: Geometric Algorithms
 -- ============================================================================
 
-/-- **Geometric Algorithms**: Certified geometric algorithms. -/
+--  **Geometric Algorithms**: Certified geometric algorithms. 
 
 /-- **Theorem**: Certified triangulation. -/
 theorem CertifiedTriangulation : True := trivial
@@ -94,7 +94,7 @@ theorem CertifiedArrangement : True := trivial
 -- Section 5: SYLVA-Specific Algorithms
 -- ============================================================================
 
-/-- **SYLVA-Specific Algorithms**: Algorithms specific to SYLVA framework. -/
+--  **SYLVA-Specific Algorithms**: Algorithms specific to SYLVA framework. 
 
 /-- **Theorem**: Certified causal network analysis. -/
 theorem CertifiedNetworkAnalysis : True := trivial
@@ -112,7 +112,7 @@ theorem CertifiedHierarchyConstruction : True := trivial
 -- Section 6: Proof-Producing Algorithms
 -- ============================================================================
 
-/-- **Proof-Producing Algorithms**: Algorithms that produce proofs as output. -/
+--  **Proof-Producing Algorithms**: Algorithms that produce proofs as output. 
 
 /-- **Theorem**: Proof-producing decision procedures. -/
 theorem ProofProducingDecision : True := trivial
@@ -130,7 +130,7 @@ theorem ProofProducingEnumeration : True := trivial
 -- Section 7: Performance Considerations
 -- ============================================================================
 
-/-- **Performance Considerations**: Performance of certified algorithms. -/
+--  **Performance Considerations**: Performance of certified algorithms. 
 
 /-- **Theorem**: Certification overhead analysis. -/
 theorem OverheadAnalysis : True := trivial
@@ -148,7 +148,7 @@ theorem BenchmarkResults : True := trivial
 -- Section 8: Applications
 -- ============================================================================
 
-/-- **Applications**: Applications of certified algorithms. -/
+--  **Applications**: Applications of certified algorithms. 
 
 /-- **Theorem**: Safety-critical systems. -/
 theorem SafetyCritical : True := trivial

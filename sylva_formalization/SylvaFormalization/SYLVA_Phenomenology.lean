@@ -26,7 +26,7 @@ namespace Sylva.Phenomenology
 -- Section 1: The Phenomenological Method
 -- ============================================================================
 
-/-- Husserl's epoché and phenomenological reduction. The bracketing of the natural attitude. Eidetic reduction and the search for essences. -/
+--  Husserl's epoché and phenomenological reduction. The bracketing of the natural attitude. Eidetic reduction and the search for essences. 
 
 /-- **Theorem**: Husserl: epoché suspends the natural attitude to reveal structures of experience. -/
 theorem husserl_epoché : True := trivial
@@ -35,7 +35,7 @@ theorem husserl_epoché : True := trivial
 -- Section 2: Intentionality
 -- ============================================================================
 
-/-- Brentano's thesis: all consciousness is consciousness of something. The structure of intentional acts and their objects. Husserl's noesis-noema distinction. -/
+--  Brentano's thesis: all consciousness is consciousness of something. The structure of intentional acts and their objects. Husserl's noesis-noema distinction. 
 
 /-- **Theorem**: Brentano: intentionality is the mark of the mental. -/
 theorem brentano_intentionality : True := trivial
@@ -47,7 +47,7 @@ theorem husserl_noesis_noema : True := trivial
 -- Section 3: Time Consciousness
 -- ============================================================================
 
-/-- Husserl's analysis of internal time consciousness: retention, primal impression, and protention. The living present and its temporal horizon. -/
+--  Husserl's analysis of internal time consciousness: retention, primal impression, and protention. The living present and its temporal horizon. 
 
 /-- **Theorem**: Husserl: time consciousness has retention (past) and protention (future) structure. -/
 theorem husserl_retention_protention : True := trivial
@@ -59,7 +59,7 @@ theorem husserl_lifeworld : True := trivial
 -- Section 4: The Lifeworld
 -- ============================================================================
 
-/-- The lifeworld (Lebenswelt) as the pre-scientific world of experience. The crisis of European sciences and the forgetting of the lifeworld. -/
+--  The lifeworld (Lebenswelt) as the pre-scientific world of experience. The crisis of European sciences and the forgetting of the lifeworld. 
 
 /-- **Theorem**: Merleau-Ponty: the lived body is the subject of perception, not its object. -/
 theorem merleau_ponty_lived_body : True := trivial
@@ -71,7 +71,7 @@ theorem heidegger_dasein : True := trivial
 -- Section 5: Embodiment
 -- ============================================================================
 
-/-- Merleau-Ponty: the lived body (corps propre) as the subject of perception. The body as both subject and object. The phenomenology of perception. -/
+--  Merleau-Ponty: the lived body (corps propre) as the subject of perception. The body as both subject and object. The phenomenology of perception. 
 
 /-- **Theorem**: Heidegger: ready-to-hand is the primary mode of equipmental being. -/
 theorem heidegger_ready_to_hand : True := trivial
@@ -83,7 +83,7 @@ theorem heidegger_being_toward_death : True := trivial
 -- Section 6: Being-in-the-World
 -- ============================================================================
 
-/-- Heidegger's Dasein: being-there as the structure of human existence. Ready-to-hand vs. present-at-hand. Being-toward-death and authenticity. -/
+--  Heidegger's Dasein: being-there as the structure of human existence. Ready-to-hand vs. present-at-hand. Being-toward-death and authenticity. 
 
 /-- **Theorem**: Levinas: the face of the Other commands 'thou shalt not kill'. -/
 theorem levinas_face_other : True := trivial
@@ -95,7 +95,7 @@ theorem sartre_the_look : True := trivial
 -- Section 7: Alterity and Intersubjectivity
 -- ============================================================================
 
-/-- Husserl's fifth meditation: the experience of the other. Levinas: the face of the Other as ethical demand. Sartre: the look and being-for-others. -/
+--  Husserl's fifth meditation: the experience of the other. Levinas: the face of the Other as ethical demand. Sartre: the look and being-for-others. 
 
 /-- **Theorem**: Husserl: eidetic reduction grasps the essential structures of experience. -/
 theorem husserl_eidetic_reduction : True := trivial
@@ -107,7 +107,7 @@ theorem merleau_ponty_chiasm : True := trivial
 -- Section 8: Phenomenology and Science
 -- ============================================================================
 
-/-- The relation between phenomenology and natural science. Naturalization of phenomenology. Phenomenology as foundation for cognitive science. -/
+--  The relation between phenomenology and natural science. Naturalization of phenomenology. Phenomenology as foundation for cognitive science. 
 
 /-- **Theorem**: Heidegger: Dasein is thrown into a world it did not choose. -/
 theorem heidegger_throwness : True := trivial

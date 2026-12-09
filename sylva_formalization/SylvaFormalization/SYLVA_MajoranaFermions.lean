@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Majorana Definition
 -- ============================================================================
 
-/-- **Majorana Definition**: Majorana = own antiparticle. -/
+--  **Majorana Definition**: Majorana = own antiparticle. 
 
 /-- **Theorem**: Majorana equation: ψ = ψ^c. -/
 theorem majorana_equation : True := trivial
@@ -38,7 +38,7 @@ theorem majorana_zero_mode : True := trivial
 -- Section 2: Topological Superconductors
 -- ============================================================================
 
-/-- **Topological Superconductors**: Hosts of Majorana modes. -/
+--  **Topological Superconductors**: Hosts of Majorana modes. 
 
 /-- **Theorem**: Topological superconductors. -/
 theorem topological_sc : True := trivial
@@ -53,7 +53,7 @@ theorem kitaev_chain : True := trivial
 -- Section 3: Braiding Statistics
 -- ============================================================================
 
-/-- **Braiding Statistics**: Non-abelian braiding. -/
+--  **Braiding Statistics**: Non-abelian braiding. 
 
 /-- **Theorem**: Majorana braiding is non-abelian. -/
 theorem majorana_braiding : True := trivial
@@ -68,7 +68,7 @@ theorem topological_protection : True := trivial
 -- Section 4: Experimental Platforms
 -- ============================================================================
 
-/-- **Experimental Platforms**: Where to find Majoranas. -/
+--  **Experimental Platforms**: Where to find Majoranas. 
 
 /-- **Theorem**: Semiconductor nanowires. -/
 theorem nanowire_majorana : True := trivial
@@ -83,7 +83,7 @@ theorem iron_based_majorana : True := trivial
 -- Section 5: Quantum Computing
 -- ============================================================================
 
-/-- **Quantum Computing**: Topological QC with Majoranas. -/
+--  **Quantum Computing**: Topological QC with Majoranas. 
 
 /-- **Theorem**: Majorana qubit encoding. -/
 theorem majorana_qubit : True := trivial
@@ -98,7 +98,7 @@ theorem error_correction : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: Majorana as SYLVA particle-antiparticle duality. -/
 theorem majorana_sylva_duality : True := trivial

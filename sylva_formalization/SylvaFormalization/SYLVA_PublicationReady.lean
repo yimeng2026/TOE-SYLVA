@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Publication Criteria
 -- ============================================================================
 
-/-- **Publication Criteria**: Criteria for publication-ready results. -/
+--  **Publication Criteria**: Criteria for publication-ready results. 
 
 /-- **Theorem**: Rigor requirement. -/
 theorem RigorRequirement : True := trivial
@@ -40,7 +40,7 @@ theorem ReproducibilityRequirement : True := trivial
 -- Section 2: Manuscript Preparation
 -- ============================================================================
 
-/-- **Manuscript Preparation**: Manuscript preparation guidelines. -/
+--  **Manuscript Preparation**: Manuscript preparation guidelines. 
 
 /-- **Theorem**: Structure guidelines. -/
 theorem StructureGuidelines : True := trivial
@@ -58,7 +58,7 @@ theorem ReferenceFormatting : True := trivial
 -- Section 3: Peer Review Process
 -- ============================================================================
 
-/-- **Peer Review Process**: Peer review process formalization. -/
+--  **Peer Review Process**: Peer review process formalization. 
 
 /-- **Theorem**: Reviewer selection criteria. -/
 theorem ReviewerSelection : True := trivial
@@ -76,7 +76,7 @@ theorem RevisionProcess : True := trivial
 -- Section 4: Reproducibility
 -- ============================================================================
 
-/-- **Reproducibility**: Reproducibility requirements. -/
+--  **Reproducibility**: Reproducibility requirements. 
 
 /-- **Theorem**: Code availability. -/
 theorem CodeAvailability : True := trivial
@@ -94,7 +94,7 @@ theorem VerificationSteps : True := trivial
 -- Section 5: Publication Venues
 -- ============================================================================
 
-/-- **Publication Venues**: Appropriate publication venues. -/
+--  **Publication Venues**: Appropriate publication venues. 
 
 /-- **Theorem**: Mathematics journals. -/
 theorem MathJournals : True := trivial
@@ -112,7 +112,7 @@ theorem InterdisciplinaryJournals : True := trivial
 -- Section 6: Citation and Impact
 -- ============================================================================
 
-/-- **Citation and Impact**: Citation and impact tracking. -/
+--  **Citation and Impact**: Citation and impact tracking. 
 
 /-- **Theorem**: Citation tracking. -/
 theorem CitationTracking : True := trivial
@@ -130,7 +130,7 @@ theorem LongTermImpact : True := trivial
 -- Section 7: Open Science
 -- ============================================================================
 
-/-- **Open Science**: Open science practices. -/
+--  **Open Science**: Open science practices. 
 
 /-- **Theorem**: Open access publishing. -/
 theorem OpenAccess : True := trivial
@@ -148,7 +148,7 @@ theorem OpenSource : True := trivial
 -- Section 8: Publication Pipeline
 -- ============================================================================
 
-/-- **Publication Pipeline**: Pipeline from research to publication. -/
+--  **Publication Pipeline**: Pipeline from research to publication. 
 
 /-- **Theorem**: Research to draft. -/
 theorem ResearchToDraft : True := trivial

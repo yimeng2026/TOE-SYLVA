@@ -19,7 +19,7 @@ namespace Sylva.ConcurrencyTheory
 -- Section 1: Process Algebras
 -- ============================================================================
 
-/-- Process algebras (CCS, π-calculus) model concurrent systems as communicating processes. The SYLVA connection principle underlies process communication. -/
+--  Process algebras (CCS, π-calculus) model concurrent systems as communicating processes. The SYLVA connection principle underlies process communication. 
 
 /-- **Theorem**: Bisimulation captures observational equivalence of processes. -/
 theorem bisimulation_equivalence : True := trivial
@@ -31,7 +31,7 @@ theorem hennessy_milner_logic : True := trivial
 -- Section 2: Communicating Sequential Processes
 -- ============================================================================
 
-/-- CSP models concurrent systems as processes communicating via channels. It enables formal verification of concurrent behavior. The SYLVA connection principle governs CSP communication. -/
+--  CSP models concurrent systems as processes communicating via channels. It enables formal verification of concurrent behavior. The SYLVA connection principle governs CSP communication. 
 
 /-- **Theorem**: CSP traces model captures process behavior. -/
 theorem csp_traces_model : True := trivial
@@ -43,7 +43,7 @@ theorem petri_net_reachability : True := trivial
 -- Section 3: Petri Nets
 -- ============================================================================
 
-/-- Petri nets model concurrent systems as bipartite graphs of places and transitions. They capture causality and concurrency. The SYLVA dynamics principle underlies Petri net behavior. -/
+--  Petri nets model concurrent systems as bipartite graphs of places and transitions. They capture causality and concurrency. The SYLVA dynamics principle underlies Petri net behavior. 
 
 /-- **Theorem**: LTL model checking is PSPACE-complete. -/
 theorem ltl_model_checking : True := trivial
@@ -55,7 +55,7 @@ theorem ctl_model_checking : True := trivial
 -- Section 4: Bisimulation
 -- ============================================================================
 
-/-- Bisimulation is an equivalence relation on processes capturing observational equivalence. The SYLVA symmetry principle manifests as bisimulation. -/
+--  Bisimulation is an equivalence relation on processes capturing observational equivalence. The SYLVA symmetry principle manifests as bisimulation. 
 
 /-- **Theorem**: Deadlock detection is decidable for finite-state systems. -/
 theorem deadlock_detection : True := trivial
@@ -67,7 +67,7 @@ theorem fairness_scheduling : True := trivial
 -- Section 5: Model Checking
 -- ============================================================================
 
-/-- Model checking verifies temporal properties of concurrent systems through exhaustive state exploration. The SYLVA observation principle underlies model checking. -/
+--  Model checking verifies temporal properties of concurrent systems through exhaustive state exploration. The SYLVA observation principle underlies model checking. 
 
 /-- **Theorem**: π-calculus is Turing complete. -/
 theorem pi_calculus_expressive : True := trivial
@@ -79,7 +79,7 @@ theorem ccs_congruence : True := trivial
 -- Section 6: Temporal Logic
 -- ============================================================================
 
-/-- Temporal logics (LTL, CTL) specify properties of concurrent systems over time. The SYLVA causality principle governs temporal logic semantics. -/
+--  Temporal logics (LTL, CTL) specify properties of concurrent systems over time. The SYLVA causality principle governs temporal logic semantics. 
 
 /-- **Theorem**: The dining philosophers problem illustrates concurrency challenges. -/
 theorem king_farouk_example : True := trivial
@@ -91,7 +91,7 @@ theorem mutual_exclusion_lower_bound : True := trivial
 -- Section 7: Deadlock Freedom
 -- ============================================================================
 
-/-- Deadlock freedom ensures concurrent systems never reach deadlocked states. The SYLVA dynamics principle analyzes deadlock freedom. -/
+--  Deadlock freedom ensures concurrent systems never reach deadlocked states. The SYLVA dynamics principle analyzes deadlock freedom. 
 
 /-- **Theorem**: State space explosion limits model checking scalability. -/
 theorem state_space_explosion : True := trivial
@@ -103,7 +103,7 @@ theorem partial_order_reduction : True := trivial
 -- Section 8: Fairness
 -- ============================================================================
 
-/-- Fairness properties ensure that concurrent computations make progress. The SYLVA dynamics principle quantifies fairness. -/
+--  Fairness properties ensure that concurrent computations make progress. The SYLVA dynamics principle quantifies fairness. 
 
 /-- **Theorem**: Symbolic model checking uses BDDs for efficiency. -/
 theorem symbolic_model_checking : True := trivial
