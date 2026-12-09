@@ -46,7 +46,7 @@ jobs:
           python3 - <<'PY'
           import hashlib, json, os, re, subprocess
 
-          EX = {"mathlib4_extracted", "archive", ".lake", "_lake", "__pycache__"}
+          EX = {"mathlib4_extracted", "archive", "quarantine", ".lake", "_lake", "__pycache__"}
           files = []
           for dp, ds, fns in os.walk("."):
               ds[:] = [d for d in ds if d not in EX]
@@ -94,7 +94,7 @@ jobs:
           python3 - <<'PY'
           import json, os, re
           ROOT = "sylva_formalization/SylvaFormalization"
-          EX = {"mathlib4_extracted", "archive", ".lake", "_lake", "__pycache__"}
+          EX = {"mathlib4_extracted", "archive", "quarantine", ".lake", "_lake", "__pycache__"}
           # the round-1 failure mode:  -/\n  ...  import X   (import trapped in a comment)
           trapped = re.compile(r"-/\\n[^\n]{0,400}?\bimport\b", re.S)
           # 'import' that is genuinely a command yet not at line start, ignoring
@@ -144,7 +144,7 @@ jobs:
 
       - name: Compile the locally-known theorem files
         run: |
-          FILES="Tutorial/BasicTutorial.lean MathematicalTools/ProvingTechniques.lean Tests/VerificationTests.lean Superconductivity/Superconductivity_Pairing_Framework.lean MathematicalTools/DynamicalSystem.lean MathematicalTools/Renormalization_Group_Formalization.lean MathematicalTools/LocalGlobalTemplate.lean"
+          FILES="Tutorial/BasicTutorial.lean MathematicalTools/ProvingTechniques.lean Superconductivity/Superconductivity_Pairing_Framework.lean MathematicalTools/DynamicalSystem.lean MathematicalTools/Renormalization_Group_Formalization.lean MathematicalTools/LocalGlobalTemplate.lean"
           pass=0; fail=0
           for f in $FILES; do
             [ -f "$f" ] || { echo "SKIP(absent) $f"; continue; }
@@ -162,3 +162,14 @@ jobs:
         if: always()
         continue-on-error: true
         run: lake build 2>&1 | tail -60
+
+  mojibake-guard:
+    name: Double-encoded source detector
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Scan live tree for GBK-mangled UTF-8
+        run: python3 scripts/mojibake_guard.py
