@@ -43,6 +43,13 @@ jobs:
           export PATH="$HOME/.elan/bin:$PATH"
           lean --version
 
+      - name: Fetch dependencies and mathlib cache
+        working-directory: ${{ env.PKG_DIR }}
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake update
+          lake exe cache get
+
       - name: Classify a deterministic sample by running lean
         working-directory: ${{ env.PKG_DIR }}
         run: |
@@ -79,25 +86,31 @@ jobs:
           tally, blocking = {}, []
           for f in sample:
               try:
-                  r = subprocess.run(["lean", f], capture_output=True, timeout=60)
+                  r = subprocess.run(["lake", "env", "lean", f], capture_output=True, timeout=120)
                   d = (r.stdout.decode("utf-8", "replace") + r.stderr.decode("utf-8", "replace"))
               except subprocess.TimeoutExpired:
                   tally["TIMEOUT"] = tally.get("TIMEOUT", 0) + 1
                   continue
               lines = [l for l in d.splitlines() if l.strip()]
-              if r.returncode == 0 and not lines:
-                  k = "CLEAN"
-              elif any(PARSE.search(l) for l in lines):
+              if any(PARSE.search(l) for l in lines):
+                  # a parse error blocks the file whatever the exit code is
                   k = "PARSE_ERROR"
                   blocking.append((f, lines[0][:160]))
               elif any(DEP.search(l) for l in lines):
-                  k = "NEEDS_MATHLIB"
+                  # dependencies unresolved -> this file gives no parse verdict
+                  k = "NEEDS_DEPS"
+              elif r.returncode == 0 and not any("warning" in l.lower() for l in lines):
+                  k = "CLEAN"
+              elif r.returncode == 0:
+                  k = "CLEAN_WITH_WARNINGS"
               else:
-                  k = "OTHER"
+                  # it elaborated far enough to fail for semantic reasons:
+                  # that means it PARSED, so it must not be counted as undecisive
+                  k = "PARSED_SEMANTIC_FAIL"
               tally[k] = tally.get(k, 0) + 1
 
-          decisive = tally.get("PARSE_ERROR", 0) + tally.get("CLEAN", 0)
-          undec = tally.get("NEEDS_MATHLIB", 0)
+          undec = tally.get("NEEDS_DEPS", 0) + tally.get("TIMEOUT", 0)
+          decisive = len(sample) - undec
           print(json.dumps({"sampled": len(sample), "tally": tally,
                             "parse_blocking": len(blocking),
                             "always_tested": len(ALWAYS),
