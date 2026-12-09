@@ -32,12 +32,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Fetch dependencies and mathlib cache
-        working-directory: ${{ env.PKG_DIR }}
-        run: |
-          export PATH="$HOME/.elan/bin:$PATH"
-          lake update
-          lake exe cache get
 
       - name: Install pinned toolchain from package dir
         run: |
@@ -49,6 +43,13 @@ jobs:
           # (command not found). That silently skipped both measurement steps.
           export PATH="$HOME/.elan/bin:$PATH"
           lean --version
+
+      - name: Fetch dependencies and mathlib cache
+        working-directory: ${{ env.PKG_DIR }}
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake update
+          lake exe cache get
 
       - name: Syntax census (external imports kept, intra-package imports neutralised)
         working-directory: ${{ env.PKG_DIR }}
