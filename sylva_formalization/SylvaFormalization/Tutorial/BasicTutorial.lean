@@ -347,7 +347,9 @@ instance : LT Level where lt a b := a.toNat < b.toNat
 /-
 🎯 目标：证明 L0 < L7
 💡 提示：展开定义后使用 norm_num
--/\n\ntheorem exercise_4_1 : L0 < L7 := by
+-/
+
+theorem exercise_4_1 : L0 < L7 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -355,7 +357,9 @@ instance : LT Level where lt a b := a.toNat < b.toNat
 /-
 🎯 目标：如果 a ≤ b 且 b ≤ c，则 a ≤ c
 💡 提示：利用自然数的传递性
--/\n\ntheorem exercise_4_2 (a b c : Level) (h1 : a ≤ b) (h2 : b ≤ c) : a ≤ c := by
+-/
+
+theorem exercise_4_2 (a b c : Level) (h1 : a ≤ b) (h2 : b ≤ c) : a ≤ c := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -366,13 +370,17 @@ end Level
 -- SECTION 5: 元理论公理
 -- ============================================================================
 
-/-- Sylva 元理论公理 M1-M7 -/\n\ninductive MetaAxiom
+/-- Sylva 元理论公理 M1-M7 -/
+
+inductive MetaAxiom
   | M1 | M2 | M3 | M4 | M5 | M6 | M7
   deriving DecidableEq
 
 namespace MetaAxiom
 
-/-- 公理描述 -/\n\ndef description : MetaAxiom → String
+/-- 公理描述 -/
+
+def description : MetaAxiom → String
   | M1 => "Triadic Irreducibility: GF(3) foundation"
   | M2 => "Infinite Semiosis: Unlimited signification chains"
   | M3 => "Lifeworld Ground: Phenomenological foundation"
@@ -389,7 +397,9 @@ namespace MetaAxiom
 /-
 🎯 目标：证明两个不同的公理不相等
 💡 提示：使用 intro 和 cases
--/\n\ntheorem exercise_5_1 : M1 ≠ M2 := by
+-/
+
+theorem exercise_5_1 : M1 ≠ M2 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -397,7 +407,9 @@ namespace MetaAxiom
 /-
 🎯 目标：证明任意公理 a，description a 非空
 💡 提示：使用 intro 和 cases，然后计算每种情况
--/\n\ntheorem exercise_5_2 (a : MetaAxiom) : description a ≠ "" := by
+-/
+
+theorem exercise_5_2 (a : MetaAxiom) : description a ≠ "" := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
@@ -419,7 +431,9 @@ end MetaAxiom
 提示：
 - 可能需要计算 Phi_c 的近似值
 - 思考 137 这个数字的特殊性
--/\n\ntheorem challenge_Phi_c_positive : Phi.Phi_c > 0 := by
+-/
+
+theorem challenge_Phi_c_positive : Phi.Phi_c > 0 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rfl
 
