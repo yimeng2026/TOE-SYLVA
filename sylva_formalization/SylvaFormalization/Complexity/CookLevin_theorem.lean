@@ -257,12 +257,16 @@ def gateToCNF (C : BooleanCircuit) (idx : ℕ) : CNF :=
   else
     []
 
-/-- Full Tseitin encoding of a circuit -/\n\ndef circuitToCNF (C : BooleanCircuit) : CNF :=
+/-- Full Tseitin encoding of a circuit -/
+
+def circuitToCNF (C : BooleanCircuit) : CNF :=
   let gateClauses : CNF := List.flatten (List.map (gateToCNF C) (List.range C.nodes.length))
   let outputConstraint : CNF := [[Literal.pos C.outputIdx]]
   gateClauses ++ outputConstraint
 
-/-- Tseitin assignment: variable i gets the node evaluation value. -/\n\ndef tseitinAssignment (C : BooleanCircuit) (input : List Bool) : ℕ → Bool :=
+/-- Tseitin assignment: variable i gets the node evaluation value. -/
+
+def tseitinAssignment (C : BooleanCircuit) (input : List Bool) : ℕ → Bool :=
   λ v =>
     if h : v < C.nodes.length then
       evalNode C input v
@@ -352,10 +356,14 @@ lemma tseitin_satisfies_cnf (C : BooleanCircuit) (input : List Bool)
     simp [Clause.eval, Literal.eval, tseitinAssignment, C.output_bound]
     exact h_eq
 
-/-- Circuit satisfiability -/\n\ndef CircuitSatisfiable (C : BooleanCircuit) : Prop :=
+/-- Circuit satisfiability -/
+
+def CircuitSatisfiable (C : BooleanCircuit) : Prop :=
   ∃ (input : List Bool), CircuitEval C input = true
 
-/-- The key reduction property -/\n\ndef ReductionProperty (C : BooleanCircuit) (φ : CNF) : Prop :=
+/-- The key reduction property -/
+
+def ReductionProperty (C : BooleanCircuit) (φ : CNF) : Prop :=
   (∃ (input : List Bool), CircuitEval C input = true) ↔ CNFSatisfiable φ
 
 /-- Forward direction: Circuit SAT implies CNF-SAT -/
@@ -503,7 +511,9 @@ lemma circuit_to_cnf_backward (C : BooleanCircuit) :
     rw [h_pos]
   exact h_output
 
-/-- Full reduction correctness: The Cook-Levin Theorem -/\n\ntheorem circuit_sat_reduction_correct (C : BooleanCircuit) :
+/-- Full reduction correctness: The Cook-Levin Theorem -/
+
+theorem circuit_sat_reduction_correct (C : BooleanCircuit) :
     ReductionProperty C (circuitToCNF C) := by
   constructor
   · exact circuit_to_cnf_forward C
@@ -513,15 +523,21 @@ lemma circuit_to_cnf_backward (C : BooleanCircuit) :
 -- Section 7: NP-Completeness Framework
 -- ============================================
 
-/-- Polynomial time bound -/\n\ndef IsPolynomialTime (f : ℕ → ℕ) : Prop :=
+/-- Polynomial time bound -/
+
+def IsPolynomialTime (f : ℕ → ℕ) : Prop :=
   ∃ (c k : ℕ), c > 0 ∧ ∀ (n : ℕ), f n ≤ c * n ^ k
 
-/-- Decision problem in NP: verifiable in polynomial time -/\n\ndef InNP (problem : CNF → Prop) : Prop :=
+/-- Decision problem in NP: verifiable in polynomial time -/
+
+def InNP (problem : CNF → Prop) : Prop :=
   ∃ (verifier : CNF → List Bool → Bool) (p : ℕ → ℕ),
     IsPolynomialTime p ∧
     (∀ (φ : CNF), problem φ ↔ ∃ (cert : List Bool), verifier φ cert = true)
 
-/-- SAT is in NP (verification is polynomial-time checkable) -/\n\ntheorem SAT_InNP : InNP CNFSatisfiable := by
+/-- SAT is in NP (verification is polynomial-time checkable) -/
+
+theorem SAT_InNP : InNP CNFSatisfiable := by
   -- SAT verification: given a formula and an assignment, check if it satisfies all clauses
   use (λ φ assign => φ.eval (λ n => if n < assign.length then assign.get ⟨n, by omega⟩ else false))
   use (λ n => n * n) -- quadratic time for evaluation
@@ -556,18 +572,24 @@ lemma circuit_to_cnf_backward (C : BooleanCircuit) :
       use (λ n => if h : n < cert.length then cert.get ⟨n, h⟩ else false)
       exact h_cert
 
-/-- Polynomial-time reduction from problem A to problem B -/\n\ndef PolytimeReduction (A B : CNF → Prop) : Prop :=
+/-- Polynomial-time reduction from problem A to problem B -/
+
+def PolytimeReduction (A B : CNF → Prop) : Prop :=
   ∃ (f : CNF → CNF),
     (∀ (φ : CNF), A φ ↔ B (f φ)) ∧
     IsPolynomialTime (λ n => (f (List.replicate n [])).length)
 
-/-- SAT is NP-hard: any NP problem reduces to SAT -/\n\npostulate SAT_is_NP_hard (problem : CNF → Prop) (h_np : InNP problem) :
+/-- SAT is NP-hard: any NP problem reduces to SAT -/
+
+postulate SAT_is_NP_hard (problem : CNF → Prop) (h_np : InNP problem) :
     PolytimeReduction problem CNFSatisfiable
   -- Cook-Levin theorem core: any NP verifier can be compiled to a circuit
   -- and reduced to SAT via circuit-to-CNF reduction.
   -- Full proof requires circuit compilation framework formalization.
 
-/-- SAT is NP-complete -/\n\ntheorem SAT_is_NP_complete :
+/-- SAT is NP-complete -/
+
+theorem SAT_is_NP_complete :
     InNP CNFSatisfiable ∧ ∀ (problem : CNF → Prop), InNP problem → PolytimeReduction problem CNFSatisfiable := by
   constructor
   · exact SAT_InNP
@@ -605,7 +627,9 @@ open Sylva.CP004
     
     This completes the forward direction of the entropy gap equivalence.
     **Integration with CP004 module**.
-    -/\n\npostulate pneqnp_implies_positive_entropy_gap (TM : Type) [ComputationalModel TM]
+    -/
+
+postulate pneqnp_implies_positive_entropy_gap (TM : Type) [ComputationalModel TM]
     (h : P_neq_NP TM)
     (h_p_bounded : ∃ (C : ℕ), C > 0 ∧ ∀ (L : Language), L ∈ ClassP TM → descriptionComplexity TM L ≤ C)
     (h_sep : ∀ (L : Language), L ∈ ClassNP TM \ ClassP TM → 
@@ -616,7 +640,9 @@ open Sylva.CP004
   -- The entropy gap inf(NP\P) - sup(P) > 0 follows from the separation assumption.
   -- Full proof requires analyzing the exact relationship between sInf and sSup.
 
-/-- Cook-Levin theorem with CP004 entropy gap connection -/\n\npostulate cook_levin_entropy_connection (TM : Type) [ComputationalModel TM]
+/-- Cook-Levin theorem with CP004 entropy gap connection -/
+
+postulate cook_levin_entropy_connection (TM : Type) [ComputationalModel TM]
     (h : P_neq_NP TM) :
     EntropyGap TM > 0
   -- SAT's NP-completeness implies the separation needed for positive entropy gap.
