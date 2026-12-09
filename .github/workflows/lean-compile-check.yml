@@ -38,6 +38,9 @@ jobs:
           curl -sSfL https://github.com/leanprover/elan/releases/latest/download/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
           ./elan-init -y --default-toolchain "$TC"
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          # $GITHUB_PATH only applies to the NEXT step, so calling lean here exits 127
+          # (command not found). That silently skipped both measurement steps.
+          export PATH="$HOME/.elan/bin:$PATH"
           lean --version
 
       - name: Classify a deterministic sample by running lean
@@ -57,6 +60,16 @@ jobs:
           # deterministic sample: every file whose sha256(path) mod 90 == 0, capped
           sample = [f for f in files
                     if int(hashlib.sha256(f.encode()).hexdigest()[:8], 16) % 90 == 0][:220]
+          # A mod-90 sample misses any given file with ~99% probability, so known
+          # regressions and known-good controls are ALWAYS tested on top of the sample.
+          ALWAYS = ["Tests/VerificationTests.lean",
+                    "Superconductivity/RadiationTracker.lean",
+                    "Tutorial/BasicTutorial.lean",
+                    "MathematicalTools/LocalGlobalTemplate.lean"]
+          for a in ALWAYS:
+              ap = os.path.join(".", a)
+              if os.path.exists(ap) and ap not in sample:
+                  sample.append(ap)
 
           PARSE = re.compile(r"unexpected token|expected command|expected token"
                              r"|unexpected identifier|unfinished string|expected after"
@@ -83,8 +96,19 @@ jobs:
                   k = "OTHER"
               tally[k] = tally.get(k, 0) + 1
 
+          decisive = tally.get("PARSE_ERROR", 0) + tally.get("CLEAN", 0)
+          undec = tally.get("NEEDS_MATHLIB", 0)
           print(json.dumps({"sampled": len(sample), "tally": tally,
-                            "parse_blocking": len(blocking)}))
+                            "parse_blocking": len(blocking),
+                            "always_tested": len(ALWAYS),
+                            "coverage_decisive": round(decisive / max(1, len(sample)), 3),
+                            "coverage_undecisive": round(undec / max(1, len(sample)), 3)}))
+          # R9: the instrument must state its own blindness. Most corpus files import Mathlib,
+          # so without the cache they are classified NEEDS_MATHLIB and give no parse verdict.
+          if undec / max(1, len(sample)) > 0.90:
+              print("NOTE: parse verdicts available for only %d/%d sampled files; "
+                    "the rest are undecisive without mathlib - do not read 0 as 'clean corpus'"
+                    % (decisive, len(sample)))
           for f, msg in blocking[:25]:
               print("BLOCK", f, "::", msg)
           PY
