@@ -244,7 +244,9 @@ postulate factor_detection_main_theorem (p : ℕ) [Fact p.Prime] :
   -- degenerates. The known factors 2, 5, 19 divide β = 2^202711 - 3 by construction,
   -- and any other prime factor p > 19 also divides β.
 
-/-- Complexity guarantee: single factor detection is O(log p) -/\n\ntheorem complexity_guarantee (p : ℕ) [Fact p.Prime] :
+/-- Complexity guarantee: single factor detection is O(log p) -/
+
+theorem complexity_guarantee (p : ℕ) [Fact p.Prime] :
     ∃ c : ℕ, c ≤ 100 ∧ detectionComplexity p ≤ c * (Nat.log 2 p + 1) := by
   use 20
   constructor
