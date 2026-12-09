@@ -530,7 +530,9 @@ def LocalEulerFactorData : Type := ℕ → ℝ  -- 简化：p ↦ a_p
 
   3. 实现descent为从Euler乘积构造L函数
 
-  4. 实现restriction为从L函数提取Euler因子 -/\n\ndef BSDLocalGlobalTemplate :=
+  4. 实现restriction为从L函数提取Euler因子 -/
+
+def BSDLocalGlobalTemplate :=
 
   LocalGlobalPrinciple LocalEulerFactorData (ℝ × ℝ) ℕ
 
@@ -544,7 +546,9 @@ namespace HodgeTemplate
 
 
 
-/-- Hodge问题的Local数据类型模板 -/\n\ndef LocalFormData : Type := ℕ → ℕ → ℂ  -- 简化：(p,q) ↦ 微分形式
+/-- Hodge问题的Local数据类型模板 -/
+
+def LocalFormData : Type := ℕ → ℕ → ℂ  -- 简化：(p,q) ↦ 微分形式
 
 
 
@@ -560,7 +564,9 @@ namespace HodgeTemplate
 
   3. 实现descent为从局部形式构造全局闭链
 
-  4. 实现restriction为从闭链提取局部形式 -/\n\ndef HodgeLocalGlobalTemplate :=
+  4. 实现restriction为从闭链提取局部形式 -/
+
+def HodgeLocalGlobalTemplate :=
 
   LocalGlobalPrinciple LocalFormData (Σ (k : ℕ), Type) ℕ
 
@@ -574,7 +580,9 @@ namespace RiemannHypothesisTemplate
 
 
 
-/-- RH问题的Local数据类型模板 -/\n\ndef LocalZeroData : Type := ℝ × ℝ  -- 零点区间 (lower, upper)
+/-- RH问题的Local数据类型模板 -/
+
+def LocalZeroData : Type := ℝ × ℝ  -- 零点区间 (lower, upper)
 
 
 
@@ -590,7 +598,9 @@ namespace RiemannHypothesisTemplate
 
   3. 实现descent为从零点区间构造临界线零点集
 
-  4. 实现restriction为从零点集提取特定区间 -/\n\ndef RHLocalGlobalTemplate :=
+  4. 实现restriction为从零点集提取特定区间 -/
+
+def RHLocalGlobalTemplate :=
 
   LocalGlobalPrinciple LocalZeroData (Set ℂ) ℕ
 
@@ -652,7 +662,9 @@ lemma descent_uniqueness {L G Idx : Type*}
 
 
 
-/-- 复合下降定义 - 返回G2类型的全局对象 -/\n\ndef descent_compose {L1 G1 G2 Idx1 Idx2 : Type*}
+/-- 复合下降定义 - 返回G2类型的全局对象 -/
+
+def descent_compose {L1 G1 G2 Idx1 Idx2 : Type*}
 
     [LG1 : LocalGlobalPrinciple L1 G1 Idx1]
 
@@ -698,7 +710,9 @@ lemma descent_uniqueness {L G Idx : Type*}
 
 
 
-  使用此结构可以更方便地创建Local-Global实例。 -/\n\nstructure LocalGlobalInstance (L G Idx : Type*) where
+  使用此结构可以更方便地创建Local-Global实例。 -/
+
+structure LocalGlobalInstance (L G Idx : Type*) where
 
   /-- 索引偏序 -/
 
