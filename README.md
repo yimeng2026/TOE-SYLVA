@@ -159,3 +159,17 @@ python scripts/verify_honest_repo.py
 ## 9. 许可
 
 本仓库采用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](LICENSE)。论文和综述属于探索性研究材料，不因放入仓库而自动获得同行评议地位。
+
+## 🔗 关联项目（千界花园）
+
+| 项目 | 关系 |
+|---|---|
+| [sylva-compile-baseline](https://github.com/yimeng2026/sylva-compile-baseline) | 可编译基线 |
+| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 证据格式单一映射源 |
+| [ria-instruments](https://github.com/yimeng2026/ria-instruments) | 审计复算脚本 |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+---
+
+**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
