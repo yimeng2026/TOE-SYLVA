@@ -600,7 +600,7 @@ def DisciplineDatabase : List Discipline := [
 -- Section 3: The Formalization Hierarchy — Partial Order and Dominance Relations
 -- ============================================================================
 
-/-- **The formalization hierarchy** is a partial order on disciplines. D₁ ⊳ D₂ (D₁ dominates D₂ in
+/- **The formalization hierarchy** is a partial order on disciplines. D₁ ⊳ D₂ (D₁ dominates D₂ in
     formalization) if D₁ is in D₂'s foundational dependencies and D₁ has strictly higher formalization degree.
 
     This is a **strict partial order**:
@@ -891,7 +891,7 @@ theorem methodology_export_transitivity (A B C : String)
 -- Section 6: The Formalization DAG — Structural Properties of the Hierarchy
 -- ============================================================================
 
-/-- **The formalization DAG** (directed acyclic graph) is the graph whose nodes are disciplines and whose
+/- **The formalization DAG** (directed acyclic graph) is the graph whose nodes are disciplines and whose
     edges are the formalization dominance relation. The DAG has the following structural properties:
 
     1. **Unique source**: Mathematics (and Logic) is the unique source node (in-degree 0). Every other

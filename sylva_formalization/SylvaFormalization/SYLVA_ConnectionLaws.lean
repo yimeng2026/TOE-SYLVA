@@ -1681,7 +1681,7 @@ def ConnectionLawGraphAverageDegree : ℝ :=
 def HubDomains (threshold : ℕ) : List (String × ℕ) :=
   AllDomains.map (fun d => (d, ConnectionCountByDomain d)) |>.filter (fun (_, count) => count ≥ threshold)
 
-/-- **The centrality of Mathematics**: Mathematics is the hub domain because every other domain uses
+/- **The centrality of Mathematics**: Mathematics is the hub domain because every other domain uses
     mathematical structures. The connection count of Mathematics is the highest because it is the language
     of all domains. -/
 
