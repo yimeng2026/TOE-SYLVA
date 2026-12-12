@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Berry Phase Definition
 -- ============================================================================
 
-/-- **Berry Phase Definition**: Geometric phase from adiabatic evolution. -/
+--  **Berry Phase Definition**: Geometric phase from adiabatic evolution. 
 
 /-- **Theorem**: Berry phase = ∮A·dk. -/
 theorem berry_phase_definition : True := trivial
@@ -38,7 +38,7 @@ theorem berry_curvature : True := trivial
 -- Section 2: Geometric Interpretation
 -- ============================================================================
 
-/-- **Geometric Interpretation**: Berry phase as holonomy. -/
+--  **Geometric Interpretation**: Berry phase as holonomy. 
 
 /-- **Theorem**: Berry phase as fiber bundle holonomy. -/
 theorem berry_holonomy : True := trivial
@@ -53,7 +53,7 @@ theorem first_chern_class : True := trivial
 -- Section 3: Physical Consequences
 -- ============================================================================
 
-/-- **Physical Consequences**: Observable effects. -/
+--  **Physical Consequences**: Observable effects. 
 
 /-- **Theorem**: Aharonov-Anandan non-adiabatic phase. -/
 theorem aharonov_anandan : True := trivial
@@ -68,7 +68,7 @@ theorem geometric_phase_chemistry : True := trivial
 -- Section 4: Berry Phase in Solids
 -- ============================================================================
 
-/-- **Berry Phase in Solids**: Berry phase in condensed matter. -/
+--  **Berry Phase in Solids**: Berry phase in condensed matter. 
 
 /-- **Theorem**: Berry phase in band structure. -/
 theorem berry_solid : True := trivial
@@ -83,7 +83,7 @@ theorem berry_magnetism : True := trivial
 -- Section 5: Modern Developments
 -- ============================================================================
 
-/-- **Modern Developments**: Recent advances. -/
+--  **Modern Developments**: Recent advances. 
 
 /-- **Theorem**: Non-abelian Berry phase. -/
 theorem non_abelian_berry : True := trivial
@@ -98,7 +98,7 @@ theorem quantum_metric : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: Berry phase realizes SYLVA geometry. -/
 theorem berry_sylva_geometry : True := trivial

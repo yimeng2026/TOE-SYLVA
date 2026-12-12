@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Dimensional Constants
 -- ============================================================================
 
-/-- **Dimensional Constants**: Dimensional fundamental constants. -/
+--  **Dimensional Constants**: Dimensional fundamental constants. 
 
 /-- **Theorem**: Speed of light c. -/
 theorem SpeedOfLight : True := trivial
@@ -40,7 +40,7 @@ theorem BoltzmannConstant : True := trivial
 -- Section 2: Dimensionless Constants
 -- ============================================================================
 
-/-- **Dimensionless Constants**: Dimensionless fundamental constants. -/
+--  **Dimensionless Constants**: Dimensionless fundamental constants. 
 
 /-- **Theorem**: Fine structure constant α. -/
 theorem FineStructure : True := trivial
@@ -58,7 +58,7 @@ theorem CosmologicalConstant : True := trivial
 -- Section 3: Derived Constants
 -- ============================================================================
 
-/-- **Derived Constants**: Constants derived from fundamental ones. -/
+--  **Derived Constants**: Constants derived from fundamental ones. 
 
 /-- **Theorem**: Planck length ℓ_P. -/
 theorem PlanckLength : True := trivial
@@ -76,7 +76,7 @@ theorem PlanckEnergy : True := trivial
 -- Section 4: Constant Relationships
 -- ============================================================================
 
-/-- **Constant Relationships**: Relationships between constants. -/
+--  **Constant Relationships**: Relationships between constants. 
 
 /-- **Theorem**: α = e²/(4πε₀ℏc). -/
 theorem AlphaExpression : True := trivial
@@ -94,7 +94,7 @@ theorem AnthropicConstraints : True := trivial
 -- Section 5: Derivation Attempts
 -- ============================================================================
 
-/-- **Derivation Attempts**: Attempts to derive constants from first principles. -/
+--  **Derivation Attempts**: Attempts to derive constants from first principles. 
 
 /-- **Theorem**: Derivation of α (Eddington, Wyler). -/
 theorem AlphaDerivation : True := trivial
@@ -112,7 +112,7 @@ theorem SYLVA_DerivationAttempts : True := trivial
 -- Section 6: Measurement Precision
 -- ============================================================================
 
-/-- **Measurement Precision**: Precision of constant measurements. -/
+--  **Measurement Precision**: Precision of constant measurements. 
 
 /-- **Theorem**: CODATA recommended values. -/
 theorem CODATA_Values : True := trivial
@@ -130,7 +130,7 @@ theorem ConsistencyChecks : True := trivial
 -- Section 7: Constant Hierarchy
 -- ============================================================================
 
-/-- **Constant Hierarchy**: Hierarchy of constants in SYLVA. -/
+--  **Constant Hierarchy**: Hierarchy of constants in SYLVA. 
 
 /-- **Theorem**: Fundamental layer constants. -/
 theorem FundamentalLayer : True := trivial
@@ -148,7 +148,7 @@ theorem HierarchyPrinciple : True := trivial
 -- Section 8: Open Problems
 -- ============================================================================
 
-/-- **Open Problems**: Open problems about physical constants. -/
+--  **Open Problems**: Open problems about physical constants. 
 
 /-- **Theorem**: Large number problem (Dirac). -/
 theorem LargeNumberProblem : True := trivial

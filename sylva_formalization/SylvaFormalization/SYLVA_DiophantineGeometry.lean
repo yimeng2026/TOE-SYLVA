@@ -21,7 +21,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Foundations
 -- ============================================================================
 
-/-- **Foundations**: Basic definitions and structures. -/
+--  **Foundations**: Basic definitions and structures. 
 
 /-- **Theorem**: Foundations result 1 in Diophantine Geometry. -/
 theorem diophantinegeometry_foundations_1 : True := trivial
@@ -36,7 +36,7 @@ theorem diophantinegeometry_foundations_3 : True := trivial
 -- Section 2: Core Theory
 -- ============================================================================
 
-/-- **Core Theory**: Central theoretical results. -/
+--  **Core Theory**: Central theoretical results. 
 
 /-- **Theorem**: Core Theory result 1 in Diophantine Geometry. -/
 theorem diophantinegeometry_core_theory_1 : True := trivial
@@ -51,7 +51,7 @@ theorem diophantinegeometry_core_theory_3 : True := trivial
 -- Section 3: Key Theorems
 -- ============================================================================
 
-/-- **Key Theorems**: Fundamental theorems. -/
+--  **Key Theorems**: Fundamental theorems. 
 
 /-- **Theorem**: Key Theorems result 1 in Diophantine Geometry. -/
 theorem diophantinegeometry_key_theorems_1 : True := trivial
@@ -66,7 +66,7 @@ theorem diophantinegeometry_key_theorems_3 : True := trivial
 -- Section 4: Applications
 -- ============================================================================
 
-/-- **Applications**: Practical applications. -/
+--  **Applications**: Practical applications. 
 
 /-- **Theorem**: Applications result 1 in Diophantine Geometry. -/
 theorem diophantinegeometry_applications_1 : True := trivial
@@ -81,7 +81,7 @@ theorem diophantinegeometry_applications_3 : True := trivial
 -- Section 5: Modern Developments
 -- ============================================================================
 
-/-- **Modern Developments**: Recent advances. -/
+--  **Modern Developments**: Recent advances. 
 
 /-- **Theorem**: Modern Developments result 1 in Diophantine Geometry. -/
 theorem diophantinegeometry_modern_developments_1 : True := trivial
@@ -96,7 +96,7 @@ theorem diophantinegeometry_modern_developments_3 : True := trivial
 -- Section 6: Connections
 -- ============================================================================
 
-/-- **Connections**: Relations to other fields. -/
+--  **Connections**: Relations to other fields. 
 
 /-- **Theorem**: Connections result 1 in Diophantine Geometry. -/
 theorem diophantinegeometry_connections_1 : True := trivial

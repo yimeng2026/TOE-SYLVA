@@ -21,7 +21,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Mathlib Overview
 -- ============================================================================
 
-/-- **Mathlib Overview**: Mathlib is the community mathematical library for Lean 4. -/
+--  **Mathlib Overview**: Mathlib is the community mathematical library for Lean 4. 
 
 /-- **Theorem**: Mathlib covers algebra, analysis, topology, etc.. -/
 theorem mathlib_scope : True := trivial
@@ -36,7 +36,7 @@ theorem mathlib_community : True := trivial
 -- Section 2: SYLVA-Mathlib Interface
 -- ============================================================================
 
-/-- **SYLVA-Mathlib Interface**: The interface between SYLVA and Mathlib. -/
+--  **SYLVA-Mathlib Interface**: The interface between SYLVA and Mathlib. 
 
 /-- **Theorem**: SYLVA builds on Mathlib foundations. -/
 theorem sylva_uses_mathlib : True := trivial
@@ -51,7 +51,7 @@ theorem interface_clean : True := trivial
 -- Section 3: Reuse Strategy
 -- ============================================================================
 
-/-- **Reuse Strategy**: Strategy for reusing Mathlib results in SYLVA. -/
+--  **Reuse Strategy**: Strategy for reusing Mathlib results in SYLVA. 
 
 /-- **Theorem**: SYLVA reuses Mathlib definitions where possible. -/
 theorem reuse_definitions : True := trivial
@@ -66,7 +66,7 @@ theorem reuse_tactics : True := trivial
 -- Section 4: Extension Strategy
 -- ============================================================================
 
-/-- **Extension Strategy**: Strategy for extending Mathlib with SYLVA results. -/
+--  **Extension Strategy**: Strategy for extending Mathlib with SYLVA results. 
 
 /-- **Theorem**: SYLVA extends Mathlib with physics. -/
 theorem extension_physics : True := trivial
@@ -81,7 +81,7 @@ theorem extension_contribution : True := trivial
 -- Section 5: Compatibility Maintenance
 -- ============================================================================
 
-/-- **Compatibility Maintenance**: Maintaining compatibility with Mathlib updates. -/
+--  **Compatibility Maintenance**: Maintaining compatibility with Mathlib updates. 
 
 /-- **Theorem**: SYLVA tracks Mathlib version. -/
 theorem compatibility_tracking : True := trivial
@@ -96,7 +96,7 @@ theorem compatibility_updates : True := trivial
 -- Section 6: Performance Optimization
 -- ============================================================================
 
-/-- **Performance Optimization**: Optimizing SYLVA performance with Mathlib. -/
+--  **Performance Optimization**: Optimizing SYLVA performance with Mathlib. 
 
 /-- **Theorem**: SYLVA profiles performance. -/
 theorem performance_profiling : True := trivial
@@ -111,7 +111,7 @@ theorem performance_caching : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: The Mathlib bridge connects SYLVA to the math community. -/
+--  **SYLVA Connection**: The Mathlib bridge connects SYLVA to the math community. 
 
 /-- **Theorem**: The bridge connects SYLVA to the community. -/
 theorem bridge_to_community : True := trivial

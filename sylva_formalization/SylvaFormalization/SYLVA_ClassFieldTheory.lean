@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Local Class Field Theory
 -- ============================================================================
 
-/-- **Local Class Field Theory**: Local CFT for local fields. -/
+--  **Local Class Field Theory**: Local CFT for local fields. 
 
 /-- **Theorem**: Local reciprocity map: K* -> Gal(K^ab/K). -/
 theorem local_reciprocity : True := trivial
@@ -40,7 +40,7 @@ theorem lubin_tate_theory : True := trivial
 -- Section 2: Global Class Field Theory
 -- ============================================================================
 
-/-- **Global Class Field Theory**: Global CFT for number fields. -/
+--  **Global Class Field Theory**: Global CFT for number fields. 
 
 /-- **Theorem**: Global reciprocity: idele class group -> Galois group. -/
 theorem global_reciprocity : True := trivial
@@ -58,7 +58,7 @@ theorem takagi_existence : True := trivial
 -- Section 3: Explicit Class Field Theory
 -- ============================================================================
 
-/-- **Explicit Class Field Theory**: Explicit constructions. -/
+--  **Explicit Class Field Theory**: Explicit constructions. 
 
 /-- **Theorem**: Kronecker-Weber: Q^ab is union of cyclotomic fields. -/
 theorem kronecker_weber : True := trivial
@@ -76,7 +76,7 @@ theorem hilbert_12 : True := trivial
 -- Section 4: Cohomological Methods
 -- ============================================================================
 
-/-- **Cohomological Methods**: Group cohomology approach. -/
+--  **Cohomological Methods**: Group cohomology approach. 
 
 /-- **Theorem**: Group cohomology H^n(G, M). -/
 theorem group_cohomology : True := trivial
@@ -94,7 +94,7 @@ theorem neukirch_method : True := trivial
 -- Section 5: Geometric Class Field Theory
 -- ============================================================================
 
-/-- **Geometric Class Field Theory**: Function field analog. -/
+--  **Geometric Class Field Theory**: Function field analog. 
 
 /-- **Theorem**: CFT for function fields of curves over finite fields. -/
 theorem function_field_cft : True := trivial
@@ -112,7 +112,7 @@ theorem weil_pairing : True := trivial
 -- Section 6: Nonabelian Class Field Theory
 -- ============================================================================
 
-/-- **Nonabelian Class Field Theory**: Beyond abelian extensions. -/
+--  **Nonabelian Class Field Theory**: Beyond abelian extensions. 
 
 /-- **Theorem**: Langlands program as nonabelian CFT. -/
 theorem langlands_program : True := trivial

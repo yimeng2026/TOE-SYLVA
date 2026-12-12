@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Yang-Mills Theory
 -- ============================================================================
 
-/-- **Yang-Mills Theory**: Yang-Mills theory is the non-abelian generalization of Maxwell's theory — it is the foundation of the Standard Model. -/
+--  **Yang-Mills Theory**: Yang-Mills theory is the non-abelian generalization of Maxwell's theory — it is the foundation of the Standard Model. 
 
 /-- **YangMills**: Yang-Mills Theory structure. -/
 structure YangMills where
@@ -41,7 +41,7 @@ theorem bianchi_identity : True := trivial
 -- Section 2: Instantons
 -- ============================================================================
 
-/-- **Instantons**: Instantons are self-dual solutions to the Euclidean Yang-Mills equations — they tunnel between topological sectors. -/
+--  **Instantons**: Instantons are self-dual solutions to the Euclidean Yang-Mills equations — they tunnel between topological sectors. 
 
 /-- **Instanton**: Instantons structure. -/
 structure Instanton where
@@ -58,7 +58,7 @@ theorem instanton_tunneling : True := trivial
 -- Section 3: Magnetic Monopoles
 -- ============================================================================
 
-/-- **Magnetic Monopoles**: Magnetic monopoles are solitonic solutions carrying magnetic charge — they arise in spontaneously broken gauge theories. -/
+--  **Magnetic Monopoles**: Magnetic monopoles are solitonic solutions carrying magnetic charge — they arise in spontaneously broken gauge theories. 
 
 /-- **MagneticMonopole**: Magnetic Monopoles structure. -/
 structure MagneticMonopole where
@@ -75,7 +75,7 @@ theorem t_hooft_polyakov_monopole : True := trivial
 -- Section 4: Theta Vacua
 -- ============================================================================
 
-/-- **Theta Vacua**: The theta parameter labels topological sectors — it gives rise to the strong CP problem. -/
+--  **Theta Vacua**: The theta parameter labels topological sectors — it gives rise to the strong CP problem. 
 
 /-- **ThetaVacuum**: Theta Vacua structure. -/
 structure ThetaVacuum where
@@ -92,7 +92,7 @@ theorem strong_cp_problem : True := trivial
 -- Section 5: Confinement and Asymptotic Freedom
 -- ============================================================================
 
-/-- **Confinement and Asymptotic Freedom**: Non-abelian gauge theories exhibit asymptotic freedom at high energy and confinement at low energy. -/
+--  **Confinement and Asymptotic Freedom**: Non-abelian gauge theories exhibit asymptotic freedom at high energy and confinement at low energy. 
 
 /-- **AsymptoticFreedom**: Confinement and Asymptotic Freedom structure. -/
 structure AsymptoticFreedom where
@@ -108,7 +108,7 @@ theorem confinement_hypothesis : True := trivial
 -- Section 6: Anomalies
 -- ============================================================================
 
-/-- **Anomalies**: Anomalies are quantum violations of classical symmetries — they must cancel for consistency. -/
+--  **Anomalies**: Anomalies are quantum violations of classical symmetries — they must cancel for consistency. 
 
 /-- **Anomaly**: Anomalies structure. -/
 structure Anomaly where

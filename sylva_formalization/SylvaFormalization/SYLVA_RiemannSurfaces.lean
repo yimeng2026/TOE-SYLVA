@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Riemann Surface Definition
 -- ============================================================================
 
-/-- **Riemann Surface Definition**: A Riemann surface is a 1-dimensional complex manifold — it is locally like the complex plane C. -/
+--  **Riemann Surface Definition**: A Riemann surface is a 1-dimensional complex manifold — it is locally like the complex plane C. 
 
 /-- **RiemannSurface**: Riemann Surface Definition structure. -/
 structure RiemannSurface where
@@ -40,7 +40,7 @@ theorem genus_classification : True := trivial
 -- Section 2: Uniformization Theorem
 -- ============================================================================
 
-/-- **Uniformization Theorem**: The uniformization theorem classifies simply connected Riemann surfaces — they are C, the disk D, or the sphere P¹. -/
+--  **Uniformization Theorem**: The uniformization theorem classifies simply connected Riemann surfaces — they are C, the disk D, or the sphere P¹. 
 
 /-- **UniformizationTheorem**: Uniformization Theorem structure. -/
 structure UniformizationTheorem where
@@ -57,7 +57,7 @@ theorem hyperbolic_generic : True := trivial
 -- Section 3: Moduli Space
 -- ============================================================================
 
-/-- **Moduli Space**: The moduli space M_g parametrizes Riemann surfaces of genus g — it is a complex orbifold of dimension 3g-3. -/
+--  **Moduli Space**: The moduli space M_g parametrizes Riemann surfaces of genus g — it is a complex orbifold of dimension 3g-3. 
 
 /-- **ModuliSpace**: Moduli Space structure. -/
 structure ModuliSpace where
@@ -74,7 +74,7 @@ theorem moduli_not_compact : True := trivial
 -- Section 4: Algebraic Curves
 -- ============================================================================
 
-/-- **Algebraic Curves**: Every compact Riemann surface is an algebraic curve — this is the Riemann existence theorem. -/
+--  **Algebraic Curves**: Every compact Riemann surface is an algebraic curve — this is the Riemann existence theorem. 
 
 /-- **AlgebraicCurve**: Algebraic Curves structure. -/
 structure AlgebraicCurve where
@@ -91,7 +91,7 @@ theorem riemann_roch_theorem : True := trivial
 -- Section 5: Divisors and Line Bundles
 -- ============================================================================
 
-/-- **Divisors and Line Bundles**: Divisors encode zeros and poles of meromorphic functions — they classify line bundles via Picard group. -/
+--  **Divisors and Line Bundles**: Divisors encode zeros and poles of meromorphic functions — they classify line bundles via Picard group. 
 
 /-- **Divisor**: Divisors and Line Bundles structure. -/
 structure Divisor where
@@ -108,7 +108,7 @@ theorem degree_map_picard : True := trivial
 -- Section 6: Teichmüller Theory
 -- ============================================================================
 
-/-- **Teichmüller Theory**: Teichmüller space T_g is the universal cover of moduli space — it carries a natural metric. -/
+--  **Teichmüller Theory**: Teichmüller space T_g is the universal cover of moduli space — it carries a natural metric. 
 
 /-- **TeichmullerSpace**: Teichmüller Theory structure. -/
 structure TeichmullerSpace where

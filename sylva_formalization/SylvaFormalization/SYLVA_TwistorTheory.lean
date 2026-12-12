@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Twistor Space PT
 -- ============================================================================
 
-/-- **Twistor Space PT**: Twistor space PT is CP^3 \ CP^1, a 3-complex-dimensional space encoding light rays in Minkowski spacetime. Points in spacetime correspond to Riemann spheres (CP^1) in PT. -/
+--  **Twistor Space PT**: Twistor space PT is CP^3 \ CP^1, a 3-complex-dimensional space encoding light rays in Minkowski spacetime. Points in spacetime correspond to Riemann spheres (CP^1) in PT. 
 
 /-- **Theorem**: Twistor space PT = CP^3 \ CP^1 is a 3-complex-dimensional manifold. -/
 theorem twistor_space_definition : True := trivial
@@ -35,7 +35,7 @@ theorem incidence_relation : True := trivial
 -- Section 2: Incidence Relation
 -- ============================================================================
 
-/-- **Incidence Relation**: The incidence relation Z^α = (ω^A, π_{A'}) connects twistor coordinates to spacetime spinors, with x^{AA'} = (ω^A \bar{π}^{A'} - \bar{ω}^{A'} π^A)/(|π|^2). -/
+--  **Incidence Relation**: The incidence relation Z^α = (ω^A, π_{A'}) connects twistor coordinates to spacetime spinors, with x^{AA'} = (ω^A \bar{π}^{A'} - \bar{ω}^{A'} π^A)/(|π|^2). 
 
 /-- **Theorem**: Light rays in Minkowski space correspond to lines in twistor space PT. -/
 theorem light_rays_as_lines : True := trivial
@@ -47,7 +47,7 @@ theorem penrose_transform : True := trivial
 -- Section 3: Massless Field Equations
 -- ============================================================================
 
-/-- **Massless Field Equations**: Massless field equations (e.g., Maxwell, linearized gravity) are equivalent to contour integrals of holomorphic functions on twistor space — the Penrose transform. -/
+--  **Massless Field Equations**: Massless field equations (e.g., Maxwell, linearized gravity) are equivalent to contour integrals of holomorphic functions on twistor space — the Penrose transform. 
 
 /-- **Theorem**: Maxwell field strength F_{AA'BB'} arises from H^1(PT, O(-4)). -/
 theorem maxwell_from_twistor : True := trivial
@@ -59,7 +59,7 @@ theorem nonlinear_graviton : True := trivial
 -- Section 4: Nonlinear Graviton
 -- ============================================================================
 
-/-- **Nonlinear Graviton**: Penrose's nonlinear graviton construction encodes self-dual Ricci-flat spacetimes as deformations of twistor space, providing a complex-geometric approach to gravity. -/
+--  **Nonlinear Graviton**: Penrose's nonlinear graviton construction encodes self-dual Ricci-flat spacetimes as deformations of twistor space, providing a complex-geometric approach to gravity. 
 
 /-- **Theorem**: Anti-self-dual Yang-Mills fields ↔ holomorphic bundles on PT. -/
 theorem ward_construction : True := trivial
@@ -71,7 +71,7 @@ theorem positive_frequency : True := trivial
 -- Section 5: Ward Construction
 -- ============================================================================
 
-/-- **Ward Construction**: The Ward construction encodes Yang-Mills instantons and monopoles as holomorphic vector bundles on twistor space, unifying gauge theory with complex geometry. -/
+--  **Ward Construction**: The Ward construction encodes Yang-Mills instantons and monopoles as holomorphic vector bundles on twistor space, unifying gauge theory with complex geometry. 
 
 /-- **Theorem**: Twistor space is naturally conformally invariant. -/
 theorem twistor_conformal_invariance : True := trivial
@@ -80,7 +80,7 @@ theorem twistor_conformal_invariance : True := trivial
 -- Section 6: Twistor Particle Program
 -- ============================================================================
 
-/-- **Twistor Particle Program**: The twistor particle program describes massive particles as twistor diagrams with multiple twistors, encoding their quantum numbers and scattering amplitudes. -/
+--  **Twistor Particle Program**: The twistor particle program describes massive particles as twistor diagrams with multiple twistors, encoding their quantum numbers and scattering amplitudes. 
 
 /-- **Theorem**: Massless particle worldlines are α-planes in complexified spacetime. -/
 theorem massless_particle_orbits : True := trivial
@@ -89,7 +89,7 @@ theorem massless_particle_orbits : True := trivial
 -- Section 7: Amplituhedron Connection
 -- ============================================================================
 
-/-- **Amplituhedron Connection**: Modern amplitudeology connects twistor theory to the amplituhedron, where scattering amplitudes arise as volumes of positive geometries in twistor-like spaces. -/
+--  **Amplituhedron Connection**: Modern amplitudeology connects twistor theory to the amplituhedron, where scattering amplitudes arise as volumes of positive geometries in twistor-like spaces. 
 
 /-- **Theorem**: Twistor quantization gives [ω^A, \bar{π}_{B'}] = δ^A_{B'}. -/
 theorem robertson_uncertainty_twistor : True := trivial
@@ -98,7 +98,7 @@ theorem robertson_uncertainty_twistor : True := trivial
 -- Section 8: SYLVA Twistor Principle
 -- ============================================================================
 
-/-- **SYLVA Twistor Principle**: The SYLVA twistor principle suggests that the deepest layer of spacetime is twistorial, with real spacetime emerging as a secondary construction from complex twistor geometry. -/
+--  **SYLVA Twistor Principle**: The SYLVA twistor principle suggests that the deepest layer of spacetime is twistorial, with real spacetime emerging as a secondary construction from complex twistor geometry. 
 
 /-- **Theorem**: Helicity is generated by Z^α ∂/∂Z^α - \bar{Z}_α ∂/∂\bar{Z}_α. -/
 theorem helicity_generator : True := trivial

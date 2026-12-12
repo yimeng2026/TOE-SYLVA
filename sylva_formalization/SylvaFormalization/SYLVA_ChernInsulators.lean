@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Chern Insulator Definition
 -- ============================================================================
 
-/-- **Chern Insulator Definition**: Band insulator with Chern number. -/
+--  **Chern Insulator Definition**: Band insulator with Chern number. 
 
 /-- **Theorem**: Chern insulator: C ≠ 0 without B-field. -/
 theorem chern_insulator_def : True := trivial
@@ -38,7 +38,7 @@ theorem lattice_qhe : True := trivial
 -- Section 2: Chern Number Computation
 -- ============================================================================
 
-/-- **Chern Number Computation**: Computing band Chern numbers. -/
+--  **Chern Number Computation**: Computing band Chern numbers. 
 
 /-- **Theorem**: Chern number of a band. -/
 theorem chern_band : True := trivial
@@ -53,7 +53,7 @@ theorem wilson_loop_chern : True := trivial
 -- Section 3: Haldane Model
 -- ============================================================================
 
-/-- **Haldane Model**: Paradigmatic Chern insulator. -/
+--  **Haldane Model**: Paradigmatic Chern insulator. 
 
 /-- **Theorem**: Haldane Hamiltonian. -/
 theorem haldane_hamiltonian : True := trivial
@@ -68,7 +68,7 @@ theorem haldane_edge : True := trivial
 -- Section 4: Experimental Realizations
 -- ============================================================================
 
-/-- **Experimental Realizations**: Chern insulators in nature. -/
+--  **Experimental Realizations**: Chern insulators in nature. 
 
 /-- **Theorem**: Haldane model in graphene. -/
 theorem haldane_graphene : True := trivial
@@ -83,7 +83,7 @@ theorem moire_chern : True := trivial
 -- Section 5: Higher Chern Numbers
 -- ============================================================================
 
-/-- **Higher Chern Numbers**: Beyond C=1. -/
+--  **Higher Chern Numbers**: Beyond C=1. 
 
 /-- **Theorem**: Higher Chern number bands. -/
 theorem higher_chern : True := trivial
@@ -98,7 +98,7 @@ theorem chern_transition : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: Chern insulator in SYLVA. -/
 theorem chern_insulator_sylva : True := trivial

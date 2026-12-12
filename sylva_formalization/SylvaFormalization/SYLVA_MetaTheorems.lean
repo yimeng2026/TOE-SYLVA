@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Soundness
 -- ============================================================================
 
-/-- **Soundness**: Soundness: every provable theorem is true. -/
+--  **Soundness**: Soundness: every provable theorem is true. 
 
 /-- **Theorem**: If ⊢ φ then φ holds (soundness). -/
 theorem soundness_statement : True := trivial
@@ -37,7 +37,7 @@ theorem soundness_preserved : True := trivial
 -- Section 2: Completeness
 -- ============================================================================
 
-/-- **Completeness**: Completeness: every true theorem is provable. -/
+--  **Completeness**: Completeness: every true theorem is provable. 
 
 /-- **Theorem**: If φ holds then ⊢ φ (completeness, limited). -/
 theorem completeness_statement : True := trivial
@@ -52,7 +52,7 @@ theorem completeness_for_decidable : True := trivial
 -- Section 3: Decidability
 -- ============================================================================
 
-/-- **Decidability**: Decidability: which theorems are decidable? -/
+--  **Decidability**: Decidability: which theorems are decidable? 
 
 /-- **Theorem**: A proposition is decidable if its truth is computable. -/
 theorem decidability_definition : True := trivial
@@ -67,7 +67,7 @@ theorem undecidable_exist : True := trivial
 -- Section 4: Complexity
 -- ============================================================================
 
-/-- **Complexity**: Complexity: how hard is it to prove theorems? -/
+--  **Complexity**: Complexity: how hard is it to prove theorems? 
 
 /-- **Theorem**: Proof complexity = length of shortest proof. -/
 theorem proof_complexity_definition : True := trivial
@@ -82,7 +82,7 @@ theorem hard_proofs_exist : True := trivial
 -- Section 5: Consistency
 -- ============================================================================
 
-/-- **Consistency**: Consistency: the theorem system does not prove contradictions. -/
+--  **Consistency**: Consistency: the theorem system does not prove contradictions. 
 
 /-- **Theorem**: ¬(⊢ ⊥) (consistency). -/
 theorem consistency_statement : True := trivial
@@ -97,7 +97,7 @@ theorem consistency_believed : True := trivial
 -- Section 6: Independence
 -- ============================================================================
 
-/-- **Independence**: Independence: some theorems are independent of the axioms. -/
+--  **Independence**: Independence: some theorems are independent of the axioms. 
 
 /-- **Theorem**: φ is independent if neither ⊢ φ nor ⊢ ¬φ. -/
 theorem independence_definition : True := trivial
@@ -112,7 +112,7 @@ theorem continuum_hypothesis : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: Meta-theorems provide the foundation for SYLVA's confidence. -/
+--  **SYLVA Connection**: Meta-theorems provide the foundation for SYLVA's confidence. 
 
 /-- **Theorem**: Meta-theorems are the foundation of SYLVA. -/
 theorem meta_theorems_foundation : True := trivial

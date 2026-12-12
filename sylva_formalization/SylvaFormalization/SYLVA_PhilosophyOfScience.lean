@@ -26,7 +26,7 @@ namespace Sylva.PhilosophyOfScience
 -- Section 1: The Demarcation Problem
 -- ============================================================================
 
-/-- What distinguishes science from non-science? Popper's falsifiability, Lakatos' research programs, and Feyerabend's methodological anarchism. -/
+--  What distinguishes science from non-science? Popper's falsifiability, Lakatos' research programs, and Feyerabend's methodological anarchism. 
 
 /-- **Theorem**: Popper: scientific theories must be falsifiable; confirmation is not demarcation. -/
 theorem popper_falsifiability : True := trivial
@@ -35,7 +35,7 @@ theorem popper_falsifiability : True := trivial
 -- Section 2: Theory Change
 -- ============================================================================
 
-/-- Kuhn's paradigms and scientific revolutions. Normal science vs. revolutionary science. Incommensurability of paradigms. -/
+--  Kuhn's paradigms and scientific revolutions. Normal science vs. revolutionary science. Incommensurability of paradigms. 
 
 /-- **Theorem**: Lakatos: research programs have hard core and protective belt of auxiliary hypotheses. -/
 theorem lakatos_research_programs : True := trivial
@@ -47,7 +47,7 @@ theorem kuhn_paradigm_shift : True := trivial
 -- Section 3: Scientific Realism
 -- ============================================================================
 
-/-- Realism vs. anti-realism: do successful theories describe reality? The no miracles argument and the pessimistic meta-induction. -/
+--  Realism vs. anti-realism: do successful theories describe reality? The no miracles argument and the pessimistic meta-induction. 
 
 /-- **Theorem**: No miracles: scientific realism best explains the success of science. -/
 theorem no_miracles_argument : True := trivial
@@ -59,7 +59,7 @@ theorem pessimistic_meta_induction : True := trivial
 -- Section 4: Explanation and Understanding
 -- ============================================================================
 
-/-- Hempel's covering law model. Causal-mechanical explanation (Salmon). Unificationist explanation (Friedman, Kitcher). -/
+--  Hempel's covering law model. Causal-mechanical explanation (Salmon). Unificationist explanation (Friedman, Kitcher). 
 
 /-- **Theorem**: Hempel: explanation is deduction from laws and initial conditions. -/
 theorem hempel_covering_law : True := trivial
@@ -71,7 +71,7 @@ theorem salmon_causal_mechanism : True := trivial
 -- Section 5: Confirmation and Evidence
 -- ============================================================================
 
-/-- The ravens paradox. Bayesian confirmation theory. The problem of old evidence. Underdetermination of theory by data. -/
+--  The ravens paradox. Bayesian confirmation theory. The problem of old evidence. Underdetermination of theory by data. 
 
 /-- **Theorem**: Kitcher: explanation unifies diverse phenomena under common patterns. -/
 theorem kitcher_unification : True := trivial
@@ -83,7 +83,7 @@ theorem ravens_paradox : True := trivial
 -- Section 6: Reduction and Emergence
 -- ============================================================================
 
-/-- Nagel's model of reduction. Multiple realizability and anti-reductionism. The autonomy of special sciences. -/
+--  Nagel's model of reduction. Multiple realizability and anti-reductionism. The autonomy of special sciences. 
 
 /-- **Theorem**: Bayesian: confirmation updates prior probabilities via conditionalization. -/
 theorem bayesian_confirmation : True := trivial
@@ -95,7 +95,7 @@ theorem underdetermination_quine : True := trivial
 -- Section 7: Values in Science
 -- ============================================================================
 
-/-- The value-free ideal and its critics. Epistemic vs. non-epistemic values. Feminist philosophy of science and standpoint theory. -/
+--  The value-free ideal and its critics. Epistemic vs. non-epistemic values. Feminist philosophy of science and standpoint theory. 
 
 /-- **Theorem**: Nagel: reduction requires bridge laws connecting reduced and reducing theories. -/
 theorem nagel_reduction_bridge : True := trivial
@@ -107,7 +107,7 @@ theorem multiple_realizability_autonomy : True := trivial
 -- Section 8: Scientific Practice
 -- ============================================================================
 
-/-- The philosophy of experiment: intervention, measurement, and instrumentation. Model-based science and idealization. -/
+--  The philosophy of experiment: intervention, measurement, and instrumentation. Model-based science and idealization. 
 
 /-- **Theorem**: Science is value-laden: non-epistemic values influence theory choice. -/
 theorem value_laden_science : True := trivial

@@ -26,7 +26,7 @@ namespace Sylva.Aesthetics
 -- Section 1: Theories of Beauty
 -- ============================================================================
 
-/-- Classical theories: harmony, proportion, and unity in variety. Kant's disinterested pleasure and the sublime. Schopenhauer's aesthetic contemplation. -/
+--  Classical theories: harmony, proportion, and unity in variety. Kant's disinterested pleasure and the sublime. Schopenhauer's aesthetic contemplation. 
 
 /-- **Theorem**: Kant: aesthetic pleasure is disinterested, without desire for the object. -/
 theorem kant_disinterested_pleasure : True := trivial
@@ -35,7 +35,7 @@ theorem kant_disinterested_pleasure : True := trivial
 -- Section 2: The Definition of Art
 -- ============================================================================
 
-/-- Institutional theory (Danto, Dickie), historical definition (Levinson), and cluster concepts. The problem of borderline cases and anti-art. -/
+--  Institutional theory (Danto, Dickie), historical definition (Levinson), and cluster concepts. The problem of borderline cases and anti-art. 
 
 /-- **Theorem**: Kant: aesthetic judgments claim universal validity despite subjectivity. -/
 theorem kant_universal_validity : True := trivial
@@ -47,7 +47,7 @@ theorem sensus_communis : True := trivial
 -- Section 3: Aesthetic Experience
 -- ============================================================================
 
-/-- Bullough's psychical distance. The aesthetic attitude controversy. Flow states and aesthetic absorption. -/
+--  Bullough's psychical distance. The aesthetic attitude controversy. Flow states and aesthetic absorption. 
 
 /-- **Theorem**: Burke: sublime arises from terror and vastness producing awe. -/
 theorem burke_sublime : True := trivial
@@ -59,7 +59,7 @@ theorem kant_mathematical_sublime : True := trivial
 -- Section 4: Mathematical Beauty
 -- ============================================================================
 
-/-- Hardy's apology: beauty as criterion for serious mathematics. The roles of elegance, depth, and unexpectedness. Dirac's beauty principle. -/
+--  Hardy's apology: beauty as criterion for serious mathematics. The roles of elegance, depth, and unexpectedness. Dirac's beauty principle. 
 
 /-- **Theorem**: Kant: dynamical sublime reveals moral superiority over nature. -/
 theorem kant_dynamical_sublime : True := trivial
@@ -71,7 +71,7 @@ theorem hardy_beauty_criterion : True := trivial
 -- Section 5: Symmetry and Beauty
 -- ============================================================================
 
-/-- Symmetry as aesthetic principle in art and nature. Weyl's analysis. The tension between symmetry and asymmetry in composition. -/
+--  Symmetry as aesthetic principle in art and nature. Weyl's analysis. The tension between symmetry and asymmetry in composition. 
 
 /-- **Theorem**: Dirac: prefer the more mathematically beautiful theory. -/
 theorem dirac_beauty_principle : True := trivial
@@ -83,7 +83,7 @@ theorem weyl_symmetry_beauty : True := trivial
 -- Section 6: The Sublime
 -- ============================================================================
 
-/-- Burke and Kant on the sublime: overwhelming magnitude and power. The mathematical and dynamical sublime. Sublimity in modern science. -/
+--  Burke and Kant on the sublime: overwhelming magnitude and power. The mathematical and dynamical sublime. Sublimity in modern science. 
 
 /-- **Theorem**: Danto/Dickie: art status conferred by artworld institution. -/
 theorem danto_institutional_theory : True := trivial
@@ -95,7 +95,7 @@ theorem levinson_historical : True := trivial
 -- Section 7: Aesthetic Judgment
 -- ============================================================================
 
-/-- Kant: judgments of taste are subjective but claim universal validity. The sensus communis and aesthetic normativity. -/
+--  Kant: judgments of taste are subjective but claim universal validity. The sensus communis and aesthetic normativity. 
 
 /-- **Theorem**: Bullough: aesthetic experience requires psychical distance from practical concerns. -/
 theorem bullough_psychical_distance : True := trivial
@@ -107,7 +107,7 @@ theorem tolstoy_expression : True := trivial
 -- Section 8: Art and Emotion
 -- ============================================================================
 
-/-- Expression theories (Tolstoy, Collingwood). Arousal theory. The paradox of fiction: why we feel for fictional characters. -/
+--  Expression theories (Tolstoy, Collingwood). Arousal theory. The paradox of fiction: why we feel for fictional characters. 
 
 /-- **Theorem**: Collingwood: art is clarification of emotion, not arousal. -/
 theorem collingwood_expression : True := trivial

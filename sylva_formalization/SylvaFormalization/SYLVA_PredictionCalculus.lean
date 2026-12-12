@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Prediction Types
 -- ============================================================================
 
-/-- **Prediction Types**: Types of predictions in the SYLVA framework. -/
+--  **Prediction Types**: Types of predictions in the SYLVA framework. 
 
 /-- **Theorem**: Exact numerical prediction. -/
 theorem ExactPrediction : True := trivial
@@ -40,7 +40,7 @@ theorem ScalingLaw : True := trivial
 -- Section 2: Prediction Composition
 -- ============================================================================
 
-/-- **Prediction Composition**: Rules for composing predictions. -/
+--  **Prediction Composition**: Rules for composing predictions. 
 
 /-- **Theorem**: Product of predictions. -/
 theorem PredictionProduct : True := trivial
@@ -58,7 +58,7 @@ theorem PredictionLimit : True := trivial
 -- Section 3: Error Propagation
 -- ============================================================================
 
-/-- **Error Propagation**: Error propagation in prediction calculus. -/
+--  **Error Propagation**: Error propagation in prediction calculus. 
 
 /-- **Theorem**: Gaussian error propagation. -/
 theorem GaussianError : True := trivial
@@ -76,7 +76,7 @@ theorem ErrorBudget : True := trivial
 -- Section 4: Prediction Refinement
 -- ============================================================================
 
-/-- **Prediction Refinement**: Methods for refining predictions. -/
+--  **Prediction Refinement**: Methods for refining predictions. 
 
 /-- **Theorem**: Higher-order corrections. -/
 theorem HigherOrder : True := trivial
@@ -94,7 +94,7 @@ theorem Resummation : True := trivial
 -- Section 5: Prediction Validation
 -- ============================================================================
 
-/-- **Prediction Validation**: Validation of predictions. -/
+--  **Prediction Validation**: Validation of predictions. 
 
 /-- **Theorem**: Internal consistency checks. -/
 theorem InternalConsistency : True := trivial
@@ -112,7 +112,7 @@ theorem AnalyticalVerification : True := trivial
 -- Section 6: Prediction Database
 -- ============================================================================
 
-/-- **Prediction Database**: Database of SYLVA predictions. -/
+--  **Prediction Database**: Database of SYLVA predictions. 
 
 /-- **Theorem**: Prediction registry. -/
 theorem PredictionRegistry : True := trivial
@@ -130,7 +130,7 @@ theorem PredictionCitations : True := trivial
 -- Section 7: Prediction Communication
 -- ============================================================================
 
-/-- **Prediction Communication**: Communication of predictions to experimentalists. -/
+--  **Prediction Communication**: Communication of predictions to experimentalists. 
 
 /-- **Theorem**: Standard prediction format. -/
 theorem PredictionFormat : True := trivial
@@ -148,7 +148,7 @@ theorem FalsificationCriteria : True := trivial
 -- Section 8: Meta-Prediction
 -- ============================================================================
 
-/-- **Meta-Prediction**: Meta-level analysis of predictions. -/
+--  **Meta-Prediction**: Meta-level analysis of predictions. 
 
 /-- **Theorem**: Prediction of predictions. -/
 theorem PredictionOfPredictions : True := trivial

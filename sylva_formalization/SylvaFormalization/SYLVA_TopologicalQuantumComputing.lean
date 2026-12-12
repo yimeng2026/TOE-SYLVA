@@ -20,7 +20,7 @@ namespace Sylva.TopologicalQuantumComputing
 -- Section 1: Anyons
 -- ============================================================================
 
-/-- Anyons are quasiparticles in 2D with fractional statistics, intermediate between bosons and fermions. The SYLVA space principle enables anyonic statistics in 2D. -/
+--  Anyons are quasiparticles in 2D with fractional statistics, intermediate between bosons and fermions. The SYLVA space principle enables anyonic statistics in 2D. 
 
 /-- **Theorem**: Anyons in 2D have fractional exchange statistics. -/
 theorem anyon_fractional_statistics : True := trivial
@@ -32,7 +32,7 @@ theorem non_abelian_braiding : True := trivial
 -- Section 2: Non-Abelian Statistics
 -- ============================================================================
 
-/-- Non-Abelian anyons have degenerate ground states where braiding acts as unitary transformations. The SYLVA symmetry principle manifests as non-Abelian braiding. -/
+--  Non-Abelian anyons have degenerate ground states where braiding acts as unitary transformations. The SYLVA symmetry principle manifests as non-Abelian braiding. 
 
 /-- **Theorem**: Majorana zero modes are their own antiparticles. -/
 theorem majorana_zero_modes : True := trivial
@@ -44,7 +44,7 @@ theorem fibonacci_anyon_universal : True := trivial
 -- Section 3: Braiding Operations
 -- ============================================================================
 
-/-- Braiding anyons implements quantum gates through topological operations. The SYLVA connection principle underlies braiding computations. -/
+--  Braiding anyons implements quantum gates through topological operations. The SYLVA connection principle underlies braiding computations. 
 
 /-- **Theorem**: Ising anyons require supplementation for universality. -/
 theorem ising_anyon_not_universal : True := trivial
@@ -56,7 +56,7 @@ theorem topological_protection_robust : True := trivial
 -- Section 4: Majorana Zero Modes
 -- ============================================================================
 
-/-- Majorana zero modes are non-Abelian anyons in topological superconductors. They provide a platform for topological quantum computation. The SYLVA matter principle realizes Majoranas. -/
+--  Majorana zero modes are non-Abelian anyons in topological superconductors. They provide a platform for topological quantum computation. The SYLVA matter principle realizes Majoranas. 
 
 /-- **Theorem**: Anyon braiding gives unitary representations of the braid group. -/
 theorem braiding_represents_braid_group : True := trivial
@@ -68,7 +68,7 @@ theorem fusion_rules_determine_computation : True := trivial
 -- Section 5: Fibonacci Anyons
 -- ============================================================================
 
-/-- Fibonacci anyons provide universal topological quantum computation. Their braiding generates a dense subgroup of SU(2). The SYLVA symmetry principle enables Fibonacci anyon universality. -/
+--  Fibonacci anyons provide universal topological quantum computation. Their braiding generates a dense subgroup of SU(2). The SYLVA symmetry principle enables Fibonacci anyon universality. 
 
 /-- **Theorem**: Fractional quantum Hall states support anyonic excitations. -/
 theorem quantum_hall_anyons : True := trivial
@@ -80,7 +80,7 @@ theorem topological_qubit_nonlocal : True := trivial
 -- Section 6: Topological Protection
 -- ============================================================================
 
-/-- Topological quantum computation is inherently fault-tolerant because topological properties are robust against local perturbations. The SYLVA resilience principle reaches its topological apex. -/
+--  Topological quantum computation is inherently fault-tolerant because topological properties are robust against local perturbations. The SYLVA resilience principle reaches its topological apex. 
 
 /-- **Theorem**: Anyon fusion spaces provide computational Hilbert spaces. -/
 theorem anyon_fusion_space : True := trivial
@@ -92,7 +92,7 @@ theorem braiding_gap_protected : True := trivial
 -- Section 7: Quantum Hall States
 -- ============================================================================
 
-/-- Fractional quantum Hall states support anyonic excitations. The ν=5/2 state is believed to host non-Abelian anyons. The SYLVA matter principle realizes quantum Hall anyons. -/
+--  Fractional quantum Hall states support anyonic excitations. The ν=5/2 state is believed to host non-Abelian anyons. The SYLVA matter principle realizes quantum Hall anyons. 
 
 /-- **Theorem**: Topological quantum computation is inherently fault-tolerant. -/
 theorem topological_fault_tolerance : True := trivial
@@ -104,7 +104,7 @@ theorem majorana_braiding_clifford : True := trivial
 -- Section 8: Topological Qubits
 -- ============================================================================
 
-/-- Topological qubits encode information non-locally in anyon pairs, providing protection against local errors. The SYLVA information principle extends to topological qubits. -/
+--  Topological qubits encode information non-locally in anyon pairs, providing protection against local errors. The SYLVA information principle extends to topological qubits. 
 
 /-- **Theorem**: Sufficient anyon density enables universal computation. -/
 theorem anyon_density_universal : True := trivial

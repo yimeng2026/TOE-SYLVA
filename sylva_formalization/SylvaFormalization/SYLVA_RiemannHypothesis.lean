@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Riemann Zeta Function
 -- ============================================================================
 
-/-- **Riemann Zeta Function**: The zeta function encodes prime distribution. -/
+--  **Riemann Zeta Function**: The zeta function encodes prime distribution. 
 
 /-- **Theorem**: zeta(s) = sum 1/n^s for Re(s) > 1. -/
 theorem zeta_definition : True := trivial
@@ -40,7 +40,7 @@ theorem functional_equation : True := trivial
 -- Section 2: Zeros of Zeta
 -- ============================================================================
 
-/-- **Zeros of Zeta**: The zeros of zeta encode deep arithmetic information. -/
+--  **Zeros of Zeta**: The zeros of zeta encode deep arithmetic information. 
 
 /-- **Theorem**: Trivial zeros at s = -2, -4, -6, .... -/
 theorem trivial_zeros : True := trivial
@@ -58,7 +58,7 @@ theorem rh_statement : True := trivial
 -- Section 3: Equivalent Formulations
 -- ============================================================================
 
-/-- **Equivalent Formulations**: RH has many equivalent formulations. -/
+--  **Equivalent Formulations**: RH has many equivalent formulations. 
 
 /-- **Theorem**: RH equivalent to tight bounds on pi(x) - Li(x). -/
 theorem rh_prime_counting : True := trivial
@@ -76,7 +76,7 @@ theorem rh_hermite_polynomials : True := trivial
 -- Section 4: Partial Results
 -- ============================================================================
 
-/-- **Partial Results**: Many partial results are known. -/
+--  **Partial Results**: Many partial results are known. 
 
 /-- **Theorem**: Hardy: infinitely many zeros on critical line. -/
 theorem hardy_zeta : True := trivial
@@ -94,7 +94,7 @@ theorem gmr_result : True := trivial
 -- Section 5: Generalized RH
 -- ============================================================================
 
-/-- **Generalized RH**: Generalized RH extends to Dirichlet L-functions. -/
+--  **Generalized RH**: Generalized RH extends to Dirichlet L-functions. 
 
 /-- **Theorem**: GRH: RH for all Dirichlet L-functions. -/
 theorem grh_statement : True := trivial

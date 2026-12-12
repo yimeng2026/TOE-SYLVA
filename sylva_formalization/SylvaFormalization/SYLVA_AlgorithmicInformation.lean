@@ -19,7 +19,7 @@ namespace Sylva.AlgorithmicInformation
 -- Section 1: Kolmogorov Complexity
 -- ============================================================================
 
-/-- Kolmogorov complexity K(x) is the length of the shortest program producing string x. It measures intrinsic information content. The SYLVA information principle reaches its algorithmic form in Kolmogorov complexity. -/
+--  Kolmogorov complexity K(x) is the length of the shortest program producing string x. It measures intrinsic information content. The SYLVA information principle reaches its algorithmic form in Kolmogorov complexity. 
 
 /-- **Theorem**: Kolmogorov complexity is not computable. -/
 theorem kolmogorov_complexity_undefinable : True := trivial
@@ -31,7 +31,7 @@ theorem incompressible_strings_exist : True := trivial
 -- Section 2: Algorithmic Randomness
 -- ============================================================================
 
-/-- A string is algorithmically random if its Kolmogorov complexity is close to its length. Martin-Löf randomness provides a rigorous definition. The SYLVA information principle defines algorithmic randomness. -/
+--  A string is algorithmically random if its Kolmogorov complexity is close to its length. Martin-Löf randomness provides a rigorous definition. The SYLVA information principle defines algorithmic randomness. 
 
 /-- **Theorem**: Martin-Löf randomness equals incompressibility. -/
 theorem martin_lof_random_characterization : True := trivial
@@ -43,7 +43,7 @@ theorem solomonoff_universal_prediction : True := trivial
 -- Section 3: Incompressibility
 -- ============================================================================
 
-/-- Incompressible strings have Kolmogorov complexity equal to their length. They are algorithmically random. The SYLVA information principle identifies incompressible strings. -/
+--  Incompressible strings have Kolmogorov complexity equal to their length. They are algorithmically random. The SYLVA information principle identifies incompressible strings. 
 
 /-- **Theorem**: Sufficiently strong systems cannot prove strings random. -/
 theorem chaitin_incompleteness : True := trivial
@@ -55,7 +55,7 @@ theorem universal_prior_dominates : True := trivial
 -- Section 4: Solomonoff Induction
 -- ============================================================================
 
-/-- Solomonoff induction uses algorithmic probability for universal prediction. It formalizes Occam's razor. The SYLVA information principle underlies Solomonoff induction. -/
+--  Solomonoff induction uses algorithmic probability for universal prediction. It formalizes Occam's razor. The SYLVA information principle underlies Solomonoff induction. 
 
 /-- **Theorem**: Algorithmic probability is universal up to constants. -/
 theorem algorithmic_probability_universal : True := trivial
@@ -67,7 +67,7 @@ theorem information_distance_triangle : True := trivial
 -- Section 5: Chaitin's Incompleteness
 -- ============================================================================
 
-/-- Chaitin's incompleteness theorem shows that randomness cannot be proven within sufficiently strong formal systems. The SYLVA incompleteness principle connects to algorithmic randomness. -/
+--  Chaitin's incompleteness theorem shows that randomness cannot be proven within sufficiently strong formal systems. The SYLVA incompleteness principle connects to algorithmic randomness. 
 
 /-- **Theorem**: K(x,y) ≈ K(x) + K(y|x) up to logarithmic terms. -/
 theorem kolmogorov_additivity : True := trivial
@@ -79,7 +79,7 @@ theorem symmetry_of_information : True := trivial
 -- Section 6: Universal Distribution
 -- ============================================================================
 
-/-- The universal prior M(x) assigns probability based on Kolmogorov complexity. It dominates any computable distribution. The SYLVA information principle defines the universal distribution. -/
+--  The universal prior M(x) assigns probability based on Kolmogorov complexity. It dominates any computable distribution. The SYLVA information principle defines the universal distribution. 
 
 /-- **Theorem**: Algorithmic probability and Kolmogorov complexity are related. -/
 theorem coding_theorem : True := trivial
@@ -91,7 +91,7 @@ theorem randomness_unprovable : True := trivial
 -- Section 7: Algorithmic Probability
 -- ============================================================================
 
-/-- Algorithmic probability measures the likelihood that a random program produces a given output. The SYLVA information principle quantifies algorithmic probability. -/
+--  Algorithmic probability measures the likelihood that a random program produces a given output. The SYLVA information principle quantifies algorithmic probability. 
 
 /-- **Theorem**: Kolmogorov complexity has no maximal complexity function. -/
 theorem complexity_hierarchy : True := trivial
@@ -103,7 +103,7 @@ theorem prefix_free_complexity : True := trivial
 -- Section 8: Information Distance
 -- ============================================================================
 
-/-- Information distance measures the minimal computational work to transform one string into another. The SYLVA connection principle defines information distance. -/
+--  Information distance measures the minimal computational work to transform one string into another. The SYLVA connection principle defines information distance. 
 
 /-- **Theorem**: Plain and prefix-free complexity differ logarithmically. -/
 theorem plain_vs_prefix_complexity : True := trivial

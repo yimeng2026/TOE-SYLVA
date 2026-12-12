@@ -19,7 +19,7 @@ namespace Sylva.QuantumComputing
 -- Section 1: Qubits and Quantum States
 -- ============================================================================
 
-/-- A qubit is a unit vector in a 2-dimensional complex Hilbert space. Unlike classical bits, qubits can exist in superpositions of |0⟩ and |1⟩. The SYLVA information principle generalizes the classical bit to the quantum bit, enabling parallel information processing. -/
+--  A qubit is a unit vector in a 2-dimensional complex Hilbert space. Unlike classical bits, qubits can exist in superpositions of |0⟩ and |1⟩. The SYLVA information principle generalizes the classical bit to the quantum bit, enabling parallel information processing. 
 
 /-- **Theorem**: The qubit state space is the unit sphere in C². -/
 theorem qubit_state_space : True := trivial
@@ -31,7 +31,7 @@ theorem bloch_sphere_representation : True := trivial
 -- Section 2: Quantum Gates
 -- ============================================================================
 
-/-- Quantum gates are unitary transformations on qubit states. They form a group under composition. The SYLVA symmetry principle manifests as the unitarity of quantum gates, ensuring probability conservation. -/
+--  Quantum gates are unitary transformations on qubit states. They form a group under composition. The SYLVA symmetry principle manifests as the unitarity of quantum gates, ensuring probability conservation. 
 
 /-- **Theorem**: Quantum states cannot be perfectly cloned. -/
 theorem no_cloning_theorem : True := trivial
@@ -43,7 +43,7 @@ theorem unitary_gate_preserves_norm : True := trivial
 -- Section 3: Quantum Circuits
 -- ============================================================================
 
-/-- A quantum circuit is a sequence of quantum gates applied to qubits. The circuit model provides a visual and computational framework for quantum algorithms. The SYLVA dynamics principle governs the temporal evolution of quantum circuits. -/
+--  A quantum circuit is a sequence of quantum gates applied to qubits. The circuit model provides a visual and computational framework for quantum algorithms. The SYLVA dynamics principle governs the temporal evolution of quantum circuits. 
 
 /-- **Theorem**: Composition of unitary gates is unitary. -/
 theorem gate_composition_is_unitary : True := trivial
@@ -55,7 +55,7 @@ theorem hadamard_creates_superposition : True := trivial
 -- Section 4: Quantum Algorithms
 -- ============================================================================
 
-/-- Quantum algorithms exploit superposition and entanglement for computational advantage. Key examples include Shor's algorithm for factoring and Grover's algorithm for search. The SYLVA emergence principle explains how quantum speedup emerges from quantum parallelism. -/
+--  Quantum algorithms exploit superposition and entanglement for computational advantage. Key examples include Shor's algorithm for factoring and Grover's algorithm for search. The SYLVA emergence principle explains how quantum speedup emerges from quantum parallelism. 
 
 /-- **Theorem**: CNOT gate can entangle two qubits. -/
 theorem cnot_entangles_qubits : True := trivial
@@ -67,7 +67,7 @@ theorem shor_algorithm_factoring : True := trivial
 -- Section 5: Quantum Complexity
 -- ============================================================================
 
-/-- Quantum complexity theory classifies problems by the quantum resources needed to solve them. The class BQP captures problems efficiently solvable by quantum computers. The SYLVA complexity principle provides a unified view of computational complexity. -/
+--  Quantum complexity theory classifies problems by the quantum resources needed to solve them. The class BQP captures problems efficiently solvable by quantum computers. The SYLVA complexity principle provides a unified view of computational complexity. 
 
 /-- **Theorem**: Grover's algorithm provides quadratic speedup for search. -/
 theorem grover_algorithm_search : True := trivial
@@ -79,7 +79,7 @@ theorem bqp_contains_factoring : True := trivial
 -- Section 6: Quantum Measurement
 -- ============================================================================
 
-/-- Quantum measurement collapses superposition to definite outcomes according to Born's rule. The SYLVA observation principle governs the measurement process and its probabilistic nature. -/
+--  Quantum measurement collapses superposition to definite outcomes according to Born's rule. The SYLVA observation principle governs the measurement process and its probabilistic nature. 
 
 /-- **Theorem**: Measurement outcomes follow Born's probability rule. -/
 theorem measurement_born_rule : True := trivial
@@ -91,7 +91,7 @@ theorem measurement_collapses_state : True := trivial
 -- Section 7: Quantum Entanglement
 -- ============================================================================
 
-/-- Quantum entanglement is a non-classical correlation between qubits that enables quantum teleportation and superdense coding. The SYLVA connection principle manifests as entanglement. -/
+--  Quantum entanglement is a non-classical correlation between qubits that enables quantum teleportation and superdense coding. The SYLVA connection principle manifests as entanglement. 
 
 /-- **Theorem**: Entangled qubits violate Bell inequalities. -/
 theorem bell_inequality_violation : True := trivial
@@ -103,7 +103,7 @@ theorem teleportation_protocol : True := trivial
 -- Section 8: Quantum Error Correction
 -- ============================================================================
 
-/-- Quantum error correction protects quantum information from decoherence. Surface codes and stabilizer codes enable fault-tolerant quantum computation. The SYLVA resilience principle underlies quantum error correction. -/
+--  Quantum error correction protects quantum information from decoherence. Surface codes and stabilizer codes enable fault-tolerant quantum computation. The SYLVA resilience principle underlies quantum error correction. 
 
 /-- **Theorem**: Surface codes have a fault-tolerance threshold. -/
 theorem surface_code_threshold : True := trivial

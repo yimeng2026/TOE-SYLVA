@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Elliptic Curves
 -- ============================================================================
 
-/-- **Elliptic Curves**: Elliptic curves are abelian varieties of dimension 1. -/
+--  **Elliptic Curves**: Elliptic curves are abelian varieties of dimension 1. 
 
 /-- **Theorem**: An elliptic curve is a smooth projective curve of genus 1 with a marked point. -/
 theorem elliptic_curve_definition : True := trivial
@@ -40,7 +40,7 @@ theorem rank_definition : True := trivial
 -- Section 2: L-Functions of Elliptic Curves
 -- ============================================================================
 
-/-- **L-Functions of Elliptic Curves**: The L-function of an elliptic curve encodes its arithmetic. -/
+--  **L-Functions of Elliptic Curves**: The L-function of an elliptic curve encodes its arithmetic. 
 
 /-- **Theorem**: L(E,s) = prod_p L_p(E,s) with local factors from reduction mod p. -/
 theorem l_function_elliptic : True := trivial
@@ -58,7 +58,7 @@ theorem analytic_rank : True := trivial
 -- Section 3: BSD Conjecture Statement
 -- ============================================================================
 
-/-- **BSD Conjecture Statement**: BSD conjecture relates algebraic and analytic ranks. -/
+--  **BSD Conjecture Statement**: BSD conjecture relates algebraic and analytic ranks. 
 
 /-- **Theorem**: Weak BSD: rank(E) = ord_{s=1} L(E,s). -/
 theorem bsd_weak_conjecture : True := trivial
@@ -76,7 +76,7 @@ theorem sha_definition : True := trivial
 -- Section 4: Partial Results
 -- ============================================================================
 
-/-- **Partial Results**: Several partial results toward BSD are known. -/
+--  **Partial Results**: Several partial results toward BSD are known. 
 
 /-- **Theorem**: Gross-Zagier: Heegner points relate to L'(E,1). -/
 theorem gross_zagier_formula : True := trivial
@@ -94,7 +94,7 @@ theorem bhargava_shankar : True := trivial
 -- Section 5: Tate-Shafarevich Group
 -- ============================================================================
 
-/-- **Tate-Shafarevich Group**: Sha is the most mysterious part of BSD. -/
+--  **Tate-Shafarevich Group**: Sha is the most mysterious part of BSD. 
 
 /-- **Theorem**: Sha is conjectured to be finite. -/
 theorem sha_structure : True := trivial
@@ -112,7 +112,7 @@ theorem sha_and_bsd : True := trivial
 -- Section 6: Computational Aspects
 -- ============================================================================
 
-/-- **Computational Aspects**: Computational verification of BSD for specific curves. -/
+--  **Computational Aspects**: Computational verification of BSD for specific curves. 
 
 /-- **Theorem**: Cremona's database verifies BSD for millions of curves. -/
 theorem cremona_database : True := trivial

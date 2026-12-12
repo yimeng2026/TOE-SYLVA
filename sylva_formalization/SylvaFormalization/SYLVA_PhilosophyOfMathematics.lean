@@ -26,7 +26,7 @@ namespace Sylva.PhilosophyOfMathematics
 -- Section 1: Platonism
 -- ============================================================================
 
-/-- Mathematical Platonism: abstract objects exist independently. Gödel's platonism and the access problem. The indispensability argument of Quine-Putnam. -/
+--  Mathematical Platonism: abstract objects exist independently. Gödel's platonism and the access problem. The indispensability argument of Quine-Putnam. 
 
 /-- **Theorem**: Gödel's platonism faces the access problem: how do we perceive abstract objects. -/
 theorem godel_platonism_access : True := trivial
@@ -35,7 +35,7 @@ theorem godel_platonism_access : True := trivial
 -- Section 2: Formalism
 -- ============================================================================
 
-/-- Hilbert's program: mathematics as formal symbol manipulation. The impact of Gödel's incompleteness theorems. Modern formalism and game formalism. -/
+--  Hilbert's program: mathematics as formal symbol manipulation. The impact of Gödel's incompleteness theorems. Modern formalism and game formalism. 
 
 /-- **Theorem**: Quine-Putnam: mathematics is indispensable to science, hence we should be platonists. -/
 theorem quine_indispensability : True := trivial
@@ -47,7 +47,7 @@ theorem hilbert_program_fails : True := trivial
 -- Section 3: Intuitionism
 -- ============================================================================
 
-/-- Brouwer's intuitionism: mathematics is mental construction. The rejection of excluded middle. Heyting's intuitionistic logic and Brouwer's continuity principle. -/
+--  Brouwer's intuitionism: mathematics is mental construction. The rejection of excluded middle. Heyting's intuitionistic logic and Brouwer's continuity principle. 
 
 /-- **Theorem**: Intuitionism rejects the law of excluded middle for infinite domains. -/
 theorem brouwer_rejects_excluded_middle : True := trivial
@@ -59,7 +59,7 @@ theorem heyting_logic_constructive : True := trivial
 -- Section 4: Structuralism
 -- ============================================================================
 
-/-- Mathematical structuralism: mathematics studies structures, not objects. ante rem, in re, and post rem structuralism. Category theory as structuralist foundation. -/
+--  Mathematical structuralism: mathematics studies structures, not objects. ante rem, in re, and post rem structuralism. Category theory as structuralist foundation. 
 
 /-- **Theorem**: Structuralism: mathematical objects are positions in structures. -/
 theorem structuralism_principle : True := trivial
@@ -71,7 +71,7 @@ theorem category_theory_foundation : True := trivial
 -- Section 5: The Nature of Proof
 -- ============================================================================
 
-/-- What is a proof? Formal vs. informal proof. The role of diagrams and intuition. The four-color theorem and computer-assisted proof. -/
+--  What is a proof? Formal vs. informal proof. The role of diagrams and intuition. The four-color theorem and computer-assisted proof. 
 
 /-- **Theorem**: Formal proof: complete verification possible in principle, impractical in practice. -/
 theorem formal_proof_complete : True := trivial
@@ -83,7 +83,7 @@ theorem informal_proof_essential : True := trivial
 -- Section 6: Mathematical Truth
 -- ============================================================================
 
-/-- Theories of mathematical truth: correspondence, coherence, and deflationary. Quine's holism and mathematical truth. Mathematical realism vs. anti-realism. -/
+--  Theories of mathematical truth: correspondence, coherence, and deflationary. Quine's holism and mathematical truth. Mathematical realism vs. anti-realism. 
 
 /-- **Theorem**: Four-color theorem: first major computer-assisted proof raises philosophical questions. -/
 theorem four_color_computer : True := trivial
@@ -95,7 +95,7 @@ theorem quine_holism_mathematics : True := trivial
 -- Section 7: Set Theory and Foundations
 -- ============================================================================
 
-/-- ZFC as foundation: the iterative conception of set. Large cardinal axioms and their justifications. Alternative foundations: type theory, category theory, homotopy type theory. -/
+--  ZFC as foundation: the iterative conception of set. Large cardinal axioms and their justifications. Alternative foundations: type theory, category theory, homotopy type theory. 
 
 /-- **Theorem**: Deflationary truth: mathematical truth is transparent, no deep metaphysics needed. -/
 theorem deflationary_truth : True := trivial
@@ -107,7 +107,7 @@ theorem zfc_iterative_conception : True := trivial
 -- Section 8: Incompleteness and Limits
 -- ============================================================================
 
-/-- Gödel's incompleteness theorems: their philosophical implications. The limits of formalization. Tarski's undefinability of truth and its consequences. -/
+--  Gödel's incompleteness theorems: their philosophical implications. The limits of formalization. Tarski's undefinability of truth and its consequences. 
 
 /-- **Theorem**: Large cardinal axioms: strengthen ZFC, justified by reflection principles. -/
 theorem large_cardinals_strength : True := trivial

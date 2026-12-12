@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Virasoro Algebra
 -- ============================================================================
 
-/-- **Virasoro Algebra**: The Virasoro algebra is the central extension of the Witt algebra — it is the symmetry algebra of 2D CFT. -/
+--  **Virasoro Algebra**: The Virasoro algebra is the central extension of the Witt algebra — it is the symmetry algebra of 2D CFT. 
 
 /-- **VirasoroAlgebra**: Virasoro Algebra structure. -/
 structure VirasoroAlgebra where
@@ -40,7 +40,7 @@ theorem witt_algebra_limit : True := trivial
 -- Section 2: Primary Fields and Conformal Weights
 -- ============================================================================
 
-/-- **Primary Fields and Conformal Weights**: Primary fields transform as h-weights under conformal transformations — they are the building blocks of CFT. -/
+--  **Primary Fields and Conformal Weights**: Primary fields transform as h-weights under conformal transformations — they are the building blocks of CFT. 
 
 /-- **PrimaryField**: Primary Fields and Conformal Weights structure. -/
 structure PrimaryField where
@@ -58,7 +58,7 @@ theorem descendant_fields : True := trivial
 -- Section 3: Minimal Models
 -- ============================================================================
 
-/-- **Minimal Models**: Minimal models are rational CFTs with finite operator content — they are classified by (p, q) coprime pairs. -/
+--  **Minimal Models**: Minimal models are rational CFTs with finite operator content — they are classified by (p, q) coprime pairs. 
 
 /-- **MinimalModel**: Minimal Models structure. -/
 structure MinimalModel where
@@ -76,7 +76,7 @@ theorem kpz_scaling_exponents : True := trivial
 -- Section 4: BPZ Equations
 -- ============================================================================
 
-/-- **BPZ Equations**: Belavin-Polyakov-Zamolodchikov equations determine correlation functions via conformal Ward identities. -/
+--  **BPZ Equations**: Belavin-Polyakov-Zamolodchikov equations determine correlation functions via conformal Ward identities. 
 
 /-- **BPZEquation**: BPZ Equations structure. -/
 structure BPZEquation where
@@ -93,7 +93,7 @@ theorem ward_identity_conformal : True := trivial
 -- Section 5: Operator Product Expansion
 -- ============================================================================
 
-/-- **Operator Product Expansion**: The OPE describes the product of two fields as a sum over fields — it encodes the algebraic structure of CFT. -/
+--  **Operator Product Expansion**: The OPE describes the product of two fields as a sum over fields — it encodes the algebraic structure of CFT. 
 
 /-- **OPE**: Operator Product Expansion structure. -/
 structure OPE where
@@ -111,7 +111,7 @@ theorem ope_fusion_rules : True := trivial
 -- Section 6: Modular Invariance
 -- ============================================================================
 
-/-- **Modular Invariance**: Consistency on the torus requires modular invariance of the partition function — this constrains the spectrum. -/
+--  **Modular Invariance**: Consistency on the torus requires modular invariance of the partition function — this constrains the spectrum. 
 
 /-- **ModularInvariance**: Modular Invariance structure. -/
 structure ModularInvariance where

@@ -21,7 +21,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Basic Tactics
 -- ============================================================================
 
-/-- **Basic Tactics**: Basic tactics for common SYLVA proof patterns. -/
+--  **Basic Tactics**: Basic tactics for common SYLVA proof patterns. 
 
 /-- **Theorem**: sylva_trivial proves True goals. -/
 theorem sylva_trivial : True := trivial
@@ -36,7 +36,7 @@ theorem sylva_decide : True := trivial
 -- Section 2: Connection Law Tactics
 -- ============================================================================
 
-/-- **Connection Law Tactics**: Tactics for applying connection laws. -/
+--  **Connection Law Tactics**: Tactics for applying connection laws. 
 
 /-- **Theorem**: apply_connection applies a connection law. -/
 theorem apply_connection : True := trivial
@@ -51,7 +51,7 @@ theorem connection_ring : True := trivial
 -- Section 3: Hierarchy Tactics
 -- ============================================================================
 
-/-- **Hierarchy Tactics**: Tactics for hierarchy-based reasoning. -/
+--  **Hierarchy Tactics**: Tactics for hierarchy-based reasoning. 
 
 /-- **Theorem**: hierarchy_induct performs hierarchy induction. -/
 theorem hierarchy_induct : True := trivial
@@ -66,7 +66,7 @@ theorem hierarchy_recursion : True := trivial
 -- Section 4: Automation Tactics
 -- ============================================================================
 
-/-- **Automation Tactics**: Automated tactics for routine proofs. -/
+--  **Automation Tactics**: Automated tactics for routine proofs. 
 
 /-- **Theorem**: sylva_auto attempts automated proof. -/
 theorem sylva_auto : True := trivial
@@ -81,7 +81,7 @@ theorem sylva_hammer : True := trivial
 -- Section 5: Diagnostic Tactics
 -- ============================================================================
 
-/-- **Diagnostic Tactics**: Tactics for proof diagnostics. -/
+--  **Diagnostic Tactics**: Tactics for proof diagnostics. 
 
 /-- **Theorem**: sylva_trace traces proof steps. -/
 theorem sylva_trace : True := trivial
@@ -96,7 +96,7 @@ theorem sylva_debug : True := trivial
 -- Section 6: Meta-Programming
 -- ============================================================================
 
-/-- **Meta-Programming**: Meta-programming for tactic development. -/
+--  **Meta-Programming**: Meta-programming for tactic development. 
 
 /-- **Theorem**: Tactics are programs in the Tactic monad. -/
 theorem tactic_monad : True := trivial
@@ -111,7 +111,7 @@ theorem tactic_reflection : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: The tactic library enables efficient SYLVA formalization. -/
+--  **SYLVA Connection**: The tactic library enables efficient SYLVA formalization. 
 
 /-- **Theorem**: Tactics enable efficient formalization. -/
 theorem tactics_enable_efficiency : True := trivial

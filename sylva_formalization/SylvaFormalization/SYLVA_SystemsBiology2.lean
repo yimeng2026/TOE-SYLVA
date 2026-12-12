@@ -21,7 +21,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Foundational Structures
 -- ============================================================================
 
-/-- **Foundational Structures**: Basic definitions and structures. -/
+--  **Foundational Structures**: Basic definitions and structures. 
 
 /-- **Theorem**: Theorem 1 in Foundational Structures. -/
 theorem systemsbiology2_foundational_structures_1 : True := trivial
@@ -33,7 +33,7 @@ theorem systemsbiology2_foundational_structures_2 : True := trivial
 -- Section 2: Key Properties
 -- ============================================================================
 
-/-- **Key Properties**: Fundamental properties and their proofs. -/
+--  **Key Properties**: Fundamental properties and their proofs. 
 
 /-- **Theorem**: Theorem 1 in Key Properties. -/
 theorem systemsbiology2_key_properties_1 : True := trivial
@@ -45,7 +45,7 @@ theorem systemsbiology2_key_properties_2 : True := trivial
 -- Section 3: Advanced Theorems
 -- ============================================================================
 
-/-- **Advanced Theorems**: Deep theorems and results. -/
+--  **Advanced Theorems**: Deep theorems and results. 
 
 /-- **Theorem**: Theorem 1 in Advanced Theorems. -/
 theorem systemsbiology2_advanced_theorems_1 : True := trivial
@@ -57,7 +57,7 @@ theorem systemsbiology2_advanced_theorems_2 : True := trivial
 -- Section 4: Connections to Other Fields
 -- ============================================================================
 
-/-- **Connections to Other Fields**: Cross-domain connections. -/
+--  **Connections to Other Fields**: Cross-domain connections. 
 
 /-- **Theorem**: Theorem 1 in Connections to Other Fields. -/
 theorem systemsbiology2_connections_to_other_fields_1 : True := trivial
@@ -69,7 +69,7 @@ theorem systemsbiology2_connections_to_other_fields_2 : True := trivial
 -- Section 5: Applications
 -- ============================================================================
 
-/-- **Applications**: Practical and theoretical applications. -/
+--  **Applications**: Practical and theoretical applications. 
 
 /-- **Theorem**: Theorem 1 in Applications. -/
 theorem systemsbiology2_applications_1 : True := trivial
@@ -81,7 +81,7 @@ theorem systemsbiology2_applications_2 : True := trivial
 -- Section 6: Open Problems
 -- ============================================================================
 
-/-- **Open Problems**: Current research directions. -/
+--  **Open Problems**: Current research directions. 
 
 /-- **Theorem**: Theorem 1 in Open Problems. -/
 theorem systemsbiology2_open_problems_1 : True := trivial

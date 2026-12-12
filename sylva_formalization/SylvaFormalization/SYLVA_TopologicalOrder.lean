@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Topological Order Definition
 -- ============================================================================
 
-/-- **Topological Order Definition**: Beyond Landau paradigm. -/
+--  **Topological Order Definition**: Beyond Landau paradigm. 
 
 /-- **Theorem**: Topological order: beyond symmetry. -/
 theorem topological_order_def : True := trivial
@@ -38,7 +38,7 @@ theorem topological_entanglement : True := trivial
 -- Section 2: Long-Range Entanglement
 -- ============================================================================
 
-/-- **Long-Range Entanglement**: Characterizes topological order. -/
+--  **Long-Range Entanglement**: Characterizes topological order. 
 
 /-- **Theorem**: Long-range entanglement pattern. -/
 theorem long_range_entanglement : True := trivial
@@ -53,7 +53,7 @@ theorem entanglement_spectrum : True := trivial
 -- Section 3: Modular Tensor Categories
 -- ============================================================================
 
-/-- **Modular Tensor Categories**: Math of topological order. -/
+--  **Modular Tensor Categories**: Math of topological order. 
 
 /-- **Theorem**: MTC describes topological order. -/
 theorem mtc_topological : True := trivial
@@ -68,7 +68,7 @@ theorem tqft_topological : True := trivial
 -- Section 4: Examples
 -- ============================================================================
 
-/-- **Examples**: Key topologically ordered systems. -/
+--  **Examples**: Key topologically ordered systems. 
 
 /-- **Theorem**: Toric code. -/
 theorem toric_code : True := trivial
@@ -83,7 +83,7 @@ theorem fqhe_topological : True := trivial
 -- Section 5: Characterization
 -- ============================================================================
 
-/-- **Characterization**: How to detect topological order. -/
+--  **Characterization**: How to detect topological order. 
 
 /-- **Theorem**: Modular S-matrix. -/
 theorem modular_s_matrix : True := trivial
@@ -98,7 +98,7 @@ theorem topological_invariants : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: Topological order in SYLVA. -/
 theorem topological_order_sylva : True := trivial

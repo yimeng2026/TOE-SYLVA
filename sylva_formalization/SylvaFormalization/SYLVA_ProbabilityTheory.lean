@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Measure-Theoretic Foundations
 -- ============================================================================
 
-/-- **Measure-Theoretic Foundations**: Modern probability theory is built on measure theory — a probability space is a measure space of total mass 1. -/
+--  **Measure-Theoretic Foundations**: Modern probability theory is built on measure theory — a probability space is a measure space of total mass 1. 
 
 /-- **ProbabilitySpace**: Measure-Theoretic Foundations structure. -/
 structure ProbabilitySpace where
@@ -41,7 +41,7 @@ theorem borel_cantelli_lemma : True := trivial
 -- Section 2: Law of Large Numbers
 -- ============================================================================
 
-/-- **Law of Large Numbers**: The law of large numbers states that sample averages converge to the expected value — it is the foundation of statistics. -/
+--  **Law of Large Numbers**: The law of large numbers states that sample averages converge to the expected value — it is the foundation of statistics. 
 
 /-- **LawOfLargeNumbers**: Law of Large Numbers structure. -/
 structure LawOfLargeNumbers where
@@ -58,7 +58,7 @@ theorem strong_law_lln : True := trivial
 -- Section 3: Central Limit Theorem
 -- ============================================================================
 
-/-- **Central Limit Theorem**: The central limit theorem states that sums of independent random variables converge to a Gaussian distribution. -/
+--  **Central Limit Theorem**: The central limit theorem states that sums of independent random variables converge to a Gaussian distribution. 
 
 /-- **CentralLimitTheorem**: Central Limit Theorem structure. -/
 structure CentralLimitTheorem where
@@ -75,7 +75,7 @@ theorem clt_universal_gaussian : True := trivial
 -- Section 4: Large Deviation Theory
 -- ============================================================================
 
-/-- **Large Deviation Theory**: Large deviation theory quantifies the exponential decay of tail probabilities — it is the asymptotic theory of rare events. -/
+--  **Large Deviation Theory**: Large deviation theory quantifies the exponential decay of tail probabilities — it is the asymptotic theory of rare events. 
 
 /-- **LargeDeviations**: Large Deviation Theory structure. -/
 structure LargeDeviations where
@@ -92,7 +92,7 @@ theorem sanhov_stein_lemma : True := trivial
 -- Section 5: Martingale Theory
 -- ============================================================================
 
-/-- **Martingale Theory**: Martingales model fair games — they are central to stochastic calculus and mathematical finance. -/
+--  **Martingale Theory**: Martingales model fair games — they are central to stochastic calculus and mathematical finance. 
 
 /-- **Martingale**: Martingale Theory structure. -/
 structure Martingale where
@@ -109,7 +109,7 @@ theorem martingale_convergence : True := trivial
 -- Section 6: Stochastic Calculus
 -- ============================================================================
 
-/-- **Stochastic Calculus**: Stochastic calculus extends calculus to random processes — Itô and Stratonovich integrals are the main variants. -/
+--  **Stochastic Calculus**: Stochastic calculus extends calculus to random processes — Itô and Stratonovich integrals are the main variants. 
 
 /-- **StochasticCalculus**: Stochastic Calculus structure. -/
 structure StochasticCalculus where
