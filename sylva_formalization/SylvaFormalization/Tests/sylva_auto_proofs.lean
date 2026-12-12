@@ -277,10 +277,14 @@ end RHAux
 
 namespace PropLogic
 
-/-- Law of excluded middle -/\n\ntheorem lem (p : Prop) : p ∨ ¬p := by
+/-- Law of excluded middle -/
+
+theorem lem (p : Prop) : p ∨ ¬p := by
   apply Classical.em
 
-/-- Double negation elimination -/\n\ntheorem dne (p : Prop) : ¬¬p → p := by
+/-- Double negation elimination -/
+
+theorem dne (p : Prop) : ¬¬p → p := by
   intro h
   by_contra h'
   exact h h'
@@ -293,7 +297,9 @@ namespace PropLogic
 @[simp] theorem or_comm (p q : Prop) : p ∨ q ↔ q ∨ p := by
   aesop
 
-/-- Implication is transitive -/\n\ntheorem imp_trans {p q r : Prop} (h1 : p → q) (h2 : q → r) : p → r := by
+/-- Implication is transitive -/
+
+theorem imp_trans {p q r : Prop} (h1 : p → q) (h2 : q → r) : p → r := by
   intro hp
   exact h2 (h1 hp)
 
