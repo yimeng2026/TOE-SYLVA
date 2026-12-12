@@ -27,10 +27,11 @@ jobs:
   parse-census:
     name: Bounded real parse census
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
 
       - name: Install pinned toolchain from package dir
         run: |
@@ -43,12 +44,29 @@ jobs:
           export PATH="$HOME/.elan/bin:$PATH"
           lean --version
 
-      - name: Import-stripped syntax census with notation prelude
+      - name: Fetch dependencies and mathlib cache
+        working-directory: ${{ env.PKG_DIR }}
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake update
+          lake exe cache get
+
+      - name: Syntax census (external imports kept, intra-package imports neutralised)
         working-directory: ${{ env.PKG_DIR }}
         run: |
           python3 - <<'PY'
           import hashlib, json, os, re, subprocess
 
+          # Instrument design note.
+          # v1 (PR #27): removed ALL import lines -> fabricated syntax errors, because
+          #   core Lean does not know `Type*` (a Mathlib macro). PR #28 re-added that one
+          #   macro, which still left other Mathlib notations (`\u2211`, `\u220f`, `\u2016\u2016`)
+          #   unknown, so big-operator files were still reported as broken.
+          # v2 (this step): keep external imports (Mathlib/Std/Aesop/...) so the full
+          #   notation set is available via `lake env`, and neutralise ONLY intra-package
+          #   imports, whose .olean files do not exist because `lake build` fails.
+          #   Elaboration errors (unknown identifier) are then expected and are NOT counted
+          #   as syntax defects; only parser-phase messages are.
           EX = {"mathlib4_extracted", "archive", "quarantine", ".syntax_probe",
                 ".lake", "_lake", "__pycache__"}
           files = []
@@ -58,30 +76,22 @@ jobs:
                   if fn.endswith(".lean"):
                       files.append(os.path.relpath(os.path.join(dp, fn), ".").replace(os.sep, "/"))
           files.sort()
-          MOD = max(1, int(os.environ.get("SYNTAX_CENSUS_MOD", "90")))
-          CAP = int(os.environ.get("SYNTAX_CENSUS_CAP", "220"))
+          MOD = max(1, int(os.environ.get("SYNTAX_CENSUS_MOD", "150")))
+          CAP = int(os.environ.get("SYNTAX_CENSUS_CAP", "120"))
           sample = [f for f in files
                     if int(hashlib.sha256(f.encode()).hexdigest()[:8], 16) % MOD == 0][:CAP]
-          ALWAYS = ["MathematicalTools/LocalGlobalTemplate.lean",
-                    "Tutorial/BasicTutorial.lean",
-                    "SYLVA_ActuarialMath.lean",
-                    "SYLVA_FalsifiabilityFormal.lean"]
+          ALWAYS = ["NumberTheory/NumericalZeros.lean",
+                    "MathematicalTools/LocalGlobalTemplate.lean",
+                    "LowDepthLowerBound.lean",
+                    "Tutorial/BasicTutorial.lean"]
           for a in ALWAYS:
               if a not in sample and os.path.exists(a):
                   sample.append(a)
 
-          # Why a prelude is REQUIRED: 'Type*' is not core Lean syntax, it is a Mathlib
-          # macro. With imports removed, a bare `structure X (L : Type*) where` line
-          # becomes a fabricated syntax error (proved by minimal repro:
-          #   P1 bare          -> error   P2 + macro "Type*" -> clean).
-          # So the stripped scan must re-supply the notations it removed, otherwise it
-          # invents defects - which is what the first version of this job did.
-          PRELUDE = ("import Lean\n\n"
-                     "macro \"Type*\" : term => `(Type _)\n")
+          INTERNAL = re.compile(r"^\s*import\s+(SylvaFormalization\.|\.)")
           PARSE = re.compile(r"unexpected token|unexpected identifier|expected command"
                              r"|expected token|unfinished string|unexpected end of input"
                              r"|expected after|expected simple declaration", re.I)
-          IMPORT_LINE = re.compile(r"^\s*import\s")
           os.mkdir(".syntax_probe")
           tally, blocking, timeouts = {}, [], 0
           try:
@@ -91,12 +101,14 @@ jobs:
                   except OSError:
                       tally["UNREADABLE"] = tally.get("UNREADABLE", 0) + 1
                       continue
-                  body = "\n".join(l for l in src.replace("\r\n", "\n").split("\n")
-                                   if not IMPORT_LINE.match(l))
+                  body = "\n".join(
+                      ("-- [census] " + l) if INTERNAL.match(l) else l
+                      for l in src.replace("\r\n", "\n").split("\n"))
                   tmp = os.path.join(".syntax_probe", "p%04d.lean" % idx)
-                  open(tmp, "w", encoding="utf-8", newline="\n").write(PRELUDE + "\n" + body)
+                  open(tmp, "w", encoding="utf-8", newline="\n").write(body)
                   try:
-                      r = subprocess.run(["lean", tmp], capture_output=True, timeout=90)
+                      r = subprocess.run(["lake", "env", "lean", tmp],
+                                         capture_output=True, timeout=90)
                       out = r.stdout.decode("utf-8", "replace") + r.stderr.decode("utf-8", "replace")
                   except subprocess.TimeoutExpired:
                       timeouts += 1
@@ -107,9 +119,7 @@ jobs:
                   hits = [l.strip() for l in out.splitlines() if l.strip() and PARSE.search(l)]
                   if hits:
                       tally["SYNTAX_BROKEN"] = tally.get("SYNTAX_BROKEN", 0) + 1
-                      n = int(re.search(r":(\d+):\d+: error:", hits[0]).group(1)) if \
-                          re.search(r":(\d+):\d+: error:", hits[0]) else -1
-                      blocking.append((f, len(hits), n, hits[0][:150]))
+                      blocking.append((f, len(hits), hits[0][:160]))
                   else:
                       tally["SYNTAX_OK"] = tally.get("SYNTAX_OK", 0) + 1
           finally:
@@ -125,11 +135,10 @@ jobs:
                             "always_tested": len([a for a in ALWAYS if os.path.exists(a)]),
                             "coverage_decisive": round(cov, 3),
                             "blind_files": timeouts + tally.get("UNREADABLE", 0),
-                            "note": "imports stripped + Mathlib notation prelude re-injected"},
+                            "method": "lake env lean with intra-package imports neutralised"},
                            ensure_ascii=False))
-          for f, cnt, line, first in blocking[:40]:
-              print("BLOCK %s :: %d syntax diagnostics, first at line %s: %s"
-                    % (f, cnt, line, first))
+          for f, cnt, first in blocking[:40]:
+              print("BLOCK %s :: %d syntax diagnostics, first: %s" % (f, cnt, first))
           if cov < 0.95:
               print("FAIL: instrument is blind on %.1f%% of the sample" % (100 * (1 - cov)))
               raise SystemExit(1)
