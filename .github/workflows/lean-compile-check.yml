@@ -43,7 +43,7 @@ jobs:
           export PATH="$HOME/.elan/bin:$PATH"
           lean --version
 
-      - name: Import-stripped syntax census
+      - name: Import-stripped syntax census with notation prelude
         working-directory: ${{ env.PKG_DIR }}
         run: |
           python3 - <<'PY'
@@ -58,8 +58,6 @@ jobs:
                   if fn.endswith(".lean"):
                       files.append(os.path.relpath(os.path.join(dp, fn), ".").replace(os.sep, "/"))
           files.sort()
-          # MOD/CAP allow a maintainer to widen or narrow the audit without editing CI:
-          # MOD=1 means 'check every file', the default MOD=90 checks ~1/90 deterministically.
           MOD = max(1, int(os.environ.get("SYNTAX_CENSUS_MOD", "90")))
           CAP = int(os.environ.get("SYNTAX_CENSUS_CAP", "220"))
           sample = [f for f in files
@@ -67,14 +65,19 @@ jobs:
           ALWAYS = ["MathematicalTools/LocalGlobalTemplate.lean",
                     "Tutorial/BasicTutorial.lean",
                     "SYLVA_ActuarialMath.lean",
-                    "Superconductivity/RadiationTracker.lean"]
+                    "SYLVA_FalsifiabilityFormal.lean"]
           for a in ALWAYS:
               if a not in sample and os.path.exists(a):
                   sample.append(a)
 
-          # Syntax-phase messages only. A file whose IMPORTS are unresolvable cannot be
-          # syntax-checked at all: lean stops at 'unknown module prefix' and never parses
-          # the rest (verified with a synthetic control). Hence imports are removed first.
+          # Why a prelude is REQUIRED: 'Type*' is not core Lean syntax, it is a Mathlib
+          # macro. With imports removed, a bare `structure X (L : Type*) where` line
+          # becomes a fabricated syntax error (proved by minimal repro:
+          #   P1 bare          -> error   P2 + macro "Type*" -> clean).
+          # So the stripped scan must re-supply the notations it removed, otherwise it
+          # invents defects - which is what the first version of this job did.
+          PRELUDE = ("import Lean\n\n"
+                     "macro \"Type*\" : term => `(Type _)\n")
           PARSE = re.compile(r"unexpected token|unexpected identifier|expected command"
                              r"|expected token|unfinished string|unexpected end of input"
                              r"|expected after|expected simple declaration", re.I)
@@ -88,12 +91,10 @@ jobs:
                   except OSError:
                       tally["UNREADABLE"] = tally.get("UNREADABLE", 0) + 1
                       continue
-                  # delete whole import LINES. re.sub(r'^\s*import\s', ...) also eats the
-                  # newline and leaves a bare module name behind, which fabricates
-                  # 'unexpected identifier' errors - observed as a bogus 100%-broken run.
-                  body = "\n".join(l for l in src.split("\n") if not IMPORT_LINE.match(l))
+                  body = "\n".join(l for l in src.replace("\r\n", "\n").split("\n")
+                                   if not IMPORT_LINE.match(l))
                   tmp = os.path.join(".syntax_probe", "p%04d.lean" % idx)
-                  open(tmp, "w", encoding="utf-8", newline="\n").write(body)
+                  open(tmp, "w", encoding="utf-8", newline="\n").write(PRELUDE + "\n" + body)
                   try:
                       r = subprocess.run(["lean", tmp], capture_output=True, timeout=90)
                       out = r.stdout.decode("utf-8", "replace") + r.stderr.decode("utf-8", "replace")
@@ -106,12 +107,14 @@ jobs:
                   hits = [l.strip() for l in out.splitlines() if l.strip() and PARSE.search(l)]
                   if hits:
                       tally["SYNTAX_BROKEN"] = tally.get("SYNTAX_BROKEN", 0) + 1
-                      blocking.append((f, len(hits), hits[0][:170]))
+                      n = int(re.search(r":(\d+):\d+: error:", hits[0]).group(1)) if \
+                          re.search(r":(\d+):\d+: error:", hits[0]) else -1
+                      blocking.append((f, len(hits), n, hits[0][:150]))
                   else:
                       tally["SYNTAX_OK"] = tally.get("SYNTAX_OK", 0) + 1
           finally:
               for leftover in os.listdir(".syntax_probe"):
-                os.remove(os.path.join(".syntax_probe", leftover))
+                  os.remove(os.path.join(".syntax_probe", leftover))
               os.rmdir(".syntax_probe")
 
           n = len(sample)
@@ -121,16 +124,16 @@ jobs:
                             "syntax_broken_files": len(blocking),
                             "always_tested": len([a for a in ALWAYS if os.path.exists(a)]),
                             "coverage_decisive": round(cov, 3),
-                            "blind_files": tally.get("TIMEOUT", 0)
-                                             + tally.get("UNREADABLE", 0)},
+                            "blind_files": timeouts + tally.get("UNREADABLE", 0),
+                            "note": "imports stripped + Mathlib notation prelude re-injected"},
                            ensure_ascii=False))
-          for f, cnt, first in blocking[:40]:
-              print("BLOCK %s :: %d syntax diagnostics, first: %s" % (f, cnt, first))
+          for f, cnt, line, first in blocking[:40]:
+              print("BLOCK %s :: %d syntax diagnostics, first at line %s: %s"
+                    % (f, cnt, line, first))
           if cov < 0.95:
               print("FAIL: instrument is blind on %.1f%% of the sample" % (100 * (1 - cov)))
               raise SystemExit(1)
-          print("OK: syntax census produced a verdict for %.1f%% of sampled files"
-                % (100 * cov))
+          print("OK: syntax census produced a verdict for %.1f%% of sampled files" % (100 * cov))
           PY
 
       - name: Trapped-import pattern (precise, blocking-oriented)
