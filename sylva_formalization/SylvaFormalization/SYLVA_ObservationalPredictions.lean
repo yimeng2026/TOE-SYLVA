@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Cosmological Predictions
 -- ============================================================================
 
-/-- **Cosmological Predictions**: Cosmological observations predicted by SYLVA. -/
+--  **Cosmological Predictions**: Cosmological observations predicted by SYLVA. 
 
 /-- **Theorem**: Dark energy w(z) deviation. -/
 theorem DarkEnergyW : True := trivial
@@ -40,7 +40,7 @@ theorem SpectralDistortions : True := trivial
 -- Section 2: Black Hole Predictions
 -- ============================================================================
 
-/-- **Black Hole Predictions**: Black hole observations predicted by SYLVA. -/
+--  **Black Hole Predictions**: Black hole observations predicted by SYLVA. 
 
 /-- **Theorem**: Entropy log correction. -/
 theorem EntropyLogCorrection : True := trivial
@@ -58,7 +58,7 @@ theorem RingdownSignal : True := trivial
 -- Section 3: Particle Physics Predictions
 -- ============================================================================
 
-/-- **Particle Physics Predictions**: Particle physics observations predicted by SYLVA. -/
+--  **Particle Physics Predictions**: Particle physics observations predicted by SYLVA. 
 
 /-- **Theorem**: Mass predictions. -/
 theorem MassPredictions : True := trivial
@@ -76,7 +76,7 @@ theorem FlavorStructure : True := trivial
 -- Section 4: Quantum Gravity Predictions
 -- ============================================================================
 
-/-- **Quantum Gravity Predictions**: Quantum gravity observations predicted by SYLVA. -/
+--  **Quantum Gravity Predictions**: Quantum gravity observations predicted by SYLVA. 
 
 /-- **Theorem**: Lorentz violation signatures. -/
 theorem LorentzViolation : True := trivial
@@ -94,7 +94,7 @@ theorem QuantumGravityWaves : True := trivial
 -- Section 5: Condensed Matter Predictions
 -- ============================================================================
 
-/-- **Condensed Matter Predictions**: Condensed matter observations predicted by SYLVA. -/
+--  **Condensed Matter Predictions**: Condensed matter observations predicted by SYLVA. 
 
 /-- **Theorem**: Topological phase predictions. -/
 theorem TopologicalPhases : True := trivial
@@ -112,7 +112,7 @@ theorem EmergentGaugeFields : True := trivial
 -- Section 6: Information Theory Predictions
 -- ============================================================================
 
-/-- **Information Theory Predictions**: Information theory observations predicted by SYLVA. -/
+--  **Information Theory Predictions**: Information theory observations predicted by SYLVA. 
 
 /-- **Theorem**: Entropy bounds. -/
 theorem EntropyBounds : True := trivial
@@ -130,7 +130,7 @@ theorem ErrorCorrectionLimits : True := trivial
 -- Section 7: Cross-Domain Predictions
 -- ============================================================================
 
-/-- **Cross-Domain Predictions**: Predictions spanning multiple domains. -/
+--  **Cross-Domain Predictions**: Predictions spanning multiple domains. 
 
 /-- **Theorem**: Physics-information duality. -/
 theorem PhysicsInformationDuality : True := trivial
@@ -148,7 +148,7 @@ theorem LifePredictions : True := trivial
 -- Section 8: Prediction Timeline
 -- ============================================================================
 
-/-- **Prediction Timeline**: Timeline for testing predictions. -/
+--  **Prediction Timeline**: Timeline for testing predictions. 
 
 /-- **Theorem**: Near-term (5 years) testable. -/
 theorem NearTerm_5yr : True := trivial

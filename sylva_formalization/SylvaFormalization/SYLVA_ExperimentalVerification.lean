@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Verification Framework
 -- ============================================================================
 
-/-- **Verification Framework**: The verification framework provides formal criteria for testing theoretical predictions against experimental data. -/
+--  **Verification Framework**: The verification framework provides formal criteria for testing theoretical predictions against experimental data. 
 
 /-- **Theorem**: Verification criterion structure. -/
 theorem VerificationCriterion : True := trivial
@@ -41,7 +41,7 @@ theorem BayesianVerification : True := trivial
 -- Section 2: Prediction Types
 -- ============================================================================
 
-/-- **Prediction Types**: Different types of predictions require different verification methods. -/
+--  **Prediction Types**: Different types of predictions require different verification methods. 
 
 /-- **Theorem**: Qualitative prediction verification. -/
 theorem QualitativePrediction : True := trivial
@@ -59,7 +59,7 @@ theorem NullPrediction : True := trivial
 -- Section 3: Experimental Constraints
 -- ============================================================================
 
-/-- **Experimental Constraints**: Experimental constraints bound the parameter space of theories. -/
+--  **Experimental Constraints**: Experimental constraints bound the parameter space of theories. 
 
 /-- **Theorem**: Energy scale constraints. -/
 theorem EnergyScale : True := trivial
@@ -77,7 +77,7 @@ theorem BackgroundNoise : True := trivial
 -- Section 4: Verification Protocol
 -- ============================================================================
 
-/-- **Verification Protocol**: The verification protocol specifies the steps for testing predictions. -/
+--  **Verification Protocol**: The verification protocol specifies the steps for testing predictions. 
 
 /-- **Theorem**: Hypothesis formulation. -/
 theorem HypothesisFormulation : True := trivial
@@ -95,7 +95,7 @@ theorem StatisticalAnalysis : True := trivial
 -- Section 5: SYLVA Predictions
 -- ============================================================================
 
-/-- **SYLVA Predictions**: SYLVA framework makes specific testable predictions. -/
+--  **SYLVA Predictions**: SYLVA framework makes specific testable predictions. 
 
 /-- **Theorem**: Black hole entropy log corrections. -/
 theorem BlackHoleEntropy : True := trivial
@@ -113,7 +113,7 @@ theorem PrimordialGW : True := trivial
 -- Section 6: Current Constraints
 -- ============================================================================
 
-/-- **Current Constraints**: Current experimental constraints on SYLVA predictions. -/
+--  **Current Constraints**: Current experimental constraints on SYLVA predictions. 
 
 /-- **Theorem**: Fermi gamma-ray burst constraints. -/
 theorem FermiGRB : True := trivial
@@ -131,7 +131,7 @@ theorem LIGO_Virgo : True := trivial
 -- Section 7: Future Experiments
 -- ============================================================================
 
-/-- **Future Experiments**: Future experiments will test SYLVA predictions more precisely. -/
+--  **Future Experiments**: Future experiments will test SYLVA predictions more precisely. 
 
 /-- **Theorem**: Einstein Telescope gravitational waves. -/
 theorem EinsteinTelescope : True := trivial
@@ -149,7 +149,7 @@ theorem CTA : True := trivial
 -- Section 8: Meta-Verification
 -- ============================================================================
 
-/-- **Meta-Verification**: Meta-verification checks the verification framework itself. -/
+--  **Meta-Verification**: Meta-verification checks the verification framework itself. 
 
 /-- **Theorem**: Self-consistency of verification. -/
 theorem SelfConsistency : True := trivial

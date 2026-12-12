@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Automation Levels
 -- ============================================================================
 
-/-- **Automation Levels**: Levels of proof automation from fully manual to fully automatic. -/
+--  **Automation Levels**: Levels of proof automation from fully manual to fully automatic. 
 
 /-- **Theorem**: Level 0: fully manual proofs. -/
 theorem automation_level_manual : True := trivial
@@ -37,7 +37,7 @@ theorem automation_level_semi : True := trivial
 -- Section 2: SMT Integration
 -- ============================================================================
 
-/-- **SMT Integration**: Integration with Satisfiability Modulo Theories (SMT) solvers. -/
+--  **SMT Integration**: Integration with Satisfiability Modulo Theories (SMT) solvers. 
 
 /-- **Theorem**: SMT solvers: Z3, CVC5, Vampire. -/
 theorem smt_solvers : True := trivial
@@ -52,7 +52,7 @@ theorem smt_success_rate : True := trivial
 -- Section 3: Machine Learning
 -- ============================================================================
 
-/-- **Machine Learning**: Machine learning for proof guidance. -/
+--  **Machine Learning**: Machine learning for proof guidance. 
 
 /-- **Theorem**: ML guides proof search. -/
 theorem ml_proof_guidance : True := trivial
@@ -67,7 +67,7 @@ theorem ml_tactic_suggestion : True := trivial
 -- Section 4: Hammer Approach
 -- ============================================================================
 
-/-- **Hammer Approach**: The hammer approach: translate to external provers. -/
+--  **Hammer Approach**: The hammer approach: translate to external provers. 
 
 /-- **Theorem**: Hammer translates goals to first-order logic. -/
 theorem hammer_translation : True := trivial
@@ -82,7 +82,7 @@ theorem hammer_success : True := trivial
 -- Section 5: Search Strategies
 -- ============================================================================
 
-/-- **Search Strategies**: Strategies for automated proof search. -/
+--  **Search Strategies**: Strategies for automated proof search. 
 
 /-- **Theorem**: Breadth-first search explores all tactics. -/
 theorem breadth_first_search : True := trivial
@@ -97,7 +97,7 @@ theorem best_first_search : True := trivial
 -- Section 6: Limitations
 -- ============================================================================
 
-/-- **Limitations**: Limitations of proof automation. -/
+--  **Limitations**: Limitations of proof automation. 
 
 /-- **Theorem**: Creative proofs require human insight. -/
 theorem creativity_required : True := trivial
@@ -112,7 +112,7 @@ theorem complexity_barrier : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: Proof automation scales SYLVA formalization. -/
+--  **SYLVA Connection**: Proof automation scales SYLVA formalization. 
 
 /-- **Theorem**: Automation scales SYLVA formalization. -/
 theorem automation_scales_sylva : True := trivial

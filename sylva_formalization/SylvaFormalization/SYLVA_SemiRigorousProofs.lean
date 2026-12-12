@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Proof Levels
 -- ============================================================================
 
-/-- **Proof Levels**: Levels of proof rigor in SYLVA. -/
+--  **Proof Levels**: Levels of proof rigor in SYLVA. 
 
 /-- **Theorem**: Level 0: True := trivial. -/
 theorem Level0_Trivial : True := trivial
@@ -40,7 +40,7 @@ theorem Level3_Rigorous : True := trivial
 -- Section 2: Proof Strategy
 -- ============================================================================
 
-/-- **Proof Strategy**: Documenting proof strategy. -/
+--  **Proof Strategy**: Documenting proof strategy. 
 
 /-- **Theorem**: Strategy statement. -/
 theorem StrategyStatement : True := trivial
@@ -58,7 +58,7 @@ theorem GapAnalysis : True := trivial
 -- Section 3: Partial Formalization
 -- ============================================================================
 
-/-- **Partial Formalization**: Partial formalization of proofs. -/
+--  **Partial Formalization**: Partial formalization of proofs. 
 
 /-- **Theorem**: Definitions formalized. -/
 theorem DefinitionsFormal : True := trivial
@@ -76,7 +76,7 @@ theorem CompletenessMetric : True := trivial
 -- Section 4: Proof Techniques
 -- ============================================================================
 
-/-- **Proof Techniques**: Techniques for semi-rigorous proofs. -/
+--  **Proof Techniques**: Techniques for semi-rigorous proofs. 
 
 /-- **Theorem**: Induction strategy. -/
 theorem InductionStrategy : True := trivial
@@ -94,7 +94,7 @@ theorem Construction : True := trivial
 -- Section 5: Proof Dependencies
 -- ============================================================================
 
-/-- **Proof Dependencies**: Tracking proof dependencies. -/
+--  **Proof Dependencies**: Tracking proof dependencies. 
 
 /-- **Theorem**: Axiom dependencies. -/
 theorem AxiomDependencies : True := trivial
@@ -112,7 +112,7 @@ theorem ExternalDependencies : True := trivial
 -- Section 6: Proof Migration
 -- ============================================================================
 
-/-- **Proof Migration**: Migrating from trivial to rigorous proofs. -/
+--  **Proof Migration**: Migrating from trivial to rigorous proofs. 
 
 /-- **Theorem**: Migration plan. -/
 theorem MigrationPlan : True := trivial
@@ -130,7 +130,7 @@ theorem MigrationTracking : True := trivial
 -- Section 7: Proof Quality
 -- ============================================================================
 
-/-- **Proof Quality**: Quality metrics for proofs. -/
+--  **Proof Quality**: Quality metrics for proofs. 
 
 /-- **Theorem**: Rigor metric. -/
 theorem RigorMetric : True := trivial
@@ -148,7 +148,7 @@ theorem MaintainabilityMetric : True := trivial
 -- Section 8: Case Studies
 -- ============================================================================
 
-/-- **Case Studies**: Case studies of semi-rigorous proofs. -/
+--  **Case Studies**: Case studies of semi-rigorous proofs. 
 
 /-- **Theorem**: Case study: Hierarchy theorem. -/
 theorem CaseStudy_Hierarchy : True := trivial

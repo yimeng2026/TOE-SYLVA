@@ -26,7 +26,7 @@ namespace Sylva.Metaethics
 -- Section 1: Moral Realism
 -- ============================================================================
 
-/-- Moral realism: moral facts exist independently of our beliefs. Non-natural realism (Moore) and naturalist realism. The open question argument. -/
+--  Moral realism: moral facts exist independently of our beliefs. Non-natural realism (Moore) and naturalist realism. The open question argument. 
 
 /-- **Theorem**: Moore: 'good' is simple, non-natural; any natural property leaves open question. -/
 theorem moore_open_question : True := trivial
@@ -35,7 +35,7 @@ theorem moore_open_question : True := trivial
 -- Section 2: Expressivism
 -- ============================================================================
 
-/-- Expressivism: moral statements express attitudes, not propositions. Ayer's emotivism and Blackburn's quasi-realism. The Frege-Geach problem. -/
+--  Expressivism: moral statements express attitudes, not propositions. Ayer's emotivism and Blackburn's quasi-realism. The Frege-Geach problem. 
 
 /-- **Theorem**: Ayer: moral statements express emotions, not propositions; unverifiable. -/
 theorem ayer_emotivism : True := trivial
@@ -47,7 +47,7 @@ theorem blackburn_quasi_realism : True := trivial
 -- Section 3: Constructivism
 -- ============================================================================
 
-/-- Moral constructivism: moral truths are constructed by ideal procedures. Rawls' reflective equilibrium and Korsgaard's Kantian constructivism. -/
+--  Moral constructivism: moral truths are constructed by ideal procedures. Rawls' reflective equilibrium and Korsgaard's Kantian constructivism. 
 
 /-- **Theorem**: Frege-Geach: expressivism struggles with moral modus ponens. -/
 theorem frege_geach_problem : True := trivial
@@ -59,7 +59,7 @@ theorem rawls_reflective_equilibrium : True := trivial
 -- Section 4: Error Theory
 -- ============================================================================
 
-/-- Mackie's error theory: all moral statements are false because moral properties do not exist. The argument from queerness and relativity. -/
+--  Mackie's error theory: all moral statements are false because moral properties do not exist. The argument from queerness and relativity. 
 
 /-- **Theorem**: Korsgaard: moral obligations constructed by autonomous rational agents. -/
 theorem korsgaard_kantian : True := trivial
@@ -71,7 +71,7 @@ theorem mackie_error_theory : True := trivial
 -- Section 5: Moral Relativism
 -- ============================================================================
 
-/-- Moral relativism: moral truths are relative to cultures or frameworks. Harman's relativism and the problem of moral disagreement. -/
+--  Moral relativism: moral truths are relative to cultures or frameworks. Harman's relativism and the problem of moral disagreement. 
 
 /-- **Theorem**: Mackie: moral disagreement supports error theory. -/
 theorem mackie_relativity_argument : True := trivial
@@ -83,7 +83,7 @@ theorem harman_relativism : True := trivial
 -- Section 6: Moral Psychology
 -- ============================================================================
 
-/-- The role of emotion in moral judgment. Hume's sentimentalist tradition vs. Kantian rationalism. Dual-process theories of moral cognition. -/
+--  The role of emotion in moral judgment. Hume's sentimentalist tradition vs. Kantian rationalism. Dual-process theories of moral cognition. 
 
 /-- **Theorem**: Hume: reason is slave of passions; morality grounded in sentiment. -/
 theorem hume_sentimentalism : True := trivial
@@ -95,7 +95,7 @@ theorem kant_rationalism : True := trivial
 -- Section 7: Moral Motivation
 -- ============================================================================
 
-/-- Internalism vs. externalism about moral motivation. The amoralist challenge. Moral judgment and moral action. -/
+--  Internalism vs. externalism about moral motivation. The amoralist challenge. Moral judgment and moral action. 
 
 /-- **Theorem**: Internalism: moral judgment necessarily motivates the judger. -/
 theorem internalism_motivation : True := trivial
@@ -107,7 +107,7 @@ theorem externalism_amoralist : True := trivial
 -- Section 8: Evolutionary Ethics
 -- ============================================================================
 
-/-- Evolutionary debunking arguments: does evolution undermine moral realism? Street's Darwinian dilemma and its responses. -/
+--  Evolutionary debunking arguments: does evolution undermine moral realism? Street's Darwinian dilemma and its responses. 
 
 /-- **Theorem**: Street: evolution either distorts moral beliefs or makes realism redundant. -/
 theorem street_darwinian_dilemma : True := trivial

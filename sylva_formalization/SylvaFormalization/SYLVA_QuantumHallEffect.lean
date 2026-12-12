@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Integer Quantum Hall Effect
 -- ============================================================================
 
-/-- **Integer Quantum Hall Effect**: IQHE: Hall conductance quantized as integer. -/
+--  **Integer Quantum Hall Effect**: IQHE: Hall conductance quantized as integer. 
 
 /-- **Theorem**: Hall conductance σ_xy = νe²/h. -/
 theorem iqhe_conductance : True := trivial
@@ -38,7 +38,7 @@ theorem tknn_invariant : True := trivial
 -- Section 2: Fractional Quantum Hall Effect
 -- ============================================================================
 
-/-- **Fractional Quantum Hall Effect**: FQHE: fractional conductance from interactions. -/
+--  **Fractional Quantum Hall Effect**: FQHE: fractional conductance from interactions. 
 
 /-- **Theorem**: FQHE: σ_xy = (p/q)e²/h. -/
 theorem fqhe_fractional : True := trivial
@@ -53,7 +53,7 @@ theorem composite_fermions : True := trivial
 -- Section 3: Chern-Simons Theory
 -- ============================================================================
 
-/-- **Chern-Simons Theory**: Chern-Simons describes FQHE. -/
+--  **Chern-Simons Theory**: Chern-Simons describes FQHE. 
 
 /-- **Theorem**: Chern-Simons effective theory of FQHE. -/
 theorem cs_eff_theory : True := trivial
@@ -68,7 +68,7 @@ theorem topological_order : True := trivial
 -- Section 4: Edge States
 -- ============================================================================
 
-/-- **Edge States**: Edge states carry the current. -/
+--  **Edge States**: Edge states carry the current. 
 
 /-- **Theorem**: Chiral edge states in IQHE. -/
 theorem chiral_edge_states : True := trivial
@@ -83,7 +83,7 @@ theorem non_abelian_edges : True := trivial
 -- Section 5: Experimental Observations
 -- ============================================================================
 
-/-- **Experimental Observations**: Key experiments. -/
+--  **Experimental Observations**: Key experiments. 
 
 /-- **Theorem**: Von Klitzing discovery of IQHE. -/
 theorem klitzing_discovery : True := trivial
@@ -98,7 +98,7 @@ theorem fractional_charges : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: QHE topology in SYLVA. -/
 theorem qhe_sylva_topology : True := trivial

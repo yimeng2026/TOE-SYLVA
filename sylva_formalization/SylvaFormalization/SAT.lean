@@ -1087,7 +1087,7 @@ theorem equisatisfiable (c : Circuit) :
   rw [circuitToSATGo_equisat c.gate (c.gate.maxVar + 1) (by omega)]
   simp [circuitToSATGo]
 
-/-- Core equisatisfiability lemma for circuitToSATGo, analogous to tseitinTransformGo_equisat. -/
+--  Core equisatisfiability lemma for circuitToSATGo, analogous to tseitinTransformGo_equisat. 
 /-- For any assignment satisfying the CNF, the output variable equals the gate evaluation. -/
 lemma circuitToSATGo_eval_eq (g : CircuitGate) (nextVar : Var) (h_nextVar : nextVar > g.maxVar) (a : Var → Bool) :
   let (cnf, outVar, nAux, nCl) := circuitToSATGo g nextVar

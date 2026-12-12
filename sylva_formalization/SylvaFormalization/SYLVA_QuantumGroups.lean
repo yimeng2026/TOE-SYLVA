@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Hopf Algebra Structure
 -- ============================================================================
 
-/-- **Hopf Algebra Structure**: A Hopf algebra is a bialgebra with an antipode — it generalizes group algebras and Lie algebra enveloping algebras. -/
+--  **Hopf Algebra Structure**: A Hopf algebra is a bialgebra with an antipode — it generalizes group algebras and Lie algebra enveloping algebras. 
 
 /-- **HopfAlgebra**: Hopf Algebra Structure structure. -/
 structure HopfAlgebra where
@@ -42,7 +42,7 @@ theorem antipode_property : True := trivial
 -- Section 2: Drinfeld-Jimbo Quantum Groups
 -- ============================================================================
 
-/-- **Drinfeld-Jimbo Quantum Groups**: U_q(g) is a q-deformation of the universal enveloping algebra U(g) of a semisimple Lie algebra g. -/
+--  **Drinfeld-Jimbo Quantum Groups**: U_q(g) is a q-deformation of the universal enveloping algebra U(g) of a semisimple Lie algebra g. 
 
 /-- **DrinfeldJimbo**: Drinfeld-Jimbo Quantum Groups structure. -/
 structure DrinfeldJimbo where
@@ -60,7 +60,7 @@ theorem chevalley_relations_q : True := trivial
 -- Section 3: R-Matrix and Quasi-Triangular Structure
 -- ============================================================================
 
-/-- **R-Matrix and Quasi-Triangular Structure**: A quasi-triangular Hopf algebra has a universal R-matrix satisfying the Yang-Baxter equation. -/
+--  **R-Matrix and Quasi-Triangular Structure**: A quasi-triangular Hopf algebra has a universal R-matrix satisfying the Yang-Baxter equation. 
 
 /-- **QuasiTriangular**: R-Matrix and Quasi-Triangular Structure structure. -/
 structure QuasiTriangular where
@@ -77,7 +77,7 @@ theorem r_matrix_braiding : True := trivial
 -- Section 4: Yangian Algebra
 -- ============================================================================
 
-/-- **Yangian Algebra**: The Yangian Y(g) is a deformation of U(g[z]) — it is the rational solution to the Yang-Baxter equation. -/
+--  **Yangian Algebra**: The Yangian Y(g) is a deformation of U(g[z]) — it is the rational solution to the Yang-Baxter equation. 
 
 /-- **Yangian**: Yangian Algebra structure. -/
 structure Yangian where
@@ -94,7 +94,7 @@ theorem yangian_central_extension : True := trivial
 -- Section 5: Representation Theory
 -- ============================================================================
 
-/-- **Representation Theory**: Quantum groups have rich representation theory — finite-dimensional representations are classified by q-deformed highest weights. -/
+--  **Representation Theory**: Quantum groups have rich representation theory — finite-dimensional representations are classified by q-deformed highest weights. 
 
 /-- **QuantumRepresentation**: Representation Theory structure. -/
 structure QuantumRepresentation where
@@ -111,7 +111,7 @@ theorem tensor_product_braided : True := trivial
 -- Section 6: Crystal Bases
 -- ============================================================================
 
-/-- **Crystal Bases**: Crystal bases are combinatorial skeletons of quantum group representations at q = 0 — they encode the structure as colored graphs. -/
+--  **Crystal Bases**: Crystal bases are combinatorial skeletons of quantum group representations at q = 0 — they encode the structure as colored graphs. 
 
 /-- **CrystalBasis**: Crystal Bases structure. -/
 structure CrystalBasis where

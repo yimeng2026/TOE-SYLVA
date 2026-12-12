@@ -26,7 +26,7 @@ namespace Sylva.Epistemology
 -- Section 1: The Definition of Knowledge
 -- ============================================================================
 
-/-- The Gettier problem and the JTB analysis. Causal theories (Goldman), reliability theories, and virtue epistemology. Knowledge-first epistemology (Williamson). -/
+--  The Gettier problem and the JTB analysis. Causal theories (Goldman), reliability theories, and virtue epistemology. Knowledge-first epistemology (Williamson). 
 
 /-- **Theorem**: Gettier: justified true belief is not sufficient for knowledge. -/
 theorem gettier_problem : True := trivial
@@ -35,7 +35,7 @@ theorem gettier_problem : True := trivial
 -- Section 2: The Structure of Justification
 -- ============================================================================
 
-/-- Foundationalism vs. coherentism. Infinite regress, circularity, and the structure of epistemic support. BonJour's defense of coherentism. -/
+--  Foundationalism vs. coherentism. Infinite regress, circularity, and the structure of epistemic support. BonJour's defense of coherentism. 
 
 /-- **Theorem**: Goldman: knowledge requires causal connection between fact and belief. -/
 theorem goldman_causal_theory : True := trivial
@@ -47,7 +47,7 @@ theorem reliability_theory : True := trivial
 -- Section 3: Skepticism
 -- ============================================================================
 
-/-- Cartesian skepticism and the evil demon. The brain-in-a-vat hypothesis. Contextualism (DeRose, Lewis) and neo-Moorean responses. -/
+--  Cartesian skepticism and the evil demon. The brain-in-a-vat hypothesis. Contextualism (DeRose, Lewis) and neo-Moorean responses. 
 
 /-- **Theorem**: Williamson: knowledge is unanalyzable; belief derives from knowledge. -/
 theorem williamson_knowledge_first : True := trivial
@@ -59,7 +59,7 @@ theorem foundationalism_basic : True := trivial
 -- Section 4: Naturalized Epistemology
 -- ============================================================================
 
-/-- Quine's naturalization: epistemology as psychology. The continuity between science and epistemology. Evolutionary epistemology. -/
+--  Quine's naturalization: epistemology as psychology. The continuity between science and epistemology. Evolutionary epistemology. 
 
 /-- **Theorem**: Coherentism: beliefs support each other in a web of mutual reinforcement. -/
 theorem coherentism_mutual_support : True := trivial
@@ -71,7 +71,7 @@ theorem cartesian_skepticism : True := trivial
 -- Section 5: Social Epistemology
 -- ============================================================================
 
-/-- Testimony as a source of knowledge. The epistemology of disagreement. Epistemic injustice (Fricker) and its remedies. -/
+--  Testimony as a source of knowledge. The epistemology of disagreement. Epistemic injustice (Fricker) and its remedies. 
 
 /-- **Theorem**: Brain-in-vat: we cannot rule out being deceived about external world. -/
 theorem brain_in_vat : True := trivial
@@ -83,7 +83,7 @@ theorem contextualism_attribution : True := trivial
 -- Section 6: Bayesian Epistemology
 -- ============================================================================
 
-/-- Bayesian confirmation theory: degrees of belief. The problem of priors. Dutch book arguments and representation theorems. -/
+--  Bayesian confirmation theory: degrees of belief. The problem of priors. Dutch book arguments and representation theorems. 
 
 /-- **Theorem**: Quine: epistemology is a chapter of empirical psychology. -/
 theorem quine_naturalized : True := trivial
@@ -95,7 +95,7 @@ theorem reid_testimony : True := trivial
 -- Section 7: Virtue Epistemology
 -- ============================================================================
 
-/-- Sosa's virtue epistemology: apt belief as knowledge. The AAA structure (accuracy, adroitness, aptness). Epistemic virtues and competences. -/
+--  Sosa's virtue epistemology: apt belief as knowledge. The AAA structure (accuracy, adroitness, aptness). Epistemic virtues and competences. 
 
 /-- **Theorem**: Fricker: epistemic injustice occurs when credibility is distorted by prejudice. -/
 theorem epistemic_injustice : True := trivial
@@ -107,7 +107,7 @@ theorem bayesian_dutch_book : True := trivial
 -- Section 8: Feminist Epistemology
 -- ============================================================================
 
-/-- Standpoint theory (Harding, Hartsock). Situated knowledge (Haraway). The role of values in epistemic practice. -/
+--  Standpoint theory (Harding, Hartsock). Situated knowledge (Haraway). The role of values in epistemic practice. 
 
 /-- **Theorem**: Sosa: knowledge is apt belief — accurate because adroit. -/
 theorem sosa_apt_belief : True := trivial

@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: SPT Definition
 -- ============================================================================
 
-/-- **SPT Definition**: Short-range entangled + symmetry. -/
+--  **SPT Definition**: Short-range entangled + symmetry. 
 
 /-- **Theorem**: SPT: short-range entangled + symmetry. -/
 theorem spt_definition : True := trivial
@@ -38,7 +38,7 @@ theorem symmetry_protection : True := trivial
 -- Section 2: Group Cohomology Classification
 -- ============================================================================
 
-/-- **Group Cohomology Classification**: SPT classified by group cohomology. -/
+--  **Group Cohomology Classification**: SPT classified by group cohomology. 
 
 /-- **Theorem**: H^{d+1}(G,U(1)) classifies d-D SPT. -/
 theorem group_cohomology_spt : True := trivial
@@ -53,7 +53,7 @@ theorem cheshire_charge : True := trivial
 -- Section 3: 1D SPT Phases
 -- ============================================================================
 
-/-- **1D SPT Phases**: Haldane phase and beyond. -/
+--  **1D SPT Phases**: Haldane phase and beyond. 
 
 /-- **Theorem**: Haldane phase. -/
 theorem haldane_phase : True := trivial
@@ -68,7 +68,7 @@ theorem spin_1_chain : True := trivial
 -- Section 4: 2D and 3D SPT
 -- ============================================================================
 
-/-- **2D and 3D SPT**: Higher dimensional SPT. -/
+--  **2D and 3D SPT**: Higher dimensional SPT. 
 
 /-- **Theorem**: 2D SPT phases. -/
 theorem 2d_spt : True := trivial
@@ -83,7 +83,7 @@ theorem bosonic_spt : True := trivial
 -- Section 5: Boundary Anomalies
 -- ============================================================================
 
-/-- **Boundary Anomalies**: SPT boundary has anomalies. -/
+--  **Boundary Anomalies**: SPT boundary has anomalies. 
 
 /-- **Theorem**: Boundary anomaly of SPT. -/
 theorem boundary_anomaly : True := trivial
@@ -98,7 +98,7 @@ theorem t_hooft_anomaly : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: SPT in SYLVA symmetry. -/
 theorem spt_sylva_symmetry : True := trivial

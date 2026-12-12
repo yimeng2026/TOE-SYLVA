@@ -270,7 +270,7 @@ def penetrationDepth (m mu0 e ns : ℝ) : ℝ :=
 def glParameter (F : GinzburgLandauFreeEnergy) (m mu0 e ns : ℝ) (halpha : F.alpha < 0) : ℝ :=
   penetrationDepth m mu0 e ns / coherenceLength F halpha
 
-/-- Type-I 超导：κ < 1/√2，完全迈斯纳效应 -/
+--  Type-I 超导：κ < 1/√2，完全迈斯纳效应 
 /-- Type-II 超导：κ > 1/√2，存在涡旋（Abrikosov 涡旋） -/
 theorem type2_superconductivity_vortex (kappa : ℝ) (hkappa : kappa > 1 / Real.sqrt 2) :
     -- Type-II 超导体在 H_{c1} < H < H_{c2} 时存在涡旋晶格

@@ -26,7 +26,7 @@ namespace Sylva.PhilosophyOfPhysics
 -- Section 1: Interpretations of Quantum Mechanics
 -- ============================================================================
 
-/-- The measurement problem and competing interpretations: Copenhagen, Many-Worlds, Bohmian, and Objective Collapse. Each offers a different ontology for the quantum state. -/
+--  The measurement problem and competing interpretations: Copenhagen, Many-Worlds, Bohmian, and Objective Collapse. Each offers a different ontology for the quantum state. 
 
 /-- **Theorem**: The measurement problem remains open: no interpretation fully resolves the quantum-classical transition. -/
 theorem measurement_problem_open : True := trivial
@@ -35,7 +35,7 @@ theorem measurement_problem_open : True := trivial
 -- Section 2: The Nature of Spacetime
 -- ============================================================================
 
-/-- Substantivalism vs. relationalism: is spacetime a substance or a network of relations? The hole argument and its implications for determinism. -/
+--  Substantivalism vs. relationalism: is spacetime a substance or a network of relations? The hole argument and its implications for determinism. 
 
 /-- **Theorem**: Everett's Many-Worlds: universal wavefunction branches into orthogonal histories. -/
 theorem many_worlds_branching : True := trivial
@@ -47,7 +47,7 @@ theorem bohmian_pilot_wave : True := trivial
 -- Section 3: Symmetry and Reality
 -- ============================================================================
 
-/-- Wigner's hierarchy: symmetries as the foundational principle. The Klein program extended to physics. Gauge symmetry and its ontological status. -/
+--  Wigner's hierarchy: symmetries as the foundational principle. The Klein program extended to physics. Gauge symmetry and its ontological status. 
 
 /-- **Theorem**: Relationalism: spacetime emerges from relations between physical events. -/
 theorem spacetime_relational : True := trivial
@@ -59,7 +59,7 @@ theorem hole_argument_indeterminism : True := trivial
 -- Section 4: The Direction of Time
 -- ============================================================================
 
-/-- The arrow of time: thermodynamic, cosmological, and psychological. The past hypothesis and the nature of entropy increase. -/
+--  The arrow of time: thermodynamic, cosmological, and psychological. The past hypothesis and the nature of entropy increase. 
 
 /-- **Theorem**: Wigner: symmetry principles are the foundational organizing principle of physics. -/
 theorem wigner_symmetry_principle : True := trivial
@@ -71,7 +71,7 @@ theorem gauge_redundancy : True := trivial
 -- Section 5: Quantum Nonlocality
 -- ============================================================================
 
-/-- Bell's theorem and its implications: nonlocality without signaling. The nature of quantum correlations and their ontological interpretation. -/
+--  Bell's theorem and its implications: nonlocality without signaling. The nature of quantum correlations and their ontological interpretation. 
 
 /-- **Theorem**: The thermodynamic arrow: entropy increase defines time direction. -/
 theorem arrow_of_time_entropy : True := trivial
@@ -83,7 +83,7 @@ theorem past_hypothesis : True := trivial
 -- Section 6: The Measurement Problem
 -- ============================================================================
 
-/-- The quantum-classical boundary: decoherence theory and its limitations. The role of the observer and the emergence of classicality. -/
+--  The quantum-classical boundary: decoherence theory and its limitations. The role of the observer and the emergence of classicality. 
 
 /-- **Theorem**: Bell's theorem: quantum correlations violate local realism. -/
 theorem bell_nonlocality : True := trivial
@@ -95,7 +95,7 @@ theorem no_signaling_nonlocal : True := trivial
 -- Section 7: Laws of Nature
 -- ============================================================================
 
-/-- Humean vs. necessitarian accounts of laws. The best system analysis and the role of symmetry in determining physical law. -/
+--  Humean vs. necessitarian accounts of laws. The best system analysis and the role of symmetry in determining physical law. 
 
 /-- **Theorem**: Decoherence explains emergence of classicality from quantum substrate. -/
 theorem decoherence_emergence : True := trivial
@@ -107,7 +107,7 @@ theorem humean_best_system : True := trivial
 -- Section 8: Physical Computation
 -- ============================================================================
 
-/-- The Church-Turing thesis and its physical version. The relation between physical processes and computation. Landauer's principle. -/
+--  The Church-Turing thesis and its physical version. The relation between physical processes and computation. Landauer's principle. 
 
 /-- **Theorem**: Necessitarian: physical laws are necessary consequences of symmetry. -/
 theorem necessitarian_symmetry : True := trivial

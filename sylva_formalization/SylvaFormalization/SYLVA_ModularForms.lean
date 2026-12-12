@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Classical Modular Forms
 -- ============================================================================
 
-/-- **Classical Modular Forms**: Basic theory of modular forms. -/
+--  **Classical Modular Forms**: Basic theory of modular forms. 
 
 /-- **Theorem**: Modular forms are holomorphic functions with weight-k transformation. -/
 theorem modular_form_definition : True := trivial
@@ -40,7 +40,7 @@ theorem hecke_operators : True := trivial
 -- Section 2: Spaces of Modular Forms
 -- ============================================================================
 
-/-- **Spaces of Modular Forms**: Structure of modular forms spaces. -/
+--  **Spaces of Modular Forms**: Structure of modular forms spaces. 
 
 /-- **Theorem**: Riemann-Roch gives dimension formulas. -/
 theorem dimension_formula : True := trivial
@@ -58,7 +58,7 @@ theorem hecke_eigenforms : True := trivial
 -- Section 3: L-Functions
 -- ============================================================================
 
-/-- **L-Functions**: L-functions of modular forms. -/
+--  **L-Functions**: L-functions of modular forms. 
 
 /-- **Theorem**: L(f,s) = sum a_n/n^s for modular form f. -/
 theorem l_function_modular : True := trivial
@@ -76,7 +76,7 @@ theorem deligne_bound : True := trivial
 -- Section 4: Modular Forms and Galois Representations
 -- ============================================================================
 
-/-- **Modular Forms and Galois Representations**: Deep connections. -/
+--  **Modular Forms and Galois Representations**: Deep connections. 
 
 /-- **Theorem**: Deligne: Hecke eigenforms give l-adic Galois representations. -/
 theorem deligne_theorem : True := trivial
@@ -94,7 +94,7 @@ theorem modularity_lifting : True := trivial
 -- Section 5: Generalizations
 -- ============================================================================
 
-/-- **Generalizations**: Higher-dimensional generalizations. -/
+--  **Generalizations**: Higher-dimensional generalizations. 
 
 /-- **Theorem**: Hilbert modular forms over totally real fields. -/
 theorem hilbert_modular_forms : True := trivial
@@ -112,7 +112,7 @@ theorem maass_forms : True := trivial
 -- Section 6: Applications
 -- ============================================================================
 
-/-- **Applications**: Applications to physics and combinatorics. -/
+--  **Applications**: Applications to physics and combinatorics. 
 
 /-- **Theorem**: Monstrous Moonshine: j-function and Monster group. -/
 theorem monstrous_moonshine : True := trivial

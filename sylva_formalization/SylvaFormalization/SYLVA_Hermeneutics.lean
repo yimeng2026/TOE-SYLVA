@@ -26,7 +26,7 @@ namespace Sylva.Hermeneutics
 -- Section 1: The Hermeneutic Circle
 -- ============================================================================
 
-/-- The hermeneutic circle: understanding the whole requires understanding parts, and vice versa. Schleiermacher's grammatical and psychological interpretation. -/
+--  The hermeneutic circle: understanding the whole requires understanding parts, and vice versa. Schleiermacher's grammatical and psychological interpretation. 
 
 /-- **Theorem**: Schleiermacher: understanding requires circular movement between whole and parts. -/
 theorem schleiermacher_circle : True := trivial
@@ -35,7 +35,7 @@ theorem schleiermacher_circle : True := trivial
 -- Section 2: Historical Understanding
 -- ============================================================================
 
-/-- Dilthey: distinction between explanation (Naturwissenschaften) and understanding (Geisteswissenschaften). Historical consciousness and its challenges. -/
+--  Dilthey: distinction between explanation (Naturwissenschaften) and understanding (Geisteswissenschaften). Historical consciousness and its challenges. 
 
 /-- **Theorem**: Dilthey: human sciences seek understanding, natural sciences seek explanation. -/
 theorem dilthey_understanding_explanation : True := trivial
@@ -47,7 +47,7 @@ theorem gadamer_fusion_horizons : True := trivial
 -- Section 3: The Fusion of Horizons
 -- ============================================================================
 
-/-- Gadamer: understanding as fusion of horizons. The historicity of understanding and the prejudice structure. The authority of tradition. -/
+--  Gadamer: understanding as fusion of horizons. The historicity of understanding and the prejudice structure. The authority of tradition. 
 
 /-- **Theorem**: Gadamer: understanding is always historically situated; no view from nowhere. -/
 theorem gadamer_historicity : True := trivial
@@ -59,7 +59,7 @@ theorem gadamer_prejudice : True := trivial
 -- Section 4: The Hermeneutics of Suspicion
 -- ============================================================================
 
-/-- Ricoeur's hermeneutics of suspicion: Marx, Nietzsche, Freud as masters of suspicion. The hermeneutics of faith vs. suspicion. -/
+--  Ricoeur's hermeneutics of suspicion: Marx, Nietzsche, Freud as masters of suspicion. The hermeneutics of faith vs. suspicion. 
 
 /-- **Theorem**: Ricoeur: hermeneutics of suspicion (Marx, Nietzsche, Freud) vs. faith (recollection). -/
 theorem ricoeur_suspicion_faith : True := trivial
@@ -71,7 +71,7 @@ theorem derrida_différance : True := trivial
 -- Section 5: Deconstruction
 -- ============================================================================
 
-/-- Derrida's deconstruction: the instability of meaning and différance. Logocentrism and the metaphysics of presence. The supplement and the trace. -/
+--  Derrida's deconstruction: the instability of meaning and différance. Logocentrism and the metaphysics of presence. The supplement and the trace. 
 
 /-- **Theorem**: Derrida: Western metaphysics privileges presence (logos) over absence. -/
 theorem derrida_logocentrism : True := trivial
@@ -83,7 +83,7 @@ theorem derrida_supplement : True := trivial
 -- Section 6: Interpretive Social Science
 -- ============================================================================
 
-/-- Winch: social science is rule-governed, not law-governed. The verstehen approach. Interpretivism vs. naturalism in social science. -/
+--  Winch: social science is rule-governed, not law-governed. The verstehen approach. Interpretivism vs. naturalism in social science. 
 
 /-- **Theorem**: Winch: social behavior is rule-governed; social science is conceptual, not empirical. -/
 theorem winch_rule_following : True := trivial
@@ -95,7 +95,7 @@ theorem wimsatt_intentional_fallacy : True := trivial
 -- Section 7: Text and Context
 -- ============================================================================
 
-/-- The autonomy of the text vs. authorial intention. The intentional fallacy (Wimsatt and Beardsley). Reader-response theory (Iser, Fish). -/
+--  The autonomy of the text vs. authorial intention. The intentional fallacy (Wimsatt and Beardsley). Reader-response theory (Iser, Fish). 
 
 /-- **Theorem**: Iser: the implied reader is a textual structure inviting actualization. -/
 theorem iser_implied_reader : True := trivial
@@ -107,7 +107,7 @@ theorem fish_interpretive_communities : True := trivial
 -- Section 8: Hermeneutics and Truth
 -- ============================================================================
 
-/-- Heidegger: truth as aletheia (unconcealment). Gadamer: truth emerges in dialogical encounter. The critique of method in hermeneutics. -/
+--  Heidegger: truth as aletheia (unconcealment). Gadamer: truth emerges in dialogical encounter. The critique of method in hermeneutics. 
 
 /-- **Theorem**: Heidegger: truth is aletheia — the unconcealment of beings from concealment. -/
 theorem heidegger_aletheia : True := trivial

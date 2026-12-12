@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: p-adic Numbers
 -- ============================================================================
 
-/-- **p-adic Numbers**: Foundations of p-adic numbers. -/
+--  **p-adic Numbers**: Foundations of p-adic numbers. 
 
 /-- **Theorem**: Q_p as completion of Q with respect to p-adic valuation. -/
 theorem p_adic_construction : True := trivial
@@ -40,7 +40,7 @@ theorem p_adic_expansion : True := trivial
 -- Section 2: p-adic Analysis
 -- ============================================================================
 
-/-- **p-adic Analysis**: Calculus over p-adic fields. -/
+--  **p-adic Analysis**: Calculus over p-adic fields. 
 
 /-- **Theorem**: Continuous functions on Q_p. -/
 theorem p_adic_continuity : True := trivial
@@ -58,7 +58,7 @@ theorem p_adic_measure : True := trivial
 -- Section 3: p-adic Hodge Theory
 -- ============================================================================
 
-/-- **p-adic Hodge Theory**: p-adic Hodge theory classifies p-adic representations. -/
+--  **p-adic Hodge Theory**: p-adic Hodge theory classifies p-adic representations. 
 
 /-- **Theorem**: de Rham representations. -/
 theorem de_rham_representations : True := trivial
@@ -76,7 +76,7 @@ theorem fontaine_theory : True := trivial
 -- Section 4: p-adic Modular Forms
 -- ============================================================================
 
-/-- **p-adic Modular Forms**: p-adic modular forms. -/
+--  **p-adic Modular Forms**: p-adic modular forms. 
 
 /-- **Theorem**: Serre's p-adic modular forms. -/
 theorem p_adic_modular_forms : True := trivial
@@ -94,7 +94,7 @@ theorem eigencurve : True := trivial
 -- Section 5: p-adic Physics
 -- ============================================================================
 
-/-- **p-adic Physics**: Applications to physics. -/
+--  **p-adic Physics**: Applications to physics. 
 
 /-- **Theorem**: p-adic string theory. -/
 theorem p_adic_string_theory : True := trivial
@@ -112,7 +112,7 @@ theorem p_adic_ads_cft : True := trivial
 -- Section 6: Perfectoid Spaces
 -- ============================================================================
 
-/-- **Perfectoid Spaces**: Scholze's perfectoid spaces. -/
+--  **Perfectoid Spaces**: Scholze's perfectoid spaces. 
 
 /-- **Theorem**: Perfectoid fields and tilting. -/
 theorem perfectoid_fields : True := trivial

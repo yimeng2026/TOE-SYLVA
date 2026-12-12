@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Physical Claims Verification
 -- ============================================================================
 
-/-- **Physical Claims Verification**: Verification of physical claims using SYLVA. -/
+--  **Physical Claims Verification**: Verification of physical claims using SYLVA. 
 
 /-- **Theorem**: Conservation laws are formally verified. -/
 theorem conservation_laws_verified : True := trivial
@@ -37,7 +37,7 @@ theorem gauge_invariance_verified : True := trivial
 -- Section 2: Mathematical Claims Verification
 -- ============================================================================
 
-/-- **Mathematical Claims Verification**: Verification of mathematical claims. -/
+--  **Mathematical Claims Verification**: Verification of mathematical claims. 
 
 /-- **Theorem**: Theorems are correct by formal verification. -/
 theorem theorem_correctness : True := trivial
@@ -52,7 +52,7 @@ theorem definition_consistency : True := trivial
 -- Section 3: Cross-Domain Verification
 -- ============================================================================
 
-/-- **Cross-Domain Verification**: Verification of cross-domain claims. -/
+--  **Cross-Domain Verification**: Verification of cross-domain claims. 
 
 /-- **Theorem**: Connection laws are correct. -/
 theorem connection_law_correctness : True := trivial
@@ -67,7 +67,7 @@ theorem unification_verification : True := trivial
 -- Section 4: Computational Verification
 -- ============================================================================
 
-/-- **Computational Verification**: Verification of computational claims. -/
+--  **Computational Verification**: Verification of computational claims. 
 
 /-- **Theorem**: Algorithms are correct. -/
 theorem algorithm_correctness : True := trivial
@@ -82,7 +82,7 @@ theorem termination_proofs : True := trivial
 -- Section 5: Statistical Verification
 -- ============================================================================
 
-/-- **Statistical Verification**: Verification of statistical claims. -/
+--  **Statistical Verification**: Verification of statistical claims. 
 
 /-- **Theorem**: Probability axioms are verified. -/
 theorem probability_axioms : True := trivial
@@ -97,7 +97,7 @@ theorem uncertainty_quantification : True := trivial
 -- Section 6: Experimental Verification
 -- ============================================================================
 
-/-- **Experimental Verification**: Verification against experimental data. -/
+--  **Experimental Verification**: Verification against experimental data. 
 
 /-- **Theorem**: Predictions match experiments. -/
 theorem prediction_accuracy : True := trivial
@@ -112,7 +112,7 @@ theorem falsifiability_maintained : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: Formal verification is the ultimate goal of SYLVA. -/
+--  **SYLVA Connection**: Formal verification is the ultimate goal of SYLVA. 
 
 /-- **Theorem**: Formal verification is SYLVA's goal. -/
 theorem verification_is_goal : True := trivial

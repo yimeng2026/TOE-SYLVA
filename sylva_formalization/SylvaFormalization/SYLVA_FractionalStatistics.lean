@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Spin-Statistics in 2D
 -- ============================================================================
 
-/-- **Spin-Statistics in 2D**: 2D allows fractional spin. -/
+--  **Spin-Statistics in 2D**: 2D allows fractional spin. 
 
 /-- **Theorem**: 2D spin-statistics theorem. -/
 theorem 2d_spin_statistics : True := trivial
@@ -38,7 +38,7 @@ theorem fractional_spin : True := trivial
 -- Section 2: Abelian Fractional Statistics
 -- ============================================================================
 
-/-- **Abelian Fractional Statistics**: Phase under exchange. -/
+--  **Abelian Fractional Statistics**: Phase under exchange. 
 
 /-- **Theorem**: Abelian: ψ → e^{iθ}ψ. -/
 theorem abelian_exchange : True := trivial
@@ -53,7 +53,7 @@ theorem laughlin_statistics : True := trivial
 -- Section 3: Non-Abelian Statistics
 -- ============================================================================
 
-/-- **Non-Abelian Statistics**: Matrix under exchange. -/
+--  **Non-Abelian Statistics**: Matrix under exchange. 
 
 /-- **Theorem**: Non-abelian: ψ → M·ψ. -/
 theorem non_abelian_exchange : True := trivial
@@ -68,7 +68,7 @@ theorem fusion_space : True := trivial
 -- Section 4: Chern-Simons Realization
 -- ============================================================================
 
-/-- **Chern-Simons Realization**: CS theory gives fractional stats. -/
+--  **Chern-Simons Realization**: CS theory gives fractional stats. 
 
 /-- **Theorem**: Chern-Simons realizes fractional stats. -/
 theorem cs_fractional : True := trivial
@@ -83,7 +83,7 @@ theorem linking_number : True := trivial
 -- Section 5: Experimental Signatures
 -- ============================================================================
 
-/-- **Experimental Signatures**: Detecting fractional stats. -/
+--  **Experimental Signatures**: Detecting fractional stats. 
 
 /-- **Theorem**: Anyon interferometry. -/
 theorem interferometry : True := trivial
@@ -98,7 +98,7 @@ theorem braiding_experiment : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: Fractional stats in SYLVA duality. -/
 theorem fractional_sylva_duality : True := trivial

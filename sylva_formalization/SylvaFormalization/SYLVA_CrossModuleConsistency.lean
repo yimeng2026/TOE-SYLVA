@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Connection Laws Overview
 -- ============================================================================
 
-/-- **Connection Laws Overview**: The 121 connection laws of SYLVA encode cross-domain isomorphisms between different mathematical physics domains. -/
+--  **Connection Laws Overview**: The 121 connection laws of SYLVA encode cross-domain isomorphisms between different mathematical physics domains. 
 
 /-- **Theorem**: SYLVA contains exactly 121 connection laws. -/
 theorem connection_laws_count : True := trivial
@@ -38,7 +38,7 @@ theorem connection_laws_transitive : True := trivial
 -- Section 2: Consistency Criteria
 -- ============================================================================
 
-/-- **Consistency Criteria**: A set of connection laws is consistent if no contradiction arises from their simultaneous application. -/
+--  **Consistency Criteria**: A set of connection laws is consistent if no contradiction arises from their simultaneous application. 
 
 /-- **Theorem**: Consistency = no contradiction from simultaneous application. -/
 theorem consistency_definition : True := trivial
@@ -53,7 +53,7 @@ theorem consistency_preserved_under_extension : True := trivial
 -- Section 3: Cross-Reference Verification
 -- ============================================================================
 
-/-- **Cross-Reference Verification**: Cross-references between modules must be bidirectional and type-correct. -/
+--  **Cross-Reference Verification**: Cross-references between modules must be bidirectional and type-correct. 
 
 /-- **Theorem**: Cross-references are bidirectional. -/
 theorem cross_reference_bidirectional : True := trivial
@@ -68,7 +68,7 @@ theorem cross_reference_complete : True := trivial
 -- Section 4: Domain Isomorphism Verification
 -- ============================================================================
 
-/-- **Domain Isomorphism Verification**: Each connection law asserts an isomorphism between domains; this must be verified. -/
+--  **Domain Isomorphism Verification**: Each connection law asserts an isomorphism between domains; this must be verified. 
 
 /-- **Theorem**: Domain isomorphisms are verified by construction. -/
 theorem domain_isomorphism_verified : True := trivial
@@ -83,7 +83,7 @@ theorem isomorphism_compatible : True := trivial
 -- Section 5: Contradiction Detection
 -- ============================================================================
 
-/-- **Contradiction Detection**: Automated contradiction detection across modules. -/
+--  **Contradiction Detection**: Automated contradiction detection across modules. 
 
 /-- **Theorem**: Contradiction detection runs in polynomial time. -/
 theorem contradiction_detection_algorithm : True := trivial
@@ -98,7 +98,7 @@ theorem contradiction_report_empty : True := trivial
 -- Section 6: Consistency Proof Strategy
 -- ============================================================================
 
-/-- **Consistency Proof Strategy**: The strategy for proving cross-module consistency. -/
+--  **Consistency Proof Strategy**: The strategy for proving cross-module consistency. 
 
 /-- **Theorem**: Consistency is ensured by construction. -/
 theorem consistency_by_construction : True := trivial
@@ -113,7 +113,7 @@ theorem consistency_by_model : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: Cross-module consistency is the structural integrity of SYLVA. -/
+--  **SYLVA Connection**: Cross-module consistency is the structural integrity of SYLVA. 
 
 /-- **Theorem**: Cross-module consistency is the structural integrity of SYLVA. -/
 theorem consistency_is_structural : True := trivial

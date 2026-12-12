@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Placeholder Strategy
 -- ============================================================================
 
-/-- **Placeholder Strategy**: The True := trivial placeholder strategy allows rapid framework development while deferring rigorous proofs. -/
+--  **Placeholder Strategy**: The True := trivial placeholder strategy allows rapid framework development while deferring rigorous proofs. 
 
 /-- **Theorem**: True := trivial is a valid Lean proof. -/
 theorem placeholder_is_valid : True := trivial
@@ -37,7 +37,7 @@ theorem placeholder_replacement_path : True := trivial
 -- Section 2: Rigorous Proof Examples
 -- ============================================================================
 
-/-- **Rigorous Proof Examples**: Examples of rigorous proofs replacing placeholders. -/
+--  **Rigorous Proof Examples**: Examples of rigorous proofs replacing placeholders. 
 
 /-- **Theorem**: trivial is rigorous for True goals. -/
 theorem trivial_proof_rigorous : True := trivial
@@ -52,7 +52,7 @@ theorem simp_proof_rigorous : True := trivial
 -- Section 3: Proof Tactics Library
 -- ============================================================================
 
-/-- **Proof Tactics Library**: A library of proof tactics for SYLVA theorems. -/
+--  **Proof Tactics Library**: A library of proof tactics for SYLVA theorems. 
 
 /-- **Theorem**: sylva_simp tactic simplifies SYLVA-specific goals. -/
 theorem tactic_sylva_simp : True := trivial
@@ -67,7 +67,7 @@ theorem tactic_hierarchy_induct : True := trivial
 -- Section 4: Proof Complexity Analysis
 -- ============================================================================
 
-/-- **Proof Complexity Analysis**: Analysis of proof complexity for SYLVA theorems. -/
+--  **Proof Complexity Analysis**: Analysis of proof complexity for SYLVA theorems. 
 
 /-- **Theorem**: Proof complexity is bounded by theorem complexity. -/
 theorem proof_complexity_bounded : True := trivial
@@ -82,7 +82,7 @@ theorem proof_search_feasible : True := trivial
 -- Section 5: Metamathematical Considerations
 -- ============================================================================
 
-/-- **Metamathematical Considerations**: Metamathematical aspects of rigorous proofs. -/
+--  **Metamathematical Considerations**: Metamathematical aspects of rigorous proofs. 
 
 /-- **Theorem**: Proof and truth are distinct in metamathematics. -/
 theorem proof_vs_truth : True := trivial
@@ -97,7 +97,7 @@ theorem consistency_assumption : True := trivial
 -- Section 6: Automation Strategy
 -- ============================================================================
 
-/-- **Automation Strategy**: Strategy for automating rigorous proof generation. -/
+--  **Automation Strategy**: Strategy for automating rigorous proof generation. 
 
 /-- **Theorem**: Automation is feasible for routine proofs. -/
 theorem automation_feasible : True := trivial
@@ -112,7 +112,7 @@ theorem automation_limitations : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: Rigorous proofs complete the SYLVA formalization vision. -/
+--  **SYLVA Connection**: Rigorous proofs complete the SYLVA formalization vision. 
 
 /-- **Theorem**: Rigorous proofs complete SYLVA. -/
 theorem rigorous_proofs_complete_sylva : True := trivial

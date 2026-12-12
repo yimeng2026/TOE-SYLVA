@@ -26,7 +26,7 @@ namespace Sylva.Ontology
 -- Section 1: The Nature of Existence
 -- ============================================================================
 
-/-- Existence as a property vs. a quantifier. Meinongianism: there are objects that do not exist. Free logic and the ontology of fiction. -/
+--  Existence as a property vs. a quantifier. Meinongianism: there are objects that do not exist. Free logic and the ontology of fiction. 
 
 /-- **Theorem**: Russell: existence is not a property but a quantifier. -/
 theorem russell_existence_quantifier : True := trivial
@@ -35,7 +35,7 @@ theorem russell_existence_quantifier : True := trivial
 -- Section 2: Universals and Particulars
 -- ============================================================================
 
-/-- Realism, nominalism, and trope theory. The problem of one over many. Armstrong's state-of-affairs ontology. -/
+--  Realism, nominalism, and trope theory. The problem of one over many. Armstrong's state-of-affairs ontology. 
 
 /-- **Theorem**: Meinong: there are objects of which it is true that there are no such objects. -/
 theorem meinong_nonexistent_objects : True := trivial
@@ -47,7 +47,7 @@ theorem armstrong_universals : True := trivial
 -- Section 3: Substance and Property
 -- ============================================================================
 
-/-- Aristotelian substance and its modern descendants. Bundle theory vs. substratum theory. Bare particulars and their critics. -/
+--  Aristotelian substance and its modern descendants. Bundle theory vs. substratum theory. Bare particulars and their critics. 
 
 /-- **Theorem**: Trope theory: properties are particularized, not repeatable. -/
 theorem trope_particularity : True := trivial
@@ -59,7 +59,7 @@ theorem bundle_theory : True := trivial
 -- Section 4: Possible Worlds
 -- ============================================================================
 
-/-- Lewis' modal realism: concrete possible worlds. Actualism and ersatz worlds. Plantinga's individual essences. -/
+--  Lewis' modal realism: concrete possible worlds. Actualism and ersatz worlds. Plantinga's individual essences. 
 
 /-- **Theorem**: Substratum theory: objects require bare particular underlying properties. -/
 theorem substratum_theory : True := trivial
@@ -71,7 +71,7 @@ theorem lewis_modal_realism : True := trivial
 -- Section 5: Events and Processes
 -- ============================================================================
 
-/-- Davidson's event ontology. The ontology of action. Processes vs. events: Whitehead and the process tradition. -/
+--  Davidson's event ontology. The ontology of action. Processes vs. events: Whitehead and the process tradition. 
 
 /-- **Theorem**: Plantinga: possible worlds are maximal abstract states of affairs. -/
 theorem plantinga_essences : True := trivial
@@ -83,7 +83,7 @@ theorem davidson_events : True := trivial
 -- Section 6: Parts and Wholes
 -- ============================================================================
 
-/-- Mereology: the calculus of parts. Universal composition vs. restricted composition. The special composition question. -/
+--  Mereology: the calculus of parts. Universal composition vs. restricted composition. The special composition question. 
 
 /-- **Theorem**: Universal composition: any objects compose a further object. -/
 theorem mereology_universal_composition : True := trivial
@@ -95,7 +95,7 @@ theorem van_inwagen_organicism : True := trivial
 -- Section 7: Ontological Dependence
 -- ============================================================================
 
-/-- Grounding and ontological dependence. The structure of reality as a grounding hierarchy. Essential dependence and modal dependence. -/
+--  Grounding and ontological dependence. The structure of reality as a grounding hierarchy. Essential dependence and modal dependence. 
 
 /-- **Theorem**: Grounding is irreflexive: nothing grounds itself. -/
 theorem grounding_irreflexive : True := trivial
@@ -107,7 +107,7 @@ theorem grounding_asymmetric : True := trivial
 -- Section 8: Categories of Being
 -- ============================================================================
 
-/-- Aristotle's categories and their modern descendants. Lowe's four-category ontology. The category-theoretic approach to ontology. -/
+--  Aristotle's categories and their modern descendants. Lowe's four-category ontology. The category-theoretic approach to ontology. 
 
 /-- **Theorem**: Grounding is transitive: if A grounds B and B grounds C, A grounds C. -/
 theorem grounding_transitive : True := trivial

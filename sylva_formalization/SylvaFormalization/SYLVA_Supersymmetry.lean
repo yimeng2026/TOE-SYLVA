@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: SUSY Algebra
 -- ============================================================================
 
-/-- **SUSY Algebra**: The SUSY algebra extends the Poincaré algebra with anti-commuting generators Q_α that square to translations. -/
+--  **SUSY Algebra**: The SUSY algebra extends the Poincaré algebra with anti-commuting generators Q_α that square to translations. 
 
 /-- **SUSYAlgebra**: SUSY Algebra structure. -/
 structure SUSYAlgebra where
@@ -41,7 +41,7 @@ theorem haag_lopuszanski_sohnius : True := trivial
 -- Section 2: Superfields
 -- ============================================================================
 
-/-- **Superfields**: Superfields are functions on superspace (x, θ, θ̄) — they package bosonic and fermionic components into a single object. -/
+--  **Superfields**: Superfields are functions on superspace (x, θ, θ̄) — they package bosonic and fermionic components into a single object. 
 
 /-- **Superfield**: Superfields structure. -/
 structure Superfield where
@@ -58,7 +58,7 @@ theorem chiral_superfield : True := trivial
 -- Section 3: Superspace and Covariant Derivatives
 -- ============================================================================
 
-/-- **Superspace and Covariant Derivatives**: Superspace coordinates (x, θ, θ̄) allow manifest SUSY — covariant derivatives D, D̄ anticommute with Q, Q̄. -/
+--  **Superspace and Covariant Derivatives**: Superspace coordinates (x, θ, θ̄) allow manifest SUSY — covariant derivatives D, D̄ anticommute with Q, Q̄. 
 
 /-- **Superspace**: Superspace and Covariant Derivatives structure. -/
 structure Superspace where
@@ -75,7 +75,7 @@ theorem grassmann_algebra_theta : True := trivial
 -- Section 4: Non-Renormalization Theorems
 -- ============================================================================
 
-/-- **Non-Renormalization Theorems**: SUSY constrains quantum corrections — certain terms are protected from renormalization to all orders. -/
+--  **Non-Renormalization Theorems**: SUSY constrains quantum corrections — certain terms are protected from renormalization to all orders. 
 
 /-- **NonRenormalization**: Non-Renormalization Theorems structure. -/
 structure NonRenormalization where
@@ -92,7 +92,7 @@ theorem wavefunction_one_loop : True := trivial
 -- Section 5: Spontaneous SUSY Breaking
 -- ============================================================================
 
-/-- **Spontaneous SUSY Breaking**: SUSY can be broken spontaneously — the vacuum energy becomes positive, and the supertrace vanishes. -/
+--  **Spontaneous SUSY Breaking**: SUSY can be broken spontaneously — the vacuum energy becomes positive, and the supertrace vanishes. 
 
 /-- **SUSYBreaking**: Spontaneous SUSY Breaking structure. -/
 structure SUSYBreaking where
@@ -109,7 +109,7 @@ theorem supertrace_zero : True := trivial
 -- Section 6: Extended SUSY and BPS States
 -- ============================================================================
 
-/-- **Extended SUSY and BPS States**: Extended SUSY (N > 1) has central charges and BPS bounds — BPS states saturate the mass bound. -/
+--  **Extended SUSY and BPS States**: Extended SUSY (N > 1) has central charges and BPS bounds — BPS states saturate the mass bound. 
 
 /-- **ExtendedSUSY**: Extended SUSY and BPS States structure. -/
 structure ExtendedSUSY where

@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Anyon Classification
 -- ============================================================================
 
-/-- **Anyon Classification**: Anyons have fractional statistics. -/
+--  **Anyon Classification**: Anyons have fractional statistics. 
 
 /-- **Theorem**: Abelian anyons: phase under exchange. -/
 theorem abelian_anyons : True := trivial
@@ -38,7 +38,7 @@ theorem spin_statistics_2d : True := trivial
 -- Section 2: Braid Group Representations
 -- ============================================================================
 
-/-- **Braid Group Representations**: Anyons = braid group reps. -/
+--  **Braid Group Representations**: Anyons = braid group reps. 
 
 /-- **Theorem**: Braid group represents anyon exchange. -/
 theorem braid_anyon : True := trivial
@@ -53,7 +53,7 @@ theorem r_matrix_anyon : True := trivial
 -- Section 3: Anyon Models
 -- ============================================================================
 
-/-- **Anyon Models**: Key anyon theories. -/
+--  **Anyon Models**: Key anyon theories. 
 
 /-- **Theorem**: Ising anyon model. -/
 theorem ising_anyons : True := trivial
@@ -68,7 +68,7 @@ theorem laughlin_anyons : True := trivial
 -- Section 4: Topological Quantum Field Theory
 -- ============================================================================
 
-/-- **Topological Quantum Field Theory**: TQFT describes anyons. -/
+--  **Topological Quantum Field Theory**: TQFT describes anyons. 
 
 /-- **Theorem**: Chern-Simons TQFT for anyons. -/
 theorem cs_anyon : True := trivial
@@ -83,7 +83,7 @@ theorem fusion_rules : True := trivial
 -- Section 5: Physical Realizations
 -- ============================================================================
 
-/-- **Physical Realizations**: Where anyons live. -/
+--  **Physical Realizations**: Where anyons live. 
 
 /-- **Theorem**: Anyons in fractional QHE. -/
 theorem fqhe_anyons : True := trivial
@@ -98,7 +98,7 @@ theorem majorana_anyons : True := trivial
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: SYLVA framework connections. -/
+--  **SYLVA Connection**: SYLVA framework connections. 
 
 /-- **Theorem**: Anyon statistics in SYLVA. -/
 theorem anyon_sylva_statistics : True := trivial

@@ -22,7 +22,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Dependent Types
 -- ============================================================================
 
-/-- **Dependent Types**: Dependent types allow types to depend on values. -/
+--  **Dependent Types**: Dependent types allow types to depend on values. 
 
 /-- **Theorem**: A dependent type is a family Type → Type. -/
 theorem dependent_type_definition : True := trivial
@@ -37,7 +37,7 @@ theorem sigma_type : True := trivial
 -- Section 2: Propositions as Types
 -- ============================================================================
 
-/-- **Propositions as Types**: The Curry-Howard correspondence: propositions are types, proofs are terms. -/
+--  **Propositions as Types**: The Curry-Howard correspondence: propositions are types, proofs are terms. 
 
 /-- **Theorem**: Propositions ↔ Types, Proofs ↔ Terms (Curry-Howard). -/
 theorem curry_howard : True := trivial
@@ -52,7 +52,7 @@ theorem conjunction_as_product : True := trivial
 -- Section 3: Universe Hierarchy
 -- ============================================================================
 
-/-- **Universe Hierarchy**: The universe hierarchy Type 0, Type 1, Type 2, ... prevents Russell's paradox. -/
+--  **Universe Hierarchy**: The universe hierarchy Type 0, Type 1, Type 2, ... prevents Russell's paradox. 
 
 /-- **Theorem**: Type 0 : Type 1 : Type 2 : ... (universe hierarchy). -/
 theorem universe_hierarchy : True := trivial
@@ -67,7 +67,7 @@ theorem universe_consistency : True := trivial
 -- Section 4: Inductive Types
 -- ============================================================================
 
-/-- **Inductive Types**: Inductive types are the primary way to define data structures. -/
+--  **Inductive Types**: Inductive types are the primary way to define data structures. 
 
 /-- **Theorem**: Inductive types are defined by constructors. -/
 theorem inductive_type_definition : True := trivial
@@ -82,7 +82,7 @@ theorem structural_recursion : True := trivial
 -- Section 5: Dependent Pattern Matching
 -- ============================================================================
 
-/-- **Dependent Pattern Matching**: Dependent pattern matching allows case analysis on dependent types. -/
+--  **Dependent Pattern Matching**: Dependent pattern matching allows case analysis on dependent types. 
 
 /-- **Theorem**: Dependent pattern matching refines types. -/
 theorem dependent_match : True := trivial
@@ -97,7 +97,7 @@ theorem exhaustiveness : True := trivial
 -- Section 6: Computation
 -- ============================================================================
 
-/-- **Computation**: Computation in DTT: beta reduction, delta reduction, iota reduction. -/
+--  **Computation**: Computation in DTT: beta reduction, delta reduction, iota reduction. 
 
 /-- **Theorem**: Beta reduction: (λ x, e) v ↦ e[x := v]. -/
 theorem beta_reduction : True := trivial
@@ -112,7 +112,7 @@ theorem iota_reduction : True := trivial
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **SYLVA Connection**: DTT is the logical foundation that makes SYLVA possible. -/
+--  **SYLVA Connection**: DTT is the logical foundation that makes SYLVA possible. 
 
 /-- **Theorem**: DTT is the foundation of SYLVA. -/
 theorem dtt_is_sylva_foundation : True := trivial

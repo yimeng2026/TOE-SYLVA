@@ -118,7 +118,7 @@ structure EREPRConjecture where
   systemA : String
   /-- The second entangled system. -/
   systemB : String
-  /-- The claim that they are connected by an ER bridge. -/
+  --  The claim that they are connected by an ER bridge. 
   /-- The claim that they are EPR-entangled. -/
   eprEntangled : Prop
   deriving Repr

@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Schemes over Z
 -- ============================================================================
 
-/-- **Schemes over Z**: Arithmetic schemes. -/
+--  **Schemes over Z**: Arithmetic schemes. 
 
 /-- **Theorem**: Spec(Z) is the base of arithmetic geometry. -/
 theorem spec_z : True := trivial
@@ -41,7 +41,7 @@ theorem good_bad_reduction : True := trivial
 -- Section 2: Diophantine Geometry
 -- ============================================================================
 
-/-- **Diophantine Geometry**: Solutions of polynomial equations. -/
+--  **Diophantine Geometry**: Solutions of polynomial equations. 
 
 /-- **Theorem**: Diophantine equations: integer/rational solutions. -/
 theorem diophantine_equations : True := trivial
@@ -59,7 +59,7 @@ theorem vakil_conjecture : True := trivial
 -- Section 3: Heights
 -- ============================================================================
 
-/-- **Heights**: Height functions measure complexity. -/
+--  **Heights**: Height functions measure complexity. 
 
 /-- **Theorem**: Weil height on projective space. -/
 theorem weil_height : True := trivial
@@ -77,7 +77,7 @@ theorem bogomolov_conjecture : True := trivial
 -- Section 4: Mordell-Weil Theorem
 -- ============================================================================
 
-/-- **Mordell-Weil Theorem**: Finiteness of rational points on abelian varieties. -/
+--  **Mordell-Weil Theorem**: Finiteness of rational points on abelian varieties. 
 
 /-- **Theorem**: Mordell-Weil: A(K) finitely generated for number field K. -/
 theorem mw_theorem : True := trivial
@@ -95,7 +95,7 @@ theorem brauer_manin : True := trivial
 -- Section 5: Etale Cohomology
 -- ============================================================================
 
-/-- **Etale Cohomology**: Weil cohomology for arithmetic varieties. -/
+--  **Etale Cohomology**: Weil cohomology for arithmetic varieties. 
 
 /-- **Theorem**: Etale cohomology is the 'correct' cohomology over arbitrary fields. -/
 theorem etale_cohomology : True := trivial
@@ -113,7 +113,7 @@ theorem p_adic_hodge : True := trivial
 -- Section 6: Arithmetic of Abelian Varieties
 -- ============================================================================
 
-/-- **Arithmetic of Abelian Varieties**: Higher-dimensional abelian varieties. -/
+--  **Arithmetic of Abelian Varieties**: Higher-dimensional abelian varieties. 
 
 /-- **Theorem**: Abelian varieties are complete group varieties. -/
 theorem abelian_variety_definition : True := trivial

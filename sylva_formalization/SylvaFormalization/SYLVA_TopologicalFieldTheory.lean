@@ -23,7 +23,7 @@ open Real SYLVA_Hierarchy
 -- Section 1: Chern-Simons Theory
 -- ============================================================================
 
-/-- **Chern-Simons Theory**: Chern-Simons theory is a 3D TQFT whose action is topological — it gives rise to knot invariants. -/
+--  **Chern-Simons Theory**: Chern-Simons theory is a 3D TQFT whose action is topological — it gives rise to knot invariants. 
 
 /-- **ChernSimons**: Chern-Simons Theory structure. -/
 structure ChernSimons where
@@ -41,7 +41,7 @@ theorem chern_simons_equations : True := trivial
 -- Section 2: Witten-Jones Invariants
 -- ============================================================================
 
-/-- **Witten-Jones Invariants**: Witten showed that Chern-Simons theory computes the Jones polynomial — a knot invariant — via path integrals. -/
+--  **Witten-Jones Invariants**: Witten showed that Chern-Simons theory computes the Jones polynomial — a knot invariant — via path integrals. 
 
 /-- **WittenJones**: Witten-Jones Invariants structure. -/
 structure WittenJones where
@@ -58,7 +58,7 @@ theorem jones_polynomial_invariant : True := trivial
 -- Section 3: Atiyah-Segal Axioms
 -- ============================================================================
 
-/-- **Atiyah-Segal Axioms**: Atiyah-Segal axioms define TQFT as a symmetric monoidal functor from cobordisms to vector spaces. -/
+--  **Atiyah-Segal Axioms**: Atiyah-Segal axioms define TQFT as a symmetric monoidal functor from cobordisms to vector spaces. 
 
 /-- **AtiyahSegalTQFT**: Atiyah-Segal Axioms structure. -/
 structure AtiyahSegalTQFT where
@@ -75,7 +75,7 @@ theorem tqft_gluing_axiom : True := trivial
 -- Section 4: Donaldson-Witten Theory
 -- ============================================================================
 
-/-- **Donaldson-Witten Theory**: Donaldson-Witten theory is a 4D topological twist of N=2 supersymmetric Yang-Mills — it computes Donaldson invariants. -/
+--  **Donaldson-Witten Theory**: Donaldson-Witten theory is a 4D topological twist of N=2 supersymmetric Yang-Mills — it computes Donaldson invariants. 
 
 /-- **DonaldsonWitten**: Donaldson-Witten Theory structure. -/
 structure DonaldsonWitten where
@@ -92,7 +92,7 @@ theorem donaldson_invariants : True := trivial
 -- Section 5: Floer Homology
 -- ============================================================================
 
-/-- **Floer Homology**: Floer homology is an infinite-dimensional analogue of Morse homology — it arises from Chern-Simons theory. -/
+--  **Floer Homology**: Floer homology is an infinite-dimensional analogue of Morse homology — it arises from Chern-Simons theory. 
 
 /-- **FloerHomology**: Floer Homology structure. -/
 structure FloerHomology where
@@ -109,7 +109,7 @@ theorem floer_gluing_theorem : True := trivial
 -- Section 6: Categorification and Khovanov Homology
 -- ============================================================================
 
-/-- **Categorification and Khovanov Homology**: Khovanov homology categorifies the Jones polynomial — it is a stronger invariant than the polynomial itself. -/
+--  **Categorification and Khovanov Homology**: Khovanov homology categorifies the Jones polynomial — it is a stronger invariant than the polynomial itself. 
 
 /-- **KhovanovHomology**: Categorification and Khovanov Homology structure. -/
 structure KhovanovHomology where
