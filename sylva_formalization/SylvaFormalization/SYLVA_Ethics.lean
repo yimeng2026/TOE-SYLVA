@@ -51,7 +51,7 @@ def utilitarianAggregate {State : Type} (vs : ValueSystem State)
     (population : List State) : ℝ :=
   population.map vs.utility |> List.sum
 
-/-- **Theorem**: Utilitarian aggregation is order-preserving. -/
+/- **Theorem**: Utilitarian aggregation is order-preserving. -/
 /-- **Theorem**: Utilitarian aggregation is order-preserving.
     Note: Full proof requires list monotonicity lemmas from Mathlib. -/
 
