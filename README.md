@@ -1,5 +1,10 @@
 # TOE-SYLVA：可审查的数学物理与形式化研究工程
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Lean` · 最近推送 2026-12-12 · 886 次提交 · **地基线 · TOE-SYLVA**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 > **当前定位**：一个元理论研究工程，用明确模型、机器证明、数值计算和证据治理研究跨尺度结构。SYLVA 不是已经完成的万物理论，也不以文件数、定理数或综述数证明物理真实性。
 
 **当前审计入口**：[全仓库共识与自洽性矩阵](framework/REPO_CONSENSUS_COHERENCE_2026.md) · [权威来源清单](framework/CANONICAL_SOURCES.json) · [全量机读清单](audit/inventory.json)
