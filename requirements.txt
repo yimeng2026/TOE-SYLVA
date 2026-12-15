@@ -16,5 +16,5 @@ requests>=2.28
 jsonschema>=4.0
 python-docx>=1.0
 reportlab>=4.0
-markdown>=3.5
+markdown>=3.11.4
 # sage：系统级 SageMath，不通过 pip 提供；daimon_runtime 为仓库内/本地模块，未列入。
