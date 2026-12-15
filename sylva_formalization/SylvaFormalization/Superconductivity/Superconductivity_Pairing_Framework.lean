@@ -525,7 +525,7 @@ theorem phiScalingSuperconductingGap
   use 0
   simp
   -- BCS theory gives |Δ|/T_c ≈ 1.76, which exceeds 1/10; taken as physical postulate
-  apply bcsGapToTcRatioPostulate Δ Tc _hOptimal hTc
+  simpa using bcsGapToTcRatioPostulate Δ Tc _hOptimal hTc
 
 /-- Critical exponent relation with φ -/
 noncomputable def sylvaCriticalExponent : ℝ :=

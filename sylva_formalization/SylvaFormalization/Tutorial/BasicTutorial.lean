@@ -452,7 +452,7 @@ end MetaAxiom
 theorem challenge_Phi_c_positive : Phi.Phi_c > 0 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
   rw [show Phi.Phi_c = 137 * φ ^ 3 by rfl]
-  exact mul_pos (by norm_num) (pow_pos exercise_2_2 3)
+  exact mul_pos (by norm_num) (pow_pos Phi.exercise_2_2 3)
 
 
 -- ============================================================================
@@ -488,7 +488,7 @@ theorem solution_2_2 : φ > 0 := by
 
 -- 练习 2.3 解答
 theorem solution_2_3 : φ ^ 3 = 2 * φ + 1 := by
-  have h1 : φ ^ 2 = φ + 1 := phi_sq_eq_phi_add_one
+  have h1 : φ ^ 2 = φ + 1 := Phi.phi_sq_eq_phi_add_one
   calc 
     φ ^ 3 = φ * φ ^ 2 := by ring
     _ = φ * (φ + 1) := by rw [h1]
@@ -497,10 +497,9 @@ theorem solution_2_3 : φ ^ 3 = 2 * φ + 1 := by
     _ = 2 * φ + 1 := by ring
 
 -- 练习 3.1 解答
-theorem solution_3_1 : Phi_c = 137 * (2 * φ + 1) := by
-  rw [show Phi_c = 137 * φ ^ 3 by rfl]
+theorem solution_3_1 : Phi.Phi_c = 137 * (2 * φ + 1) := by
+  rw [show Phi.Phi_c = 137 * φ ^ 3 by rfl]
   rw [solution_2_3]
-  ring
 
 -- 练习 3.2 解答
 theorem solution_3_2 : Phi.D_c > 0 := by
@@ -510,12 +509,13 @@ theorem solution_3_2 : Phi.D_c > 0 := by
 
 -- 练习 4.1 解答
 theorem solution_4_1 : Level.L0 < Level.L7 := by
-  simp [LT.lt, Level.toNat]
+  show Level.L0.toNat < Level.L7.toNat
+  decide
 
 -- 练习 4.2 解答
 theorem solution_4_2 (a b c : Level) (h1 : a ≤ b) (h2 : b ≤ c) : a ≤ c := by
-  simp [LE.le, Level.toNat] at h1 h2 ⊢
-  linarith
+  show a.toNat ≤ c.toNat
+  exact Nat.le_trans h1 h2
 
 -- 练习 5.1 解答
 theorem solution_5_1 : MetaAxiom.M1 ≠ MetaAxiom.M2 := by
