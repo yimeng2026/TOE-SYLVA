@@ -207,7 +207,9 @@ jobs:
             if out=$(lake env lean "$f" 2>&1); then
               echo "PASS $f"; pass=$((pass+1))
             else
-              echo "FAIL $f :: $(echo "$out" | head -n 40 | tr '\n' ' ' | cut -c1-400)"
+              # drop warning lines first: otherwise they eat the 400-char window and
+              # hide the real error (e.g. LocalGlobalTemplate.lean had only warnings visible)
+              echo "FAIL $f :: $(echo "$out" | grep -v 'warning:' | head -n 40 | tr '\n' ' ' | cut -c1-400)"
               fail=$((fail+1))
             fi
           done

@@ -332,7 +332,9 @@ theorem fib_sum (n : ℕ) : ∑ i in Finset.range (n + 1), fib i = fib (n + 2) -
 /-
 🎯 证明：1 + 2 + 2² + ... + 2ⁿ = 2ⁿ⁺¹ - 1
 💡 提示：使用归纳法，基础情况 n = 0
--/\n\ntheorem exercise_4_1 (n : ℕ) : ∑ i in Finset.range (n + 1), (2 : ℕ)^i = 2^(n + 1) - 1 := by
+-/
+
+theorem exercise_4_1 (n : ℕ) : ∑ i in Finset.range (n + 1), (2 : ℕ)^i = 2^(n + 1) - 1 := by
   postulate  -- 练习 4.2：整除性质（难度：⭐⭐⭐⭐）
 /-
 🎯 证明：对于所有 n ≥ 1，n³ - n 能被 3 整除
@@ -340,7 +342,9 @@ theorem fib_sum (n : ℕ) : ∑ i in Finset.range (n + 1), fib i = fib (n + 2) -
 1. 基础情况 n = 1：1³ - 1 = 0 能被 3 整除
 2. 归纳步骤：假设 3 | (n³ - n)，证明 3 | ((n+1)³ - (n+1))
 3. 展开 (n+1)³ - (n+1) = n³ + 3n² + 3n + 1 - n - 1 = (n³ - n) + 3(n² + n)
--/\n\ntheorem exercise_4_2 (n : ℕ) (hn : n ≥ 1) : 3 ∣ (n^3 - n) := by
+-/
+
+theorem exercise_4_2 (n : ℕ) (hn : n ≥ 1) : 3 ∣ (n^3 - n) := by
   postulate  -- ============================================================================
 -- SECTION 5: 自动化策略
 -- ============================================================================
@@ -396,7 +400,9 @@ Lean 提供了强大的自动化策略：
 证明：若 0 < x < y 且 0 < a < b，则 ax < by
 
 这个证明展示了多种策略的组合使用。
--/\n\ntheorem auto_example (x y a b : ℝ) 
+-/
+
+theorem auto_example (x y a b : ℝ) 
     (h1 : 0 < x) (h2 : x < y) 
     (h3 : 0 < a) (h4 : a < b) : 
     a * x < b * y := by
@@ -411,14 +417,18 @@ Lean 提供了强大的自动化策略：
 🎯 证明：对于正实数 a, b, c，有
 (a+b+c)(1/a + 1/b + 1/c) ≥ 9
 💡 提示：使用 nlinarith，可能需要展开
--/\n\ntheorem exercise_5_1 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :
+-/
+
+theorem exercise_5_1 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :
     (a + b + c) * (1/a + 1/b + 1/c) ≥ 9 := by
   postulate  -- 练习 5.2：复杂简化（难度：⭐⭐⭐⭐）
 /-
 🎯 化简并证明：
 ((a+b)² - (a-b)²) / (4ab) = 1
 💡 提示：使用 field_simp 和 ring
--/\n\ntheorem exercise_5_2 (a b : ℝ) (ha : a ≠ 0) (hb : b ≠ 0) :
+-/
+
+theorem exercise_5_2 (a b : ℝ) (ha : a ≠ 0) (hb : b ≠ 0) :
     ((a + b)^2 - (a - b)^2) / (4 * a * b) = 1 := by
   postulate  -- ============================================================================
 -- CHALLENGE: 综合应用
@@ -436,7 +446,9 @@ Lean 提供了强大的自动化策略：
 3. 证明 (a-b)² ≥ 0 蕴含所需不等式
 
 提示：使用 have 组织证明，使用 nlinarith 处理不等式
--/\n\ntheorem challenge_AM_GM (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :
+-/
+
+theorem challenge_AM_GM (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :
     (a + b) / 2 ≥ Real.sqrt (a * b) := by
   postulate  -- ============================================================================
 -- SOLUTIONS

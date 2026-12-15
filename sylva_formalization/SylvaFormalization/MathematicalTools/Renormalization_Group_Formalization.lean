@@ -250,7 +250,9 @@ def EFTConvergence
 -- SECTION 8: Hubbard Model → t-J Model → Nonlinear σ-Model Chain
 -- ============================================================================
 
-/-- Hubbard Model: Microscopic (L3) description -/\n\nstructure HubbardModel where
+/-- Hubbard Model: Microscopic (L3) description -/
+
+structure HubbardModel where
   /-- Lattice dimension -/
   latticeDim : ℕ
   /-- Number of sites -/
@@ -264,16 +266,22 @@ def EFTConvergence
 
 namespace HubbardModel
 
-/-- Hubbard Hamiltonian (simplified) -/\n\ndef hamiltonian (model : HubbardModel) : ℝ :=
+/-- Hubbard Hamiltonian (simplified) -/
+
+def hamiltonian (model : HubbardModel) : ℝ :=
   -model.hoppingT * (model.nSites : ℝ) +  -- Kinetic term (simplified)
   model.interactionU * (model.nSites : ℝ)  -- Interaction term (simplified)
 
-/-- Strong coupling limit: U >> t -/\n\ndef strongCoupling (model : HubbardModel) : Prop :=
+/-- Strong coupling limit: U >> t -/
+
+def strongCoupling (model : HubbardModel) : Prop :=
   model.interactionU > 10 * model.hoppingT
 
 end HubbardModel
 
-/-- t-J Model: Intermediate (effective) description -/\n\nstructure TJModel where
+/-- t-J Model: Intermediate (effective) description -/
+
+structure TJModel where
   /-- Lattice dimension -/
   latticeDim : ℕ
   /-- Hopping amplitude t -/
@@ -285,11 +293,15 @@ end HubbardModel
 
 namespace TJModel
 
-/-- t-J Hamiltonian (simplified) -/\n\ndef hamiltonian (model : TJModel) : ℝ :=
+/-- t-J Hamiltonian (simplified) -/
+
+def hamiltonian (model : TJModel) : ℝ :=
   -model.hoppingT * (model.latticeDim : ℝ) +  -- Kinetic term
   model.exchangeJ * (model.latticeDim : ℝ)   -- Spin exchange
 
-/-- Derived from Hubbard model in strong coupling limit -/\n\ndef fromHubbard (hubbard : HubbardModel) (_h_strong : hubbard.strongCoupling) : TJModel :=
+/-- Derived from Hubbard model in strong coupling limit -/
+
+def fromHubbard (hubbard : HubbardModel) (_h_strong : hubbard.strongCoupling) : TJModel :=
   {
     latticeDim := hubbard.latticeDim,
     hoppingT := hubbard.hoppingT,
@@ -299,7 +311,9 @@ namespace TJModel
 
 end TJModel
 
-/-- Nonlinear σ-Model: Long-wavelength (L4) effective description -/\n\nstructure NonlinearSigmaModel where
+/-- Nonlinear σ-Model: Long-wavelength (L4) effective description -/
+
+structure NonlinearSigmaModel where
   /-- Spacetime dimension -/
   spacetimeDim : ℕ
   /-- Number of field components (e.g., 3 for O(3)) -/
@@ -313,10 +327,14 @@ end TJModel
 
 namespace NonlinearSigmaModel
 
-/-- σ-model action (placeholder) -/\n\ndef action (model : NonlinearSigmaModel) (_fieldConfig : ℝ → ℝ) : ℝ :=
+/-- σ-model action (placeholder) -/
+
+def action (model : NonlinearSigmaModel) (_fieldConfig : ℝ → ℝ) : ℝ :=
   model.stiffness / 2
 
-/-- σ-model from t-J model -/\n\ndef fromTJ (tj : TJModel) (_lowDoping : tj.doping < 0.2) : NonlinearSigmaModel :=
+/-- σ-model from t-J model -/
+
+def fromTJ (tj : TJModel) (_lowDoping : tj.doping < 0.2) : NonlinearSigmaModel :=
   {
     spacetimeDim := tj.latticeDim,
     fieldComponents := 3,  -- O(3) symmetry from spin-1/2
@@ -331,7 +349,9 @@ end NonlinearSigmaModel
 -- SECTION 9: Key Theorems - L3→L4 Coarse-Graining Mapping
 -- ============================================================================
 
-/-- Formal mapping: Hubbard → t-J -/\n\ntheorem Hubbard_to_TJ_mapping
+/-- Formal mapping: Hubbard → t-J -/
+
+theorem Hubbard_to_TJ_mapping
     (hubbard : HubbardModel)
     (h_strong : hubbard.strongCoupling) :
     let tj := TJModel.fromHubbard hubbard h_strong
@@ -339,7 +359,9 @@ end NonlinearSigmaModel
   simp [TJModel.fromHubbard]
   <;> linarith
 
-/-- Formal mapping: t-J → Nonlinear σ-model -/\n\ntheorem TJ_to_Sigma_mapping
+/-- Formal mapping: t-J → Nonlinear σ-model -/
+
+theorem TJ_to_Sigma_mapping
     (tj : TJModel)
     (h_low_doping : tj.doping < 0.2) :
     let sigma := NonlinearSigmaModel.fromTJ tj h_low_doping
@@ -352,7 +374,9 @@ end NonlinearSigmaModel
     When U >> t, the Hubbard model projects onto the t-J model as its
     effective low-energy theory. This is the L3 → L4 coarse-graining
     step in the renormalization group sense.
--/\n\ndef effective_theory (hubbard : HubbardModel) : TJModel :=
+-/
+
+def effective_theory (hubbard : HubbardModel) : TJModel :=
   {
     latticeDim := hubbard.latticeDim,
     hoppingT := hubbard.hoppingT,
@@ -360,7 +384,9 @@ end NonlinearSigmaModel
     doping := 0.1
   }
 
-/-- tJ_model as a defined entity for theorem statements -/\n\ndef tJ_model (t : ℝ) (U : ℝ) : TJModel :=
+/-- tJ_model as a defined entity for theorem statements -/
+
+def tJ_model (t : ℝ) (U : ℝ) : TJModel :=
   {
     latticeDim := 2,  -- 2D is typical for cuprates
     hoppingT := t,
@@ -375,7 +401,9 @@ end NonlinearSigmaModel
     
     This formalizes the projection to low-energy subspace where
     double occupancy is projected out.
--/\n\ntheorem hubbard_to_tJ_valid : 
+-/
+
+theorem hubbard_to_tJ_valid : 
     ∀ (U t : ℝ), U > 0 → t > 0 → U > 10 * t → 
     let hubbard : HubbardModel := {
       latticeDim := 2,
@@ -392,7 +420,9 @@ end NonlinearSigmaModel
   <;> field_simp
   <;> ring
 
-/-- Fixed point RGFlow construction for σ-model -/\n\ndef sigma_RGFlow (sigma : NonlinearSigmaModel) : RGFlow sigma.spacetimeDim :=
+/-- Fixed point RGFlow construction for σ-model -/
+
+def sigma_RGFlow (sigma : NonlinearSigmaModel) : RGFlow sigma.spacetimeDim :=
   {
     initialTheory := {
       fields := Fin sigma.fieldComponents → ℝ,
@@ -406,7 +436,9 @@ end NonlinearSigmaModel
     }
   }
 
-/-- Fixed point RGFixedPoint for σ-model -/\n\ndef sigma_fixed_point (sigma : NonlinearSigmaModel) : RGFixedPoint sigma.spacetimeDim :=
+/-- Fixed point RGFixedPoint for σ-model -/
+
+def sigma_fixed_point (sigma : NonlinearSigmaModel) : RGFixedPoint sigma.spacetimeDim :=
   {
     effectiveTheory := {
       fields := Fin sigma.fieldComponents → ℝ,
@@ -421,7 +453,9 @@ end NonlinearSigmaModel
     There exists an RG flow whose fixed point is the nonlinear σ-model.
     This represents the emergence of the σ-model as the effective theory
     at low energies and long wavelengths.
--/\n\ntheorem tJ_to_sigma_valid :
+-/
+
+theorem tJ_to_sigma_valid :
     ∀ (tJ : TJModel), tJ.doping < 0.2 → 
     ∃ (g : RGFlow tJ.latticeDim) (fp : RGFixedPoint tJ.latticeDim),
       fixed_point g fp := by
@@ -433,7 +467,9 @@ end NonlinearSigmaModel
   simp only [fixed_point, sigma_RGFlow, sigma_fixed_point]
   <;> rfl
 
-/-- Stronger version: The fixed point IS the sigma model -/\n\ntheorem tJ_to_sigma_valid_strong :
+/-- Stronger version: The fixed point IS the sigma model -/
+
+theorem tJ_to_sigma_valid_strong :
     ∀ (tJ : TJModel), tJ.doping < 0.2 → 
     ∃ (g : RGFlow tJ.latticeDim) (fp : RGFixedPoint tJ.latticeDim),
       fixed_point g fp := by
@@ -453,23 +489,33 @@ end NonlinearSigmaModel
     
     The RG flow equation: dg/dln(Λ) = β(g)
     where β(g) determines how couplings run with energy scale.
--/\n\ndef betaFunction (g : ℝ) (dimension : ℝ) (loopOrder : ℕ) : ℝ :=
+-/
+
+def betaFunction (g : ℝ) (dimension : ℝ) (loopOrder : ℕ) : ℝ :=
   match loopOrder with
   | 0 => (dimension - 4) * g  -- Tree level
   | 1 => (dimension - 4) * g + g^2  -- One-loop
   | 2 => (dimension - 4) * g + g^2 + g^3  -- Two-loop
   | _ => (dimension - 4) * g + g^2 + g^3 + g^4  -- Higher order
 
-/-- RG flow equation differential form -/\n\ndef RGFlowEquation (g : ℝ → ℝ) (β : ℝ → ℝ) : Prop :=
+/-- RG flow equation differential form -/
+
+def RGFlowEquation (g : ℝ → ℝ) (β : ℝ → ℝ) : Prop :=
   ∀ Λ, deriv (fun lnΛ => g (Real.exp lnΛ)) (Real.log Λ) = β (g Λ)
 
-/-- Fixed point condition: β(g*) = 0 -/\n\ndef FixedPointCondition (g : ℝ) (β : ℝ → ℝ) : Prop :=
+/-- Fixed point condition: β(g*) = 0 -/
+
+def FixedPointCondition (g : ℝ) (β : ℝ → ℝ) : Prop :=
   β g = 0
 
-/-- Stability of fixed point: dβ/dg at g* -/\n\ndef FixedPointStability (g_star : ℝ) (β : ℝ → ℝ) : ℝ :=
+/-- Stability of fixed point: dβ/dg at g* -/
+
+def FixedPointStability (g_star : ℝ) (β : ℝ → ℝ) : ℝ :=
   deriv β g_star
 
-/-- Theorem: Fixed point implies scale invariance -/\n\ntheorem fixed_point_scale_invariance 
+/-- Theorem: Fixed point implies scale invariance -/
+
+theorem fixed_point_scale_invariance 
     (g_star : ℝ) (β : ℝ → ℝ) 
     (h_fp : FixedPointCondition g_star β) :
     -- At fixed point, the theory is scale invariant
@@ -481,13 +527,17 @@ end NonlinearSigmaModel
 -- SECTION 11: Integration with QFT and Statistical Mechanics Modules
 -- ============================================================================
 
-/-- Connection to QFT: RG flow as scale transformation -/\n\nstructure QFTConnection where
+/-- Connection to QFT: RG flow as scale transformation -/
+
+structure QFTConnection where
   /-- The microscopic theory interpreted as QFT -/
   underlyingQFT : Type
   /-- Correspondence between RG flow and Callan-Symanzik equation -/
   callanSymanzikCorrespondence : Prop := True
 
-/-- Connection to Statistical Mechanics: RG near critical points -/\n\nstructure StatMechConnection where
+/-- Connection to Statistical Mechanics: RG near critical points -/
+
+structure StatMechConnection where
   /-- Critical temperature -/
   criticalTemp : ℝ
   /-- Correlation length exponent ν -/
@@ -495,7 +545,9 @@ end NonlinearSigmaModel
   /-- Relation between RG eigenvalues and critical exponents -/
   eigenvalueExponentRelation : Prop := True
 
-/-- Theorem: Critical exponents from RG eigenvalues -/\n\ntheorem critical_exponents_from_RG 
+/-- Theorem: Critical exponents from RG eigenvalues -/
+
+theorem critical_exponents_from_RG 
     (conn : StatMechConnection)
     (rgFlow : RGFlow 3) 
     (fp : RGFixedPoint 3) :

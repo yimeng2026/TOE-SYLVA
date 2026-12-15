@@ -193,7 +193,11 @@ theorem phi_sq_eq_phi_add_one : φ ^ 2 = φ + 1 := by
 
 theorem exercise_2_1 : φ > 1 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  have h : Real.sqrt 5 > 1 := by
+    have : Real.sqrt 5 > Real.sqrt 1 := Real.sqrt_lt_sqrt (by norm_num) (by norm_num)
+    rw [Real.sqrt_one] at this
+    linarith
+  linarith [show φ = (1 + Real.sqrt 5) / 2 from rfl, h]
 
 -- 练习 2.2：证明 φ > 0（难度：⭐）
 /-
@@ -205,7 +209,7 @@ theorem exercise_2_1 : φ > 1 := by
 
 theorem exercise_2_2 : φ > 0 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  linarith [exercise_2_1]
 
 -- 练习 2.3：计算 φ³ = 2φ + 1（难度：⭐⭐⭐）
 /-
@@ -219,7 +223,13 @@ theorem exercise_2_2 : φ > 0 := by
 
 theorem exercise_2_3 : φ ^ 3 = 2 * φ + 1 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  have h1 : φ ^ 2 = φ + 1 := phi_sq_eq_phi_add_one
+  calc
+    φ ^ 3 = φ * φ ^ 2 := by ring
+    _ = φ * (φ + 1) := by rw [h1]
+    _ = φ ^ 2 + φ := by ring
+    _ = (φ + 1) + φ := by rw [h1]
+    _ = 2 * φ + 1 := by ring
 
 -- ============================================================================
 -- SECTION 3: Sylva 临界值
@@ -281,7 +291,8 @@ theorem D_c_eq : D_c = 3 * φ + 2 := by
 
 theorem exercise_3_1 : Phi_c = 137 * (2 * φ + 1) := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  rw [show Phi_c = 137 * φ ^ 3 by rfl]
+  rw [exercise_2_3]
 
 -- 练习 3.2：证明 D_c > 0（难度：⭐⭐）
 /-
@@ -293,7 +304,8 @@ theorem exercise_3_1 : Phi_c = 137 * (2 * φ + 1) := by
 
 theorem exercise_3_2 : D_c > 0 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  rw [show D_c = φ ^ 4 by rfl]
+  exact pow_pos exercise_2_2 4
 
 end Phi
 
@@ -351,7 +363,8 @@ instance : LT Level where lt a b := a.toNat < b.toNat
 
 theorem exercise_4_1 : L0 < L7 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  show L0.toNat < L7.toNat
+  decide
 
 -- 练习 4.2：证明层级关系的传递性（难度：⭐⭐）
 /-
@@ -361,7 +374,8 @@ theorem exercise_4_1 : L0 < L7 := by
 
 theorem exercise_4_2 (a b c : Level) (h1 : a ≤ b) (h2 : b ≤ c) : a ≤ c := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  show a.toNat ≤ c.toNat
+  exact Nat.le_trans h1 h2
 
 end Level
 
@@ -401,7 +415,8 @@ def description : MetaAxiom → String
 
 theorem exercise_5_1 : M1 ≠ M2 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  intro h
+  cases h
 
 -- 练习 5.2：证明所有公理都有描述（难度：⭐⭐）
 /-
@@ -411,7 +426,8 @@ theorem exercise_5_1 : M1 ≠ M2 := by
 
 theorem exercise_5_2 (a : MetaAxiom) : description a ≠ "" := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  intro h
+  cases a <;> simp [description] at h
 
 end MetaAxiom
 
@@ -435,7 +451,8 @@ end MetaAxiom
 
 theorem challenge_Phi_c_positive : Phi.Phi_c > 0 := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  rw [show Phi.Phi_c = 137 * φ ^ 3 by rfl]
+  exact mul_pos (by norm_num) (pow_pos exercise_2_2 3)
 
 
 -- ============================================================================
@@ -454,7 +471,6 @@ theorem solution_1_2 : GF3.mul GF3.two GF3.two = GF3.one := by
 
 -- 练习 1.3 解答
 theorem solution_1_3 (a : GF3) : GF3.add a GF3.zero = a := by
-  intro a
   fin_cases a <;> rfl
 
 -- 练习 2.1 解答

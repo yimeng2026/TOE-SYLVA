@@ -300,17 +300,23 @@ noncomputable def bcsGroundStateEnergy (N0 : ℝ) (Δ : BCSGap) (ωD : ℝ) : �
 -- SECTION 6: Core Theorem - Cooper Pair Stability
 -- ============================================
 
-/-- The pairing interaction is attractive -/\n\nstructure AttractiveInteraction where
+/-- The pairing interaction is attractive -/
+
+structure AttractiveInteraction where
   V : ℝ  -- Interaction strength (negative for attraction)
   attractive : V < 0
 
-/-- Fermi surface average of interaction -/\n\ndef fermiSurfaceAverage (V : ℝ → ℝ → ℝ) (N0 : ℝ) : ℝ :=
+/-- Fermi surface average of interaction -/
+
+def fermiSurfaceAverage (V : ℝ → ℝ → ℝ) (N0 : ℝ) : ℝ :=
   -- Average over the Fermi surface
   V 0 0 * N0
 
 /-- Theorem 6.1: Existence of Cooper instability
     For any attractive interaction, no matter how weak, there exists
-    a bound state of two electrons near the Fermi surface. -/\n\ntheorem cooperInstabilityTheorem
+    a bound state of two electrons near the Fermi surface. -/
+
+theorem cooperInstabilityTheorem
     (_V : AttractiveInteraction)
     (_εF : FermiEnergy)
     (_N0 : ℝ)
@@ -325,7 +331,9 @@ noncomputable def bcsGroundStateEnergy (N0 : ℝ) (Δ : BCSGap) (ωD : ℝ) : �
 
 /-- Theorem 6.2: Cooper pair as stable energy eigenstate
     In the presence of attractive interaction, the Cooper pair is a
-    stable configuration with lower energy than two unpaired electrons. -/\n\ntheorem cooperPairStableEigenstate
+    stable configuration with lower energy than two unpaired electrons. -/
+
+theorem cooperPairStableEigenstate
     (_pair : CooperPair)
     (Δ : BCSGap)
     (_V : AttractiveInteraction)
@@ -348,7 +356,9 @@ noncomputable def bcsGroundStateEnergy (N0 : ℝ) (Δ : BCSGap) (ωD : ℝ) : �
   linarith
 
 /-- Theorem 6.3: Spin singlet is the lowest energy configuration
-    For s-wave pairing, the antisymmetric spin singlet has the lowest energy. -/\n\ntheorem singletLowestEnergy
+    For s-wave pairing, the antisymmetric spin singlet has the lowest energy. -/
+
+theorem singletLowestEnergy
     (_pair : CooperPair)
     (_hSinglet : _pair.spin1 = _pair.spin2.opposite) :
     -- The singlet state has lower energy than triplet states
@@ -365,18 +375,26 @@ noncomputable def bcsGroundStateEnergy (N0 : ℝ) (Δ : BCSGap) (ωD : ℝ) : �
 noncomputable def crossoverParameter (kF a : ℝ) : ℝ :=
   1 / (kF * a)
 
-/-- BCS regime: weakly attractive, 1/(k_F a) << -1 -/\n\ndef isBCSRegime (x : ℝ) : Prop :=
+/-- BCS regime: weakly attractive, 1/(k_F a) << -1 -/
+
+def isBCSRegime (x : ℝ) : Prop :=
   x < -1
 
-/-- BEC regime: deeply bound molecules, 1/(k_F a) >> 1 -/\n\ndef isBECRegime (x : ℝ) : Prop :=
+/-- BEC regime: deeply bound molecules, 1/(k_F a) >> 1 -/
+
+def isBECRegime (x : ℝ) : Prop :=
   x > 1
 
-/-- Unitary regime: |1/(k_F a)| << 1 -/\n\ndef isUnitaryRegime (x : ℝ) : Prop :=
+/-- Unitary regime: |1/(k_F a)| << 1 -/
+
+def isUnitaryRegime (x : ℝ) : Prop :=
   |x| < 0.1
 
 /-- Theorem 7.1: Continuous crossover from BCS to BEC
     The system evolves smoothly from Cooper pairs to composite bosons
-    as the interaction strength increases. -/\n\ntheorem bcsBecContinuousCrossover
+    as the interaction strength increases. -/
+
+theorem bcsBecContinuousCrossover
     (_params : HubbardParams)
     (_x : ℝ)
     (_hx : _x = crossoverParameter 1 (-_x)) :
@@ -395,7 +413,9 @@ noncomputable def crossoverChemicalPotential (x : ℝ) (εF : ℝ) : ℝ :=
   else
     εF * (1 - x / 2)  -- Interpolation in unitary regime
 
-/-- Theorem 7.2: Gap-to-chemical potential ratio through crossover -/\n\ntheorem gapToChemicalPotentialRatio
+/-- Theorem 7.2: Gap-to-chemical potential ratio through crossover -/
+
+theorem gapToChemicalPotentialRatio
     (_Δ : BCSGap)
     (_μ : ℝ)
     (_εF : ℝ)
@@ -417,7 +437,9 @@ noncomputable def becCondensateFraction (T Tc : ℝ) : ℝ :=
 
 /-- Theorem 7.3: BEC limit recovery
     In the deep BEC regime, the theory reduces to the Bogoliubov theory
-    of weakly interacting bosons. -/\n\ntheorem becLimitRecovery
+    of weakly interacting bosons. -/
+
+theorem becLimitRecovery
     (_x : ℝ)
     (_hx : isBECRegime _x)
     (T : ℝ)
@@ -461,7 +483,9 @@ noncomputable def becCondensateFraction (T Tc : ℝ) : ℝ :=
 noncomputable def u1PhaseRotation (Δ : PairingAmplitude) (θ : ℝ) : PairingAmplitude :=
   ⟨Δ.value * Complex.exp (Complex.I * θ)⟩
 
-/-- The order parameter manifold: U(1) ≅ S¹ -/\n\nabbrev orderParameterManifold : Type := {x : ℝ × ℝ // x.1 ^ 2 + x.2 ^ 2 = 1}
+/-- The order parameter manifold: U(1) ≅ S¹ -/
+
+abbrev orderParameterManifold : Type := {x : ℝ × ℝ // x.1 ^ 2 + x.2 ^ 2 = 1}
 
 theorem goldstoneModeExistence : True := trivial
 
@@ -488,7 +512,9 @@ noncomputable def sylvaGapScaling (Δ0 Tc : ℝ) : ℝ :=
   2 * Δ0 / Tc
 
 /-- Theorem 9.1: φ-scaling of the superconducting gap
-    Under optimal conditions, the gap exhibits φ-scaling. -/\n\ntheorem phiScalingSuperconductingGap
+    Under optimal conditions, the gap exhibits φ-scaling. -/
+
+theorem phiScalingSuperconductingGap
     (Δ : BCSGap)
     (Tc : ℝ)
     (_hOptimal : Complex.normSq Δ.amplitude.value > 0)
@@ -506,7 +532,9 @@ noncomputable def sylvaCriticalExponent : ℝ :=
   1 / φ  -- Golden ratio conjugate
 
 /-- Theorem 9.2: Correlation length exponent
-    The coherence length exponent may involve φ-dependence. -/\n\ntheorem phiCorrelationLengthExponent
+    The coherence length exponent may involve φ-dependence. -/
+
+theorem phiCorrelationLengthExponent
     (_ξ : ℝ → ℝ)  -- Correlation length as function of T - T_c
     (_T Tc : ℝ)
     (_hTc : Tc > 0) :
@@ -549,20 +577,26 @@ noncomputable def unitaryFermiGasParams : HubbardParams := {
 -- SECTION 11: Integration with H-CND Structure
 -- ============================================
 
-/-- Emergence level of superconductivity -/\n\ninductive SuperconductingLevel
+/-- Emergence level of superconductivity -/
+
+inductive SuperconductingLevel
   | normal    -- L0: Normal metal
   | pairing   -- L1: Pairing fluctuations
   | pseudogap -- L2: Pseudogap regime
   | supercon  -- L3: True superconductivity (long-range order)
   deriving DecidableEq
 
-/-- Debt-energy correspondence in superconductivity -/\n\ndef superconductingDebtEnergy (d : ℝ) (Δ : BCSGap) : ℝ :=
+/-- Debt-energy correspondence in superconductivity -/
+
+def superconductingDebtEnergy (d : ℝ) (Δ : BCSGap) : ℝ :=
   -- The "debt" paid to create the superconducting state
   d * Complex.normSq Δ.amplitude.value
 
 /-- Theorem 11.1: Superconductivity as emergent phenomenon
     Superconductivity emerges from the collective behavior of electrons,
-    not present in individual electron properties. -/\n\ntheorem superconductivityEmergence :
+    not present in individual electron properties. -/
+
+theorem superconductivityEmergence :
     -- Superconducting properties are emergent
     ∀ (Δ : BCSGap), Complex.normSq Δ.amplitude.value > 0 →
     -- The whole has properties the parts don't have
