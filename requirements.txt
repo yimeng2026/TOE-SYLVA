@@ -2,7 +2,7 @@
 # 版本均为保守下界，未锁定精确版本。
 numpy>=1.24
 scipy>=1.10
-sympy>=1.12
+sympy>=1.14.0
 pandas>=2.0
 matplotlib>=3.7
 duckdb>=1.0
