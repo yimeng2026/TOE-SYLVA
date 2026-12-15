@@ -207,7 +207,7 @@ jobs:
             if out=$(lake env lean "$f" 2>&1); then
               echo "PASS $f"; pass=$((pass+1))
             else
-              echo "FAIL $f :: $(echo "$out" | head -2 | tr '\n' ' ' | cut -c1-170)"
+              echo "FAIL $f :: $(echo "$out" | head -n 40 | tr '\n' ' ' | cut -c1-400)"
               fail=$((fail+1))
             fi
           done

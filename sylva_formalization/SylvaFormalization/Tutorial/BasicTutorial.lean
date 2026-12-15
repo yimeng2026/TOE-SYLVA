@@ -117,7 +117,7 @@ theorem exercise_1_2 : mul two two = one := by
 
 theorem exercise_1_3 (a : GF3) : add a zero = a := by
   /- TODO(student): 教学练习 — 请完成此证明 -/
-  rfl
+  fin_cases a <;> rfl
 
 end GF3
 

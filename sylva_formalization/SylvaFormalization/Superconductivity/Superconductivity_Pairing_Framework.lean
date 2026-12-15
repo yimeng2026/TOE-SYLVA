@@ -282,7 +282,9 @@ noncomputable def bcsCriticalTemperature (ωD : ℝ) (gN0 : ℝ) : ℝ :=
   -- T_c ≈ 1.13 * ħω_D * exp(-1/(g*N0))
   1.13 * ωD * Real.exp (-1 / gN0)
 
-/-- Weak-coupling BCS relation: 2Δ(0) = 3.52 k_B T_c -/\n\ntheorem bcsGapToTcRatio (Δ0 Tc : ℝ) (gN0 ωD : ℝ)
+/-- Weak-coupling BCS relation: 2Δ(0) = 3.52 k_B T_c -/
+
+theorem bcsGapToTcRatio (Δ0 Tc : ℝ) (gN0 ωD : ℝ)
     (_hΔ : Δ0 = 2 * ωD * Real.exp (-1 / gN0))
     (_hTc : Tc = bcsCriticalTemperature ωD gN0) :
     True := by

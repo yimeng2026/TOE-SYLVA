@@ -117,7 +117,7 @@ theorem calc_example_1 (a b : ℝ) : (a + b) ^ 2 + (a - b) ^ 2 = 2 * (a ^ 2 + b 
 -/
 
 theorem exercise_1_1 (a b : ℝ) : a^3 - b^3 = (a - b) * (a^2 + a*b + b^2) := by
-  postulate  -- 练习 1.2：不等式链（难度：⭐⭐⭐）
+  ring  -- 练习 1.2：不等式链（难度：⭐⭐⭐）
 /-
 🎯 证明：若 0 < a < b，则 a² < b²
 💡 提示：使用 nlinarith 或分步推导
