@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
 
       - name: Install pinned toolchain from package dir
@@ -183,7 +183,7 @@ jobs:
         working-directory: ${{ env.PKG_DIR }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install pinned toolchain
         run: |
@@ -225,7 +225,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Scan live tree for GBK-mangled UTF-8
         run: python3 scripts/mojibake_guard.py
