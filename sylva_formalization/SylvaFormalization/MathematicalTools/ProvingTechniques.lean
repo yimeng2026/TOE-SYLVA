@@ -124,14 +124,33 @@ theorem exercise_1_1 (a b : ℝ) : a^3 - b^3 = (a - b) * (a^2 + a*b + b^2) := by
 -/
 
 theorem exercise_1_2 (a b : ℝ) (ha : 0 < a) (h : a < b) : a^2 < b^2 := by
-  postulate  -- 练习 1.3：复杂等式（难度：⭐⭐⭐）
+  nlinarith [h, mul_pos ha (sub_pos.mpr h)]
 /-
 🎯 证明黄金比例恒等式：φ⁵ = 5φ + 3
 💡 提示：利用 φ² = φ + 1 反复降次
 -/
 
 theorem exercise_1_3 {φ : ℝ} (hφ : φ^2 = φ + 1) : φ^5 = 5*φ + 3 := by
-  postulate  -- ============================================================================
+  have h3 : φ^3 = 2*φ + 1 := by
+    calc
+      φ^3 = φ * φ^2 := by ring
+      _ = φ * (φ + 1) := by rw [hφ]
+      _ = φ^2 + φ := by ring
+      _ = (φ + 1) + φ := by rw [hφ]
+      _ = 2*φ + 1 := by ring
+  have h4 : φ^4 = 3*φ + 2 := by
+    calc
+      φ^4 = φ * φ^3 := by ring
+      _ = φ * (2*φ + 1) := by rw [h3]
+      _ = 2*φ^2 + φ := by ring
+      _ = 2*(φ + 1) + φ := by rw [hφ]
+      _ = 3*φ + 2 := by ring
+  calc
+    φ^5 = φ * φ^4 := by ring
+    _ = φ * (3*φ + 2) := by rw [h4]
+    _ = 3*φ^2 + 2*φ := by ring
+    _ = 3*(φ + 1) + 2*φ := by rw [hφ]
+    _ = 5*φ + 3 := by ring
 -- SECTION 2: have 辅助引理
 -- ============================================================================
 
@@ -169,21 +188,26 @@ have name : statement := by
 这个证明展示了如何使用 have 来组织归纳证明。
 -/
 
-theorem sum_formula (n : ℕ) : ∑ i in Finset.Icc 1 n, (i : ℝ) = n * (n + 1) / 2 := by
+theorem sum_formula (n : ℕ) : ∑ i ∈ Finset.Icc 1 n, (i : ℝ) = n * (n + 1) / 2 := by
   induction n with
   | zero =>
-    -- 基础情况：n = 0
-    simp
+    have h_empty : Finset.Icc 1 0 = ∅ := by
+      decide
+    rw [h_empty]
+    norm_num
   | succ n ih =>
-    -- 归纳步骤：假设对 n 成立，证明对 n+1 成立
-    rw [Finset.sum_Icc_succ_top (by norm_num)]
-    -- 使用归纳假设
-    rw [ih]
-    -- 代数化简
-    field_simp
-    ring_nf
-    field_simp
-    ring
+    have h1 : ∑ i ∈ Finset.Icc 1 (n + 1), (i : ℝ) =
+        (∑ i ∈ Finset.Icc 1 n, (i : ℝ)) + ((↑(n + 1)) : ℝ) := by
+      rw [Finset.sum_Icc_succ_top (by norm_num)]
+      <;> rfl
+    rw [h1, ih]
+    have hcast : ((↑(n + 1)) : ℝ) = ↑n + 1 := by simp
+    rw [hcast]
+    have h : (↑n : ℝ) * ((↑n : ℝ) + 1) / 2 + ((↑n : ℝ) + 1) =
+        ((↑n : ℝ) + 1) * (((↑n : ℝ) + 1) + 1) / 2 := by
+      field_simp
+      ring
+    simpa using h
 
 -- ============================================================================
 -- EXERCISE: have 练习
@@ -199,7 +223,11 @@ theorem sum_formula (n : ℕ) : ∑ i in Finset.Icc 1 n, (i : ℝ) = n * (n + 1)
 -/
 
 theorem exercise_2_1 (a b : ℝ) (h : a^2 + b^2 = 0) : a = 0 ∧ b = 0 := by
-  postulate  -- 练习 2.2：多辅助引理（难度：⭐⭐⭐）
+  have ha2 : a^2 ≥ 0 := sq_nonneg a
+  have hb2 : b^2 ≥ 0 := sq_nonneg b
+  have ha2_zero : a^2 = 0 := by linarith
+  have hb2_zero : b^2 = 0 := by linarith
+  exact ⟨pow_eq_zero ha2_zero, pow_eq_zero hb2_zero⟩
 /-
 🎯 证明柯西-施瓦茨不等式的一个特例：
 (a² + b²)(c² + d²) ≥ (ac + bd)²
@@ -207,7 +235,9 @@ theorem exercise_2_1 (a b : ℝ) (h : a^2 + b^2 = 0) : a = 0 ∧ b = 0 := by
 -/
 
 theorem exercise_2_2 (a b c d : ℝ) : (a^2 + b^2) * (c^2 + d^2) ≥ (a*c + b*d)^2 := by
-  postulate  -- ============================================================================
+  have h : (a^2 + b^2) * (c^2 + d^2) - (a*c + b*d)^2 = (a*d - b*c)^2 := by ring
+  have h2 : (a*d - b*c)^2 ≥ 0 := sq_nonneg (a*d - b*c)
+  linarith
 -- SECTION 3: 反证法
 -- ============================================================================
 
@@ -262,14 +292,42 @@ example : ¬ ∃ q : ℚ, (q : ℝ) = Real.sqrt 2 := by
 -/
 
 theorem exercise_3_1 (n : ℕ) (h : Even (n^2)) : Even n := by
-  postulate  -- 练习 3.2：唯一性证明（难度：⭐⭐⭐）
+  by_contra hcontra
+  have hodd : Odd n := by
+    have hcases : Odd n ∨ Even n := by exact?
+    rcases hcases with (hodd | heven)
+    · exact hodd
+    · exfalso
+      exact hcontra heven
+  rcases hodd with ⟨k, hk⟩
+  have h1 : n = 2 * k + 1 := by linarith
+  have h2 : n ^ 2 = (2 * k + 1) ^ 2 := by rw [h1]
+  have h3 : (2 * k + 1) ^ 2 = 4 * k ^ 2 + 4 * k + 1 := by ring
+  have h4 : Odd (n ^ 2) := by
+    rw [h2, h3]
+    refine ⟨2 * k ^ 2 + 2 * k, ?_⟩
+    ring_nf
+  have h5 : Even (n ^ 2) := h
+  have h6 : ∃ m, n ^ 2 = 2 * m := by
+    rcases h5 with ⟨m, hm⟩
+    refine ⟨m, ?_⟩
+    linarith
+  rcases h6 with ⟨m, hm⟩
+  have h7 : n ^ 2 = 2 * m := by linarith
+  omega
 /-
 🎯 证明：方程 x³ = x 在自然数中只有 x = 0 或 x = 1 的解
 💡 提示：反设 x ≥ 2，证明 x³ > x
 -/
 
 theorem exercise_3_2 (x : ℕ) (h : x^3 = x) : x = 0 ∨ x = 1 := by
-  postulate  -- ============================================================================
+  by_cases hx : x ≤ 1
+  · interval_cases x <;> simp
+  · have h2 : x ≥ 2 := by omega
+    have h3 : x^3 > x := by
+      have h4 : x^2 > 1 := by nlinarith [h2]
+      nlinarith [h2, h4]
+    omega
 -- SECTION 4: 归纳法进阶
 -- ============================================================================
 
@@ -313,7 +371,7 @@ def fib : ℕ → ℕ
   | 1 => 1
   | n + 2 => fib n + fib (n + 1)
 
-theorem fib_sum (n : ℕ) : ∑ i in Finset.range (n + 1), fib i = fib (n + 2) - 1 := by
+theorem fib_sum (n : ℕ) : ∑ i ∈ Finset.range (n + 1), fib i = fib (n + 2) - 1 := by
   induction n with
   | zero =>
     -- n = 0：左边 = F(0) = 0，右边 = F(2) - 1 = 1 - 1 = 0
@@ -334,8 +392,14 @@ theorem fib_sum (n : ℕ) : ∑ i in Finset.range (n + 1), fib i = fib (n + 2) -
 💡 提示：使用归纳法，基础情况 n = 0
 -/
 
-theorem exercise_4_1 (n : ℕ) : ∑ i in Finset.range (n + 1), (2 : ℕ)^i = 2^(n + 1) - 1 := by
-  postulate  -- 练习 4.2：整除性质（难度：⭐⭐⭐⭐）
+theorem exercise_4_1 (n : ℕ) : ∑ i ∈ Finset.range (n + 1), (2 : ℕ)^i = 2^(n + 1) - 1 := by
+  induction n with
+  | zero =>
+    simp
+  | succ n ih =>
+    rw [Finset.sum_range_succ, ih]
+    ring_nf
+    omega
 /-
 🎯 证明：对于所有 n ≥ 1，n³ - n 能被 3 整除
 💡 提示：
@@ -345,7 +409,34 @@ theorem exercise_4_1 (n : ℕ) : ∑ i in Finset.range (n + 1), (2 : ℕ)^i = 2^
 -/
 
 theorem exercise_4_2 (n : ℕ) (hn : n ≥ 1) : 3 ∣ (n^3 - n) := by
-  postulate  -- ============================================================================
+  have hinductive : ∀ m : ℕ, 3 ∣ m ^ 3 - m := by
+    have h_nonneg : ∀ k : ℕ, k ^ 3 ≥ k := by
+      intro k
+      cases k with
+      | zero => norm_num
+      | succ k' =>
+        have h1 : (k' + 1) ^ 3 ≥ k' + 1 := by
+          cases k' with
+          | zero => norm_num
+          | succ k'' =>
+            ring_nf
+            <;> omega
+        exact h1
+    intro m
+    induction m with
+    | zero => norm_num
+    | succ m ih =>
+      have hmain_eq : (m + 1) ^ 3 - (m + 1) = (m ^ 3 - m) + 3 * (m ^ 2 + m) := by
+        have h1 : m ^ 3 ≥ m := h_nonneg m
+        have h2 : (m + 1) ^ 3 ≥ m + 1 := h_nonneg (m + 1)
+        ring_nf
+        <;> omega
+      rw [hmain_eq]
+      have h3 : 3 ∣ m ^ 3 - m := ih
+      have h4 : 3 ∣ 3 * (m ^ 2 + m) := by
+        use (m ^ 2 + m)
+      exact Nat.dvd_add h3 h4
+  exact hinductive n
 -- SECTION 5: 自动化策略
 -- ============================================================================
 
@@ -421,7 +512,10 @@ theorem auto_example (x y a b : ℝ)
 
 theorem exercise_5_1 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :
     (a + b + c) * (1/a + 1/b + 1/c) ≥ 9 := by
-  postulate  -- 练习 5.2：复杂简化（难度：⭐⭐⭐⭐）
+  field_simp
+  nlinarith [sq_nonneg (a*b - b*c), sq_nonneg (b*c - c*a), sq_nonneg (c*a - a*b),
+             sq_nonneg (a - b), sq_nonneg (b - c), sq_nonneg (c - a),
+             mul_pos ha hb, mul_pos hb hc, mul_pos ha hc]
 /-
 🎯 化简并证明：
 ((a+b)² - (a-b)²) / (4ab) = 1
@@ -430,7 +524,9 @@ theorem exercise_5_1 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :
 
 theorem exercise_5_2 (a b : ℝ) (ha : a ≠ 0) (hb : b ≠ 0) :
     ((a + b)^2 - (a - b)^2) / (4 * a * b) = 1 := by
-  postulate  -- ============================================================================
+  have h1 : (a + b)^2 - (a - b)^2 = 4 * a * b := by ring
+  rw [h1]
+  field_simp [ha, hb]
 -- CHALLENGE: 综合应用
 -- ============================================================================
 
@@ -450,7 +546,22 @@ theorem exercise_5_2 (a b : ℝ) (ha : a ≠ 0) (hb : b ≠ 0) :
 
 theorem challenge_AM_GM (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :
     (a + b) / 2 ≥ Real.sqrt (a * b) := by
-  postulate  -- ============================================================================
+  have ha_nonneg : 0 ≤ a := ha
+  have hb_nonneg : 0 ≤ b := hb
+  have hprod_nonneg : 0 ≤ a * b := mul_nonneg ha_nonneg hb_nonneg
+  have hsqrt_nonneg : 0 ≤ Real.sqrt (a * b) := Real.sqrt_nonneg (a * b)
+  have hmean_nonneg : 0 ≤ (a + b) / 2 := by linarith
+  have hsq2 : (Real.sqrt (a * b)) ^ 2 = a * b := Real.sq_sqrt hprod_nonneg
+  have hsq_mean : ((a + b) / 2) ^ 2 = (a ^ 2 + 2 * (a * b) + b ^ 2) / 4 := by ring
+  have hmain : ((a + b) / 2) ^ 2 ≥ (Real.sqrt (a * b)) ^ 2 := by
+    rw [hsq2, hsq_mean]
+    have h : (a ^ 2 + 2 * (a * b) + b ^ 2) / 4 ≥ a * b := by
+      have hsq : (a - b) ^ 2 ≥ 0 := by exact sq_nonneg (a - b)
+      linarith
+    exact h
+  have hfinal : (a + b) / 2 ≥ Real.sqrt (a * b) := by
+    nlinarith [hsqrt_nonneg, hmean_nonneg, sq_nonneg ((a + b) / 2 - Real.sqrt (a * b))]
+  exact hfinal
 -- SOLUTIONS
 -- ============================================================================
 
@@ -520,7 +631,7 @@ theorem solution_3_2 (x : ℕ) (h : x^3 = x) : x = 0 ∨ x = 1 := by
     linarith
 
 -- 练习 4.1 解答
-theorem solution_4_1 (n : ℕ) : ∑ i in Finset.range (n + 1), (2 : ℕ)^i = 2^(n + 1) - 1 := by
+theorem solution_4_1 (n : ℕ) : ∑ i ∈ Finset.range (n + 1), (2 : ℕ)^i = 2^(n + 1) - 1 := by
   induction n with
   | zero =>
     simp
