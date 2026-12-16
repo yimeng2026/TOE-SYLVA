@@ -25,6 +25,7 @@ Thumbs.db
 *.trace
 *.trace.tmp
 .lake/
+.elan/
 build/
 lake-manifest.json
 
